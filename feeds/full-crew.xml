@@ -4,9 +4,10 @@
   <description>Latest marine jobs for Full Crew</description>
   <link>https://maritime-union.com/</link>
   <title>Maritime Union - Job for Mariners</title>
-  <dc:date>28-11-2026</dc:date>
+  <dc:date>29-11-2026</dc:date>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://maritime-union.com/job/233667/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233662/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233653/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233652/"/>
@@ -16,10 +17,15 @@
     <rdf:li rdf:resource="https://maritime-union.com/job/233623/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233622/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233619/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/233616/"/>
    </rdf:Seq>
   </items>
  </channel>
+ <item rdf:about="https://maritime-union.com/job/233667/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; &lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;&#9;&lt;p&gt;Urgent requirement for ship crew to join various vessels including Deck Cargo, Oil/Chemical Tanker, Bulk Carrier, and General Cargo. Estimated joining date is December 2026. Indonesian crew are preferred for these positions.&lt;/p&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233667/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
+  <link>https://maritime-union.com/job/233667/</link>
+  <title>[AI Job] Urgent Ship Crew Vacancy - Various Vessels at PT EmAS Crewing Agency</title>
+  <dc:date>2026-11-28 20:43:41</dc:date>
+ </item>
  <item rdf:about="https://maritime-union.com/job/233662/">
   <description>&lt;strong&gt;Location:&lt;/strong&gt; Kigoma, Tanzania&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;&#9;&lt;p&gt;A Crane Operator is sought for a marine construction project involving a 600-Passenger Ferry and a 400-Ton Vessel. The role requires operating and maintaining 70-ton mobile cranes and 250-ton crawler cranes, ensuring safe and efficient lifting operations. Candidates must have 5-10 years of relevant experience, valid licenses, and proven experience with both crane types. The position is based in Kigoma, Tanzania.&lt;/p&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233662/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
   <link>https://maritime-union.com/job/233662/</link>
@@ -73,11 +79,5 @@
   <link>https://maritime-union.com/job/233619/</link>
   <title>[AI Job] Urgent Ship Crew Vacancy - Various Vessels at PT EmAS Crewing Agency</title>
   <dc:date>2026-11-28 00:50:49</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/233616/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; &lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;&#9;&lt;p&gt;Vacancies are available for various positions on a chemical tanker vessel. Roles include Master, Chief Mate, Second Mate, Third Mate, Chief Engineer, Second Engineer, Third Engineer, Fourth Engineer, Electrician (&lt;span class=&quot;caps&quot;&gt;ETO&lt;/span&gt;), Bosun, Able Seaman, Ordinary Seaman, Fitter, Oiler, Wiper, Pumpman, Chief Cook, Cook, Messboy, Deck Cadet, and Engine Cadet. Interested candidates are invited to send their resumes.&lt;/p&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233616/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
-  <link>https://maritime-union.com/job/233616/</link>
-  <title>[AI Job] Multiple Maritime Positions - Chemical Tanker at </title>
-  <dc:date>2026-11-28 00:50:48</dc:date>
  </item>
 </rdf:RDF>

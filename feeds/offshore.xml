@@ -4,9 +4,11 @@
   <description>Latest marine jobs for Offshore</description>
   <link>https://maritime-union.com/</link>
   <title>Maritime Union - Job for Mariners</title>
-  <dc:date>28-11-2026</dc:date>
+  <dc:date>29-11-2026</dc:date>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://maritime-union.com/job/233666/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/233665/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233663/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233661/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233660/"/>
@@ -15,11 +17,21 @@
     <rdf:li rdf:resource="https://maritime-union.com/job/233657/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233656/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233655/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/233649/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/233648/"/>
    </rdf:Seq>
   </items>
  </channel>
+ <item rdf:about="https://maritime-union.com/job/233666/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Angola&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;&#9;&lt;p&gt;Welder and Prefabrication Supervisor positions are available for an offshore project in Angola. Dimensional QC Inspector and Engine Room Supervisor roles are also open. Applications are being accepted until November 27th. Interested candidates should check the &lt;span class=&quot;caps&quot;&gt;GPS&lt;/span&gt; AG portal for specific details and apply early as positions may close before the deadline.&lt;/p&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233666/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
+  <link>https://maritime-union.com/job/233666/</link>
+  <title>[AI Job] Welder Job - Offshore Angola at Saipem (GPS AG)</title>
+  <dc:date>2026-11-28 20:43:41</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/233665/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Qatar&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;&#9;&lt;p&gt;An offshore Well Operations Specialist is sought for a residential position in Qatar. The role requires hands-on experience in offshore well operations, including rig-less and rig-assisted well work, gas production and testing, well integrity management, and equipment repair. Candidates should also have experience in &lt;span class=&quot;caps&quot;&gt;OEM&lt;/span&gt; and contractor management, work programme planning, risk assessment, and offshore coordination.&lt;/p&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233665/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
+  <link>https://maritime-union.com/job/233665/</link>
+  <title>[AI Job] Well Operations Specialist Job in Qatar - Offshore at Sofomation</title>
+  <dc:date>2026-11-28 20:43:41</dc:date>
+ </item>
  <item rdf:about="https://maritime-union.com/job/233663/">
   <description>&lt;strong&gt;Location:&lt;/strong&gt; West Africa&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;&#9;&lt;p&gt;A Pumpman position is available on an offshore jack-up rig in West Africa. The role involves operating and maintaining mud pumps and mud systems to ensure safe and continuous drilling operations. Requirements include hands-on knowledge of mud pump systems, valid offshore medical and H2S certification, proven experience on offshore drilling rigs, and a valid &lt;span class=&quot;caps&quot;&gt;BOSIET&lt;/span&gt;/FOET.&lt;/p&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233663/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
   <link>https://maritime-union.com/job/233663/</link>
@@ -67,17 +79,5 @@
   <link>https://maritime-union.com/job/233655/</link>
   <title>[AI Job] Multiple Skilled Positions in Shipyard/Offshore - Saudi Arabia at InternationalTrade Link (ITL - HR Cosultants)</title>
   <dc:date>2026-11-28 00:50:53</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/233649/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Worldwide&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;&#9;&lt;p&gt;Multiple companies are recruiting for various offshore and drilling positions including Drilling Superintendent, Rig Mechanic, &lt;span class=&quot;caps&quot;&gt;QHSE&lt;/span&gt; Supervisor, and Navigational Watch Rating. Job locations span Malaysia, UK North Sea, &lt;span class=&quot;caps&quot;&gt;UAE&lt;/span&gt;, Croatia, Egypt, and international projects. This recruitment drive covers roles in Drilling, Workover, P&amp;amp;A, Jack-Up Rig, Offshore Marine, &lt;span class=&quot;caps&quot;&gt;HSE&lt;/span&gt;, and &lt;span class=&quot;caps&quot;&gt;QHSE&lt;/span&gt; sectors.&lt;/p&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233649/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
-  <link>https://maritime-union.com/job/233649/</link>
-  <title>[AI Job] Offshore &amp;amp; Drilling Jobs - Worldwide Recruitment at SEA Updates</title>
-  <dc:date>2026-11-28 00:50:52</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/233648/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Worldwide (Malaysia, UK, UAE, Egypt, Croatia &amp; More)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;&#9;&lt;p&gt;Multiple offshore and drilling positions are available worldwide, including Malaysia, UK North Sea, &lt;span class=&quot;caps&quot;&gt;UAE&lt;/span&gt;, Croatia, and Egypt. Roles span Drilling Superintendent, Supervisor, Engineer, Roustabout, Driller, Rig Mechanic, Motorman, &lt;span class=&quot;caps&quot;&gt;QHSE&lt;/span&gt; Supervisor, Navigational Watch Rating, Rig Electrician, and Night Drilling Supervisor. Opportunities exist within the Oil &amp;amp; Gas and Offshore Drilling sectors.&lt;/p&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233648/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
-  <link>https://maritime-union.com/job/233648/</link>
-  <title>[AI Job] Offshore Drilling Jobs - Worldwide Recruitment at Vacancies Onshore Offshore</title>
-  <dc:date>2026-11-28 00:50:52</dc:date>
  </item>
 </rdf:RDF>
