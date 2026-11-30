@@ -4,9 +4,10 @@
   <description>Latest marine jobs for Deck Officers</description>
   <link>https://maritime-union.com/</link>
   <title>Maritime Union - Job for Mariners</title>
-  <dc:date>29-11-2026</dc:date>
+  <dc:date>30-11-2026</dc:date>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://maritime-union.com/job/233669/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233638/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233624/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233604/"/>
@@ -16,10 +17,15 @@
     <rdf:li rdf:resource="https://maritime-union.com/job/233577/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233566/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/233562/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/233548/"/>
    </rdf:Seq>
   </items>
  </channel>
+ <item rdf:about="https://maritime-union.com/job/233669/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; &lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233669/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
+  <link>https://maritime-union.com/job/233669/</link>
+  <title>[Gold Job] Chief Officer DPO for DP2 Fast Supply Intervention Vessel / Crew Boat at </title>
+  <dc:date>2026-11-30 10:07:20</dc:date>
+ </item>
  <item rdf:about="https://maritime-union.com/job/233638/">
   <description>&lt;strong&gt;Location:&lt;/strong&gt; &lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;&#9;&lt;p&gt;Experienced Master is sought for a Ro-Ro vessel. Responsibilities include commanding the vessel, ensuring safe navigation, supervising cargo operations, and maintaining regulatory compliance. Requirements include a valid Master Certificate of Competency, relevant Ro-Ro experience, strong leadership skills, and valid &lt;span class=&quot;caps&quot;&gt;STCW&lt;/span&gt; certificates.&lt;/p&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233638/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
   <link>https://maritime-union.com/job/233638/</link>
@@ -73,11 +79,5 @@
   <link>https://maritime-union.com/job/233562/</link>
   <title>[AI Job] Mooring Master Job on FPSO Offshore Indonesia at Searah Muara Bakau</title>
   <dc:date>2026-11-25 16:14:10</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/233548/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; &lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233548/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
-  <link>https://maritime-union.com/job/233548/</link>
-  <title>[Gold Job] Chief Officer DPO for DP2 Fast Supply Intervention Vessel / Crew Boat at </title>
-  <dc:date>2026-11-25 09:46:27</dc:date>
  </item>
 </rdf:RDF>
