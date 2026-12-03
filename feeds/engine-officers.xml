@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+ <channel rdf:about="https://maritime-union.com/rss.xml">
+  <description>Latest marine jobs for Engine Officers</description>
+  <link>https://maritime-union.com/</link>
+  <title>Maritime Union - Job for Mariners</title>
+  <items>
+   <rdf:Seq>
+    <rdf:li rdf:resource="https://maritime-union.com/job/233690/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/233689/"/>
+   </rdf:Seq>
+  </items>
+ </channel>
+ <item rdf:about="https://maritime-union.com/job/233690/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; &lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime positions are available across various vessel types including MR Tankers, Bulk Carriers, Gen Cargo, LNG, and LPG. Opportunities exist for Masters, Chief Officers, Chief Engineers, Second Engineers, Third Engineers, Third Officers, ETOs, and Gas Engineers. Interested candidates are encouraged to apply via email or WhatsApp. Further details regarding joining dates, contract durations, and specific requirements can be obtained through the provided contact information.&lt;/p&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233690/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
+  <link>https://maritime-union.com/job/233690/</link>
+  <title>[AI Job] Maritime Officer and Engineer Jobs on Various Vessels</title>
+  <dc:date>2026-11-30 11:38:27</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/233689/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; &lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Marine professionals are sought for urgent vacancies including Master, Senior Officer, Second Officer, Senior Engineer, Second Engineer, and ETO Engineer. A minimum of 24 months relevant sea service is required for Master, Senior Officer, and Senior Engineer roles, with over 12 months for other positions. Candidates must possess valid Saudi Aramco Approval and achieve a Marlins English Test score of at least 75%. The contract duration is 4 months.&lt;/p&gt;&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://maritime-union.com/job/233689/&quot;&gt;Apply to this job&lt;/a&gt;&lt;br /&gt;</description>
+  <link>https://maritime-union.com/job/233689/</link>
+  <title>[AI Job] Marine Officer and Engineer Jobs - Saudi Aramco Approval</title>
+  <dc:date>2026-11-30 11:38:27</dc:date>
+ </item>
+</rdf:RDF>
