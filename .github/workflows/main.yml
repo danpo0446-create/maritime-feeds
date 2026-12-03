@@ -11,19 +11,27 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Fetch RSS feeds
+      - name: Download feed.xml
         run: |
-          mkdir -p feeds
-          feeds="deck-officers engine-ratings catering-staff engine-officers deck-ratings electricians-jobboard offshore cadets full-crew tanker-fleet oil-gas onshore passenger-cruise yachts-jobs companies-jobs careers security"
-          for feed in $feeds; do
-            curl -s -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" \
-              "https://maritime-union.com/rss/$feed" -o "feeds/$feed.xml"
-            echo "Fetched: $feed"
-          done
+          set -euo pipefail
+          curl -fsSL --retry 3 --retry-delay 10 \
+            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" \
+            "https://maritime-union.com/feed.xml" -o /tmp/feed.xml
+          ls -l /tmp/feed.xml
+          grep -q "<item>" /tmp/feed.xml || { echo "EROARE: feed.xml fara <item>"; exit 1; }
+
+      - name: Build 17 category feeds
+        run: |
+          set -euo pipefail
+          # 237bc93 = ultimul commit bun (30 nov 2026), folosit doar pentru fisierele ramase goale
+          python3 -I scripts/build_feeds.py /tmp/feed.xml feeds 237bc93401156039d67503aec31903379914c2fa
 
       - name: Commit and push
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add feeds/
