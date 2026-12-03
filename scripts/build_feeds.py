@@ -47,6 +47,55 @@ FALLBACK = "careers"
 ALL_FEEDS = sorted({r[0] for r in RULES} | {FALLBACK_COMPANY, FALLBACK})
 assert len(ALL_FEEDS) == 17, ALL_FEEDS
 
+COUNTRIES = [
+    "Afghanistan", "Albania", "Algeria", "Angola", "Argentina", "Australia", "Austria", "Azerbaijan",
+    "Bahamas", "Bahrain", "Bangladesh", "Belgium", "Benin", "Brazil", "Brunei", "Bulgaria", "Cambodia",
+    "Cameroon", "Canada", "Chile", "China", "Colombia", "Croatia", "Cyprus", "Denmark", "Djibouti",
+    "Egypt", "Equatorial Guinea", "Estonia", "Fiji", "Finland", "France", "Gabon", "Georgia", "Germany",
+    "Ghana", "Gibraltar", "Greece", "Guyana", "Hong Kong", "Iceland", "India", "Indonesia", "Iran", "Iraq",
+    "Ireland", "Israel", "Italy", "Ivory Coast", "Jamaica", "Japan", "Jordan", "Kazakhstan", "Kenya",
+    "Kuwait", "Latvia", "Lebanon", "Liberia", "Libya", "Lithuania", "Madagascar", "Malaysia", "Maldives",
+    "Malta", "Mauritania", "Mauritius", "Mexico", "Monaco", "Montenegro", "Morocco", "Mozambique",
+    "Myanmar", "Namibia", "Netherlands", "New Zealand", "Nigeria", "Norway", "Oman", "Pakistan", "Panama",
+    "Papua New Guinea", "Peru", "Philippines", "Poland", "Portugal", "Qatar", "Romania", "Russia",
+    "Saudi Arabia", "Senegal", "Serbia", "Seychelles", "Sierra Leone", "Singapore", "Slovenia", "Somalia",
+    "South Africa", "South Korea", "Spain", "Sri Lanka", "Sudan", "Suriname", "Sweden", "Switzerland",
+    "Taiwan", "Tanzania", "Thailand", "Togo", "Trinidad and Tobago", "Tunisia", "Turkey", "Ukraine",
+    "United Arab Emirates", "United Kingdom", "United States", "Uruguay", "Venezuela", "Vietnam", "Yemen",
+]
+COUNTRY_ALIASES = {
+    "UAE": "United Arab Emirates", "U.A.E.": "United Arab Emirates", "Dubai": "United Arab Emirates",
+    "Abu Dhabi": "United Arab Emirates", "USA": "United States", "U.S.A.": "United States", "US": "United States",
+    "UK": "United Kingdom", "U.K.": "United Kingdom", "KSA": "Saudi Arabia", "Korea": "South Korea",
+    "Türkiye": "Turkey",
+}
+_COUNTRY_NAMES = sorted(list(COUNTRIES) + list(COUNTRY_ALIASES), key=len, reverse=True)
+_COUNTRY_RX = "|".join(re.escape(c) for c in _COUNTRY_NAMES)
+# În titlu: orice țară. În descriere: doar după „in/at/near/off/from” (evită „Malta flagged”, „Indonesian crew”).
+_RX_TITLE_COUNTRY = re.compile(rf"(?<![\w.])({_COUNTRY_RX})(?![\w])")
+_RX_DESC_COUNTRY = re.compile(rf"\b(?:in|at|near|off|from)\s+(?:the\s+)?({_COUNTRY_RX})(?![\w])")
+
+
+def canon_country(name):
+    return COUNTRY_ALIASES.get(name, name)
+
+
+def find_location(loc_field, cats, title, description):
+    """Ordinea surselor: rândul Location/Area, <category> cu nume de țară, titlul, descrierea."""
+    if loc_field:
+        return loc_field.split(" / ")[0].strip()
+    for c in cats:
+        if c in COUNTRIES or c in COUNTRY_ALIASES:
+            return canon_country(c)
+    m = _RX_TITLE_COUNTRY.search(title)
+    if m:
+        return canon_country(m.group(1))
+    m = _RX_DESC_COUNTRY.search(description)
+    if m:
+        return canon_country(m.group(1))
+    return ""
+
+
 FEED_TITLES = {
     "cadets": "Cadets", "careers": "Careers", "catering-staff": "Catering Staff",
     "companies-jobs": "Companies Jobs", "deck-officers": "Deck Officers", "deck-ratings": "Deck Ratings",
@@ -90,15 +139,17 @@ def parse_items(path):
             dt = parsedate_to_datetime(text(it, "pubDate")).strftime("%Y-%m-%d %H:%M:%S")
         except (TypeError, ValueError):
             dt = ""
+        title = html.unescape(text(it, "title"))
+        description = html.unescape(text(it, "description"))
         out.append({
             "id": job_id,
             "link": f"https://maritime-union.com/job/{job_id}/",
-            "title": html.unescape(text(it, "title")),
+            "title": title,
             "company": company,
-            "location": loc,
+            "location": find_location(loc, cats, title, description or plain),
             "cats": cats,
             "content": content,
-            "description": html.unescape(text(it, "description")),
+            "description": description,
             "date": dt,
         })
     return out
@@ -132,17 +183,21 @@ def rdf(feed, items):
     lines += ["   </rdf:Seq>", "  </items>", " </channel>"]
     for i in items:
         body = i["content"] or f"<p>{html.escape(i['description'])}</p>"
+        loc_html = f"<strong>Location:</strong> {html.escape(i['location'])}<br />" if i["location"] else ""
         desc_html = (
-            f"<strong>Location:</strong> {html.escape(i['location'])}<br />"
+            f"{loc_html}"
             f"<strong>Description:</strong><br />\t{body}<br /><br />"
             f'<a href="{i["link"]}">Apply to this job</a><br />'
         )
+        # Titlul rămâne în formatul vechi: e Unique Identifier ({title[1]}) în cele 17 importuri.
         title = f"[AI Job] {i['title']} at {i['company']}" if i["company"] else f"[AI Job] {i['title']}"
         lines += [
             f' <item rdf:about="{esc(i["link"])}">',
             f"  <description>{esc(desc_html)}</description>",
             f"  <link>{esc(i['link'])}</link>",
             f"  <title>{esc(title)}</title>",
+            f"  <company>{esc(i['company'])}</company>",
+            f"  <location>{esc(i['location'])}</location>",
             f"  <dc:date>{esc(i['date'])}</dc:date>",
             " </item>",
         ]
