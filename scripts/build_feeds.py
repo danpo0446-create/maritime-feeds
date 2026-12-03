@@ -186,8 +186,7 @@ def rdf(feed, items):
         loc_html = f"<strong>Location:</strong> {html.escape(i['location'])}<br />" if i["location"] else ""
         desc_html = (
             f"{loc_html}"
-            f"<strong>Description:</strong><br />\t{body}<br /><br />"
-            f'<a href="{i["link"]}">Apply to this job</a><br />'
+            f"<strong>Description:</strong><br />\t{body}"
         )
         # Titlul rămâne în formatul vechi: e Unique Identifier ({title[1]}) în cele 17 importuri.
         title = f"[AI Job] {i['title']} at {i['company']}" if i["company"] else f"[AI Job] {i['title']}"
