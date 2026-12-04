@@ -2,7 +2,7 @@ name: Fetch Maritime Feeds
 
 on:
   schedule:
-    - cron: '0 12 * * *'  # 12:00 UTC = 14:00 Bucuresti; importurile WP All Import pornesc de la ~16:00
+    - cron: '0 11 * * *'  # 11:00 UTC = 13:00 Bucuresti; primul import WP All Import ruleaza la ~15:00
   workflow_dispatch:
 
 jobs:
