@@ -6,6 +6,8 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://maritime-union.com/job/263832/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/263831/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/263828/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/263827/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/263825/"/>
@@ -25,6 +27,22 @@
    </rdf:Seq>
   </items>
  </channel>
+ <item rdf:about="https://maritime-union.com/job/263832/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Ryan Ship Management Pvt Ltd&lt;/strong&gt; · 2nd Engineer · Offshore fleet · 150 USD&lt;/p&gt;&lt;p&gt;Contract Duration: 120 days&lt;/p&gt;&lt;p&gt;Location: Saudi Arabia / ARAMCO&lt;/p&gt;&lt;p&gt;Certificates &amp;amp; Qualifications: 2ND ENG COC&lt;/p&gt;&lt;p&gt;Experience: 12 months of experience as a Second Engineer on AHTS vessel&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/263832/</link>
+  <title>[AI Job] Second Engineer for NON DP AHTS vessel at Ryan Ship Management Pvt Ltd</title>
+  <company>Ryan Ship Management Pvt Ltd</company>
+  <location>Saudi Arabia</location>
+  <dc:date>2026-12-05 09:09:32</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/263831/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Ryan Ship Management Pvt Ltd&lt;/strong&gt; · 2nd Officer · Offshore fleet · 150 USD&lt;/p&gt;&lt;p&gt;Contract Duration: 120 days&lt;/p&gt;&lt;p&gt;Location: Saudi Arabia / ARAMCO&lt;/p&gt;&lt;p&gt;Certificates &amp;amp; Qualifications: STCW II/1 COC&lt;/p&gt;&lt;p&gt;Experience: 12 months of experience as a Second Officer on DSV / MPSV / AHTS / PSV vessels&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/263831/</link>
+  <title>[AI Job] Second Officer for 4 Point Mooring DSV Vessel (NON-DP) at Ryan Ship Management Pvt Ltd</title>
+  <company>Ryan Ship Management Pvt Ltd</company>
+  <location>Saudi Arabia</location>
+  <dc:date>2026-12-05 09:07:52</dc:date>
+ </item>
  <item rdf:about="https://maritime-union.com/job/263828/">
   <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Ryan Ship Management Pvt Ltd&lt;/strong&gt; · 2nd Officer · Offshore fleet · Saudi Arabia · 374 USD&lt;/p&gt;&lt;p&gt;Contract Duration: 90 days&lt;/p&gt;&lt;p&gt;Location: Saudi Arabia / ARAMCO&lt;/p&gt;&lt;p&gt;Certificates &amp;amp; Qualifications: STCW II/1 COC&lt;/p&gt;&lt;p&gt;Experience: 12 months of experience as a Second Officer DPO on DP2 DSV / ROV / MPSV vessels&lt;/p&gt;</description>
   <link>https://maritime-union.com/job/263828/</link>
