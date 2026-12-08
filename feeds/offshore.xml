@@ -6,6 +6,8 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://maritime-union.com/job/263836/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/263835/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/263832/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/263831/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/263828/"/>
@@ -27,6 +29,22 @@
    </rdf:Seq>
   </items>
  </channel>
+ <item rdf:about="https://maritime-union.com/job/263836/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Marine Agency ALPHA CREW&lt;/strong&gt; · 2nd Officer · Offshore fleet · United Kingdom · 545 USD&lt;/p&gt;&lt;p&gt;&lt;strong&gt;TOP&lt;/strong&gt; &lt;strong&gt;URGENT - 2O DPO - DSV DP2 - 420 GBP p/d&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Position: &lt;strong&gt;2O&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Vessel: &lt;strong&gt;DSV&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Salary: &lt;strong&gt;420 GBP p/d&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Joining: &lt;strong&gt;ASAP&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;To apply for this position, follow this link: &lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://my.alphacrew.com/job/14522&quot;&gt;https://my.alphacrew.com/job/14522&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt; Send your CV to &lt;a href=&quot;mailto:cv@alphacrew.com&quot;&gt;cv@alphacrew.com&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;&lt;a&gt;+380974006633&lt;/a&gt;&lt;/em&gt; ext. 112 Olga Tarasova&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/263836/</link>
+  <title>[AI Job] TOP URGENT - 2O DPO - DSV DP2 - 420 GBP p/d at Marine Agency ALPHA CREW</title>
+  <company>Marine Agency ALPHA CREW</company>
+  <location>United Kingdom</location>
+  <dc:date>2026-12-07 08:12:37</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/263835/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Ryan Ship Management Pvt Ltd&lt;/strong&gt; · Master · Offshore fleet · Saudi Arabia, Saudi Arabia · 325 USD&lt;/p&gt;&lt;p&gt;Contract Duration: 120 days&lt;/p&gt;&lt;p&gt;Location: Saudi Arabia / ARAMCO&lt;/p&gt;&lt;p&gt;Certificates &amp;amp; Qualifications: STCW II/2 COC&lt;/p&gt;&lt;p&gt;Experience: 24 months of experience as a Master on AHTS vessel with towing operation&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/263835/</link>
+  <title>[AI Job] Master for NON DP AHTS vessel at Ryan Ship Management Pvt Ltd</title>
+  <company>Ryan Ship Management Pvt Ltd</company>
+  <location>Saudi Arabia</location>
+  <dc:date>2026-12-07 06:33:30</dc:date>
+ </item>
  <item rdf:about="https://maritime-union.com/job/263832/">
   <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Ryan Ship Management Pvt Ltd&lt;/strong&gt; · 2nd Engineer · Offshore fleet · 150 USD&lt;/p&gt;&lt;p&gt;Contract Duration: 120 days&lt;/p&gt;&lt;p&gt;Location: Saudi Arabia / ARAMCO&lt;/p&gt;&lt;p&gt;Certificates &amp;amp; Qualifications: 2ND ENG COC&lt;/p&gt;&lt;p&gt;Experience: 12 months of experience as a Second Engineer on AHTS vessel&lt;/p&gt;</description>
   <link>https://maritime-union.com/job/263832/</link>
