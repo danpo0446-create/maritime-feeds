@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/233694/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/264681/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/264639/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/233694/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking an Oiler with at least 2 years of experience on similar vessels to join an ASD TUG operating in Saudi Arabia for Aramco. Requirements include a valid STCW, ILO Medical, and H2S certification. Candidates must possess a relevant III/5 certificate.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/233694/</link>
-  <title>[AI Job] Oiler Job on ASD TUG for Aramco</title>
+ <item rdf:about="https://maritime-union.com/job/264681/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Skilled mechanical fitters and welders are required for roles in commercial shipping, offshore vessels, and shipyard work. This position involves providing essential technical support and ensuring the operational integrity of marine assets. Further information regarding project specifics will be communicated to interested applicants.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/264681/</link>
+  <title>[AI Job] Mechanical Fitter / Welder Job - Marine</title>
   <company></company>
-  <location>Saudi Arabia</location>
-  <dc:date>2026-11-30 11:38:27</dc:date>
+  <location></location>
+  <dc:date>2026-12-08 12:31:38</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/264639/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Fitter/Welder is needed for a Handy Size vessel. The contract duration is 5-6 months, with joining on November 29, 0026. Salary is 2955 EURO. The owner is German.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/264639/</link>
+  <title>[AI Job] Fitter/Welder Job - Handy Size Vessel</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-08 12:31:38</dc:date>
  </item>
 </rdf:RDF>

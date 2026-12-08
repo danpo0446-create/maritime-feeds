@@ -6,16 +6,43 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/233702/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/264688/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/264686/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/264680/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/264679/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/233702/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced seafarers are sought for multiple positions on a bulk carrier operating in the Black Sea. Vacancies include Fitter, Chief Cook, Bosun, AB, Oiler, Ordinary Seaman, Messman, and Wiper, with salaries ranging from approximately $1500 to $2400 USD. Applicants must have prior experience in the same rank and vessel type, valid BST MSC 560, and certificates valid for over 18 months. Fluent English is required. Estimated joining dates are between December and January.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/233702/</link>
-  <title>[AI Job] Seafarer Jobs on Bulk Carrier - Various Ranks</title>
+ <item rdf:about="https://maritime-union.com/job/264688/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This vacancy concerns open positions on Ro-Ro PCTC series vessels. Interested candidates are invited to apply.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Ro-Ro PCTC&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/264688/</link>
+  <title>[AI Job] Ro-Ro PCTC Series Vacancies</title>
   <company></company>
   <location></location>
-  <dc:date>2026-11-30 16:18:17</dc:date>
+  <dc:date>2026-12-08 14:43:58</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/264686/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Explore diverse maritime careers across a wide range of vessels and professions with Wilhelmsen. Join a global crew of over 15,000 seafarers and contribute to shaping the future of the maritime industry. Opportunities are available for various roles at sea. Learn more and apply through the company&#x27;s careers page.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/264686/</link>
+  <title>[AI Job] Maritime Careers at Wilhelmsen</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-08 12:31:39</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/264680/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Ratings are needed to support operations on a range of vessels, including passenger and container ships, bulk carriers, Ro-Ro vessels, dredgers, supply vessels, and offshore units. This position is crucial for the effective functioning of commercial shipping and offshore projects. Specific project details will be shared with qualified candidates.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/264680/</link>
+  <title>[AI Job] Ratings Vacancy - Various Vessel Types</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-08 12:31:38</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/264679/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced officers are sought for various vessel types including passenger and container ships, bulk carriers, Ro-Ro vessels, dredgers, supply vessels, and offshore units. This role involves providing essential personnel support within the commercial shipping and offshore sectors. Further details on specific requirements and project scope will be provided upon inquiry.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/264679/</link>
+  <title>[AI Job] Officers Vacancy - Various Vessel Types</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-08 12:31:38</dc:date>
  </item>
 </rdf:RDF>
