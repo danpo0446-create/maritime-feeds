@@ -6,160 +6,79 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264685/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264683/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264677/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264676/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264668/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264667/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264661/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264660/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264659/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264658/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264651/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264650/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264649/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264648/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264643/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264642/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/264640/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/265863/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/265862/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/265851/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/265841/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/265839/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/265836/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/265834/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/265832/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/264685/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Second Engineers are constantly required, possessing a good level of English proficiency. This role supports the Chief Engineer in maintaining the vessel&#x27;s propulsion and auxiliary machinery, ensuring operational readiness.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264685/</link>
-  <title>[AI Job] Second Engineer Job - Various Vessels</title>
+ <item rdf:about="https://maritime-union.com/job/265863/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Georgia, Tbilisi&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An Engineer Mechanic position is available, related to the energy sector. This vacancy was collected from an external source.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Company:&lt;/strong&gt; GEORGIAN EMPLOYMENT GROUP, LLC&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Georgia, Tbilisi&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/265863/</link>
+  <title>[AI Job] Engineer Mechanic Vacancy</title>
+  <company></company>
+  <location>Georgia, Tbilisi</location>
+  <dc:date>2026-12-09 13:59:49</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/265862/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Aal Shipping is seeking experienced Chief Engineers to operate complex project cargo vessels on demanding international trades. Professionals are sought who can handle advanced cargo systems and lead operations to the highest standards.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Contract duration:&lt;/strong&gt; 4 months (+/- 1 month)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; Above-market salaries&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following requirements apply:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Senior officer experience&lt;/li&gt;&lt;li&gt;Ability to lead complex project cargo operations&lt;/li&gt;&lt;li&gt;Proficiency with advanced cargo systems&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/265862/</link>
+  <title>[AI Job] Chief Engineer Vacancy on MPP Heavy Lift Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
+  <dc:date>2026-12-09 13:59:49</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/264683/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Chief Engineers are constantly required for all types of main engines (ME). Candidates should possess experience with 2-stroke and 4-stroke engines. This role involves ensuring the efficient operation and maintenance of the vessel&#x27;s engine department.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264683/</link>
-  <title>[AI Job] Chief Engineer Job - All ME Vessels</title>
+ <item rdf:about="https://maritime-union.com/job/265851/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Chennai&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A PMS Engineer position is available in Chennai, as collected from an external source.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Chennai&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/265851/</link>
+  <title>[AI Job] PMS Engineer Job Vacancy</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
+  <location>Chennai</location>
+  <dc:date>2026-12-09 12:49:34</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/264677/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 3rd Engineer is needed for a bulker with a DWT of 95,000-170,000. The contract duration is 6 months plus/minus 1. The salary is $4000. Required experience includes rank on similar vessels and 2 years of experience with Australian ports entry.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264677/</link>
-  <title>[AI Job] 3rd Engineer Vacancy on Bulker</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/264676/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer is sought for a VLCC. The contract duration is 4 months, with joining between April and May. The salary is $14450. Candidates must have experience in rank on VLCCs and with MAN-B&amp;amp;W ME engines.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264676/</link>
-  <title>[AI Job] Chief Engineer Job on VLCC</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/264668/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking a 2nd Engineer for a VLCC. The contract is for 4 months, with joining between April and May. Salary is $11600. Candidates must have experience in rank on VLCCs and with MAN-B&amp;amp;W ME engines.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264668/</link>
-  <title>[AI Job] 2nd Engineer Job on VLCC</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/264667/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 3rd Engineer position is available on a VLCC. Joining is scheduled for April-May, with a contract duration of 5 months. The salary is $4700. Experience in rank on VLCCs and with MAN-B&amp;amp;W ME engines is required.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264667/</link>
-  <title>[AI Job] 3rd Engineer Job on VLCC</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/264661/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 4th Engineer position is open on a Container vessel. Joining is between January and December 2026, with a contract duration of 5 months +/- 1 month. The monthly salary is 3,600 USD.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264661/</link>
-  <title>[AI Job] 4th Engineer Vacancy on Container Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/264660/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 3rd Engineer is required for a Container vessel. The joining period is January to December 2026, with a contract of 5 months +/- 1 month. The offered salary is 4,200-4,400 USD.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264660/</link>
-  <title>[AI Job] 3rd Engineer Job on Container Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/264659/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking a 2nd Engineer for a Container vessel. Joining is scheduled for January-December 2026, with a contract duration of 4 months +/- 1 month. Salary is 8,100+ USD.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264659/</link>
+ <item rdf:about="https://maritime-union.com/job/265841/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A new project is open for crew to join a fleet of Container vessels owned by Dutch, German, Italian, and Swiss companies. This opportunity is specifically for Ukrainian crew members.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; 2nd Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 5500- 9500 USD pm&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 10/10 weeks on/off - 16/16 weeks on/off&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/265841/</link>
   <title>[AI Job] 2nd Engineer Vacancy on Container Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
+  <dc:date>2026-12-09 09:47:06</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/264658/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer position is open on a Container vessel. The joining period is January-December 2026, with a contract of 4 months +/- 1 month. Salary starts from 10,500+ USD.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264658/</link>
-  <title>[AI Job] Chief Engineer Job on Container Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/265839/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A new project is open for crew to join a fleet of Container vessels owned by Dutch, German, Italian, and Swiss companies. This opportunity is specifically for Ukrainian crew members.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 7500- 12600 USD pm&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 10/10 weeks on/off - 16/16 weeks on/off&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/265839/</link>
+  <title>[AI Job] Chief Engineer Vacancy on Container Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
+  <dc:date>2026-12-09 09:47:06</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/264651/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 4th Engineer is required for a Bulker vessel. Joining is between January and December 2026, with a contract of 6 months +/- 1 month. The offered salary is 3,200-3,500 USD.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264651/</link>
-  <title>[AI Job] 4th Engineer Vacancy on Bulker Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/265836/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A new project is open for crew to join a fleet of Bulkers owned by Dutch, German, Italian, and Swiss companies. This opportunity is specifically for Ukrainian crew members.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; 3rd Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 2500- 3800 USD pm&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 10/10 weeks on/off - 16/16 weeks on/off&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/265836/</link>
+  <title>[AI Job] 3rd Engineer Vacancy on Bulker</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
+  <dc:date>2026-12-09 09:47:06</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/264650/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;We are looking for a 3rd Engineer for a Bulker vessel. The joining period is January to December 2026, and the contract duration is 6 months +/- 1 month. Salary is 3,600-4,000 USD.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264650/</link>
-  <title>[AI Job] 3rd Engineer Job on Bulker Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/265834/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A new project is open for crew to join a fleet of Bulkers owned by Dutch, German, Italian, and Swiss companies. This opportunity is specifically for Ukrainian crew members.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; 2nd Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 5500- 9500 USD pm&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 10/10 weeks on/off - 16/16 weeks on/off&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/265834/</link>
+  <title>[AI Job] 2nd Engineer Vacancy on Bulker</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
+  <dc:date>2026-12-09 09:47:06</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/264649/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer position is open on a Bulker vessel. Joining is scheduled for January-December 2026, with a contract of 5 months +/- 1 month. The salary is 7,500-8,000 USD.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264649/</link>
-  <title>[AI Job] 2nd Engineer Vacancy on Bulker Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/265832/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A new project is open for crew to join a fleet of Bulkers owned by Dutch, German, Italian, and Swiss companies. This opportunity is specifically for Ukrainian crew members.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 7500- 12600 USD pm&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 10/10 weeks on/off - 16/16 weeks on/off&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/265832/</link>
+  <title>[AI Job] Chief Engineer Vacancy on Bulker</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/264648/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer is needed for a Bulker vessel. The joining period is January-December 2026, with a contract duration of 5 months +/- 1 month. The salary is 9,800-10,200 USD.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264648/</link>
-  <title>[AI Job] Chief Engineer Vacancy on Bulker Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/264643/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Opportunity for a Chief Engineer on a General Cargo vessel. The contract is for 4 months, with joining on November 22, 0026. The position is part of a package including 2nd Engineer, ETO, Fitter, Oiler, and Trainee Fitter. The owner is German.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264643/</link>
-  <title>[AI Job] Chief Engineer Vacancy - General Cargo Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/264642/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer is needed. The contract duration is 4 months, with joining on November 17, 0026. Experience with MAN B&amp;amp;W Main Engines is required. Salary is 7155 EURO. The owner is German.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264642/</link>
-  <title>[AI Job] 2nd Engineer Vacancy</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/264640/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking a 3rd Engineer for a Handy Size vessel. The contract is for 5 months +/- 1 month, with joining on December 10, 0026. Experience with MAN B&amp;amp;W Main Engines is required. Salary is as per COE. The owner is Japanese.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/264640/</link>
-  <title>[AI Job] 3rd Engineer Vacancy - Handy Size Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-08 12:31:38</dc:date>
+  <dc:date>2026-12-09 09:47:06</dc:date>
  </item>
 </rdf:RDF>
