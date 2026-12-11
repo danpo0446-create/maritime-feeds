@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/265874/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/265837/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/265827/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266040/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266029/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/265874/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Shore-based&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A shore-based position for an Electrical and Electronic Superintendent is available within the technical department of a dry bulk shipping company. This role involves overseeing the fleet&#x27;s electrical and electronic systems to ensure safety, reliability, and operational efficiency.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Role:&lt;/strong&gt; Electrical and Electronic Superintendent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Department:&lt;/strong&gt; Technical&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Dry bulk fleet&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Shore-based&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application Deadline:&lt;/strong&gt; November 16, 2026&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Key qualifications for this role include:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Degree in Electrical Engineering with at least three years of relevant shore-based experience, or ETO qualification with at least two years of seagoing service.&lt;/li&gt;&lt;li&gt;Good command of English and sound knowledge of vessel electrical and electronic systems and maritime regulations.&lt;/li&gt;&lt;li&gt;Strong communication, leadership, and problem-solving skills.&lt;/li&gt;&lt;li&gt;Experience in procurement and cost control.&lt;/li&gt;&lt;li&gt;Flexibility to travel and work irregular hours as required.&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/265874/</link>
-  <title>[AI Job] Electrical and Electronic Superintendent Job - Dry Bulk Fleet</title>
-  <company></company>
-  <location>Shore-based</location>
-  <dc:date>2026-12-09 19:41:29</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/265837/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A new project is open for crew to join a fleet of Bulkers owned by Dutch, German, Italian, and Swiss companies. This opportunity is specifically for Ukrainian crew members.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Electrician&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 3000- 6400 USD pm&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 10/10 weeks on/off - 16/16 weeks on/off&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/265837/</link>
-  <title>[AI Job] Electrician Vacancy on Bulker</title>
+ <item rdf:about="https://maritime-union.com/job/266040/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple technician roles are available for offshore operations, including Electrical, Instrument, Process, and Mechanical Technicians, as well as Senior Technician positions. Crane Operators and Offshore Medical Officers are also sought. This is an opportunity to join offshore operations.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266040/</link>
+  <title>[AI Job] Offshore Technician Jobs - Electrical, Instrument, Process, Mechanical</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-09 09:47:06</dc:date>
+  <dc:date>2026-12-10 21:16:45</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/265827/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A new project is open for crew to join a fleet of Oil/Chem Tankers owned by Dutch, German, Italian, and Swiss companies. This opportunity is specifically for Ukrainian crew members.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Electrician&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 3000- 6400 USD pm&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 10/10 weeks on/off - 16/16 weeks on/off&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/265827/</link>
-  <title>[AI Job] Electrician Vacancy on Oil/Chem Tanker</title>
+ <item rdf:about="https://maritime-union.com/job/266029/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An Electrical Technical Officer (ETO) is sought for a large container vessel (13000 TEUs, built 2023) with a MAN B&amp;amp;W 8G95ME-C10.6 main engine. The position requires good English, relevant experience on similar ships, and specific experience with MAN B&amp;amp;W ME engines. The contract duration is 6 months +/- 1 month, with a negotiable salary and family insurance benefits. Joining is expected in early February.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266029/</link>
+  <title>[AI Job] ETO Job on Large Container Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-09 09:47:05</dc:date>
+  <dc:date>2026-12-10 21:16:43</dc:date>
  </item>
 </rdf:RDF>

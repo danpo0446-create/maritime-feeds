@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/265867/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266009/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266008/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/265867/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Technical Superintendent / Reserve Officer has been collected from an external source.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Technical Superintendent / Reserve Officer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Document:&lt;/strong&gt; tic_resv.doc&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/265867/</link>
-  <title>[AI Job] Technical Superintendent Vacancy</title>
+ <item rdf:about="https://maritime-union.com/job/266009/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mumbai, India&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy is available for a Technical Superintendent on a bulk carrier fleet. This shore-based role supports the maritime transport industry and global commerce.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Technical Superintendent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Bulk&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Mumbai, India&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Full-time&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Candidate Type:&lt;/strong&gt; Professional, Open to Seafarers&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266009/</link>
+  <title>[AI Job] Technical Superintendent Job - Bulk Carrier Fleet</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-09 15:10:40</dc:date>
+  <location>Mumbai, India</location>
+  <dc:date>2026-12-10 18:21:59</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266008/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mumbai, India&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy exists for a Technical Superintendent role focused on bulk carriers, collected from an external source.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Technical Superintendent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Bulk&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Mumbai, India&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Job Type:&lt;/strong&gt; Full-time&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Candidate Type:&lt;/strong&gt; Professional, Open to Seafarers&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266008/</link>
+  <title>[AI Job] Technical Superintendent (Bulk) Vacancy</title>
+  <company></company>
+  <location>Mumbai, India</location>
+  <dc:date>2026-12-10 16:58:50</dc:date>
  </item>
 </rdf:RDF>

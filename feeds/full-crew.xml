@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/265870/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/265858/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/265853/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266019/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266012/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/265870/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Chattogram, Bangladesh&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Opportunities are available for office-based roles within the company&#x27;s operations in Chattogram. Interested individuals can register their interest for positions in agency operations, freight forwarding, documentation, and accounts.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Chattogram, Bangladesh&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application:&lt;/strong&gt; Send CV with the role of interest in the subject line.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Consideration for future openings is based on CV submission.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/265870/</link>
-  <title>[AI Job] Office Positions Registration</title>
-  <company></company>
-  <location>Chattogram, Bangladesh</location>
-  <dc:date>2026-12-09 16:16:07</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/265858/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Wilhelmsen is seeking motivated graduates and young professionals for its global graduate programme focused on innovation and sustainability within the maritime industry. This 24-month rotational programme offers a unique opportunity to shape the future of maritime through technology and collaboration.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Programme Duration:&lt;/strong&gt; 24 months&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Programme Start:&lt;/strong&gt; 2025&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Rotations:&lt;/strong&gt; Across various internal divisions&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Project Involvement:&lt;/strong&gt; Graduates will own projects and collaborate globally&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Company Culture:&lt;/strong&gt; Exposure to 125 nationalities and a global working environment&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Specific requirements for this programme are not detailed in the source text.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/265858/</link>
-  <title>[AI Job] Graduate Program in Maritime Innovation</title>
+ <item rdf:about="https://maritime-union.com/job/266019/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Qualified seafarers of all ranks are sought for a Ro-Ro vessel operating between Mersin and Cyprus. Previous experience on Ro-Ro vessels is preferred, and senior positions require more than 12 months of time in rank. All applicants must possess valid certificates relevant to their position.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266019/</link>
+  <title>[AI Job] Seafarer Vacancies on Ro-Ro Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-09 12:49:35</dc:date>
+  <dc:date>2026-12-10 21:16:42</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/265853/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A maritime crewing agency is forming a reserve pool of specialists for potential future onboard roles. This opportunity is for individuals who are physically and mentally strong, seeking engaging and exciting work.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Application:&lt;/strong&gt; Submit your resume to the crewing department.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The company is currently building a talent pool for future maritime positions.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Physical and mental strength are emphasized for onboard roles.&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/265853/</link>
-  <title>[AI Job] Maritime Crew Reserve Application</title>
+ <item rdf:about="https://maritime-union.com/job/266012/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Zodiac Maritime is seeking new talent to join its expanding and diversifying fleet. This is an opportunity for seafarers to contribute to efficient and reliable service delivery.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Contact:&lt;/strong&gt; •••&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application:&lt;/strong&gt; Complete the application link or email CV to the closest Manning Office.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Support:&lt;/strong&gt; Assistance available for issues with the online application form.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The company is interested in candidates for its cadet programme.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Programme:&lt;/strong&gt; Cadet programme open to all nationalities.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application:&lt;/strong&gt; Send application and relevant person will be in touch.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266012/</link>
+  <title>[AI Job] Maritime Vacancies at Zodiac Maritime</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-09 12:49:34</dc:date>
+  <dc:date>2026-12-10 18:22:00</dc:date>
  </item>
 </rdf:RDF>
