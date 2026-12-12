@@ -6,25 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266009/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266008/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266102/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266101/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266091/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266009/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mumbai, India&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy is available for a Technical Superintendent on a bulk carrier fleet. This shore-based role supports the maritime transport industry and global commerce.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Technical Superintendent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Bulk&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Mumbai, India&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Full-time&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Candidate Type:&lt;/strong&gt; Professional, Open to Seafarers&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266009/</link>
-  <title>[AI Job] Technical Superintendent Job - Bulk Carrier Fleet</title>
+ <item rdf:about="https://maritime-union.com/job/266102/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for long-term project in bulk cargo terminal and port operations in Saudi Arabia. Roles include Superintendents, Supervisors, Foremen, Ship Crane Operators, and Tally Clerks. Previous experience in bulk cargo and container terminals is required. Shortlisting is currently underway.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266102/</link>
+  <title>[AI Job] Port Operations Jobs - Bulk Cargo Terminal</title>
   <company></company>
-  <location>Mumbai, India</location>
-  <dc:date>2026-12-10 18:21:59</dc:date>
+  <location>Saudi Arabia</location>
+  <dc:date>2026-12-11 20:36:47</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266008/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mumbai, India&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy exists for a Technical Superintendent role focused on bulk carriers, collected from an external source.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Technical Superintendent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Bulk&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Mumbai, India&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Job Type:&lt;/strong&gt; Full-time&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Candidate Type:&lt;/strong&gt; Professional, Open to Seafarers&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266008/</link>
-  <title>[AI Job] Technical Superintendent (Bulk) Vacancy</title>
+ <item rdf:about="https://maritime-union.com/job/266101/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Vessel Manager required to oversee the technical management and performance of a container vessel fleet. Based in Lower Saxony. Further details and application via the provided link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266101/</link>
+  <title>[AI Job] Vessel Manager Job - Container Fleet</title>
   <company></company>
-  <location>Mumbai, India</location>
-  <dc:date>2026-12-10 16:58:50</dc:date>
+  <location></location>
+  <dc:date>2026-12-11 20:36:47</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266091/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Singapore&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;MTM Ship Management Pte Ltd is seeking a Marine Superintendent for a Bulk Carrier position based in Singapore. This role is available due to the company&#x27;s anticipated growth.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Bulk Carrier&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Singapore&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266091/</link>
+  <title>[AI Job] Marine Superintendent Vacancy - Bulk Carrier</title>
+  <company></company>
+  <location>Singapore</location>
+  <dc:date>2026-12-11 18:16:30</dc:date>
  </item>
 </rdf:RDF>

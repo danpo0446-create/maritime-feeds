@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266036/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266035/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266033/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266119/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266118/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266036/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A full-time position for an All-Round Yacht Stewardess is available, offering 60 days of leave. The role is onboard a yacht, potentially serving the yacht owner or representative. Based in Ibiza, this is a great opportunity for experienced individuals in the yachting industry.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266036/</link>
-  <title>[AI Job] Yacht Stewardess Job - Ibiza</title>
+ <item rdf:about="https://maritime-union.com/job/266119/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Marine Electrician position is available on a yacht in Vancouver, BC. The offered salary ranges from $58 to $60 per hour. This is a permanent, day shift role.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266119/</link>
+  <title>[AI Job] Marine Electrician Job - Yacht</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-10 21:16:45</dc:date>
+  <dc:date>2026-12-11 20:36:50</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266035/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Skilled and experienced professionals are sought for career opportunities on yachts. This role offers a chance to build a career and explore new horizons. Opportunities are available in the UAE, US, USA, UK, Saudi Arabia, and Qatar.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266035/</link>
-  <title>[AI Job] Hospitality and Marine Careers on Yachts</title>
-  <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-10 21:16:45</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266033/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A full-time position for an All-Round Yacht Stewardess is available, offering 60 days of leave. The role involves working directly for the Yacht Owner or Yacht Representative. This is an onboard position.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266033/</link>
-  <title>[AI Job] Yacht Stewardess Job - Yacht Owner/Yacht Rep</title>
+ <item rdf:about="https://maritime-union.com/job/266118/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Deckhand position is available on a 50m private/charter yacht for the Mediterranean season. Key requirements include experience relevant to yacht operations. This role offers a contract duration suitable for the season&#x27;s demands.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266118/</link>
+  <title>[AI Job] Deckhand Job - 50m Private/Charter Yacht</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-10 21:16:44</dc:date>
+  <dc:date>2026-12-11 20:36:50</dc:date>
  </item>
 </rdf:RDF>

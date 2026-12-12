@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266044/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266105/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266094/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266044/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Cook position is available for an onshore role in the North Sea. The temporary contract is for 2 weeks, with a joining date of December 16, 2026.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266044/</link>
-  <title>[AI Job] Cook Vacancy - Onshore (North Sea)</title>
+ <item rdf:about="https://maritime-union.com/job/266105/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple crew positions are available for offshore vessels. Seeking Bosuns, Able Seamen, Cooks, and Messmen. Interested candidates are invited to apply via the provided link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266105/</link>
+  <title>[AI Job] Offshore Vessel Crew Vacancies: Bosun, AB, Cook, Messman</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-10 21:16:46</dc:date>
+  <dc:date>2026-12-11 20:36:48</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266094/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Cook position is available for vessels primarily operating in the Africa region. The role involves catering duties onboard. Please submit applications via email or phone. No voyages to Russia or Ukraine are scheduled.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266094/</link>
+  <title>[AI Job] Cook Vacancy for Vessels Operating in Africa</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-11 20:36:46</dc:date>
  </item>
 </rdf:RDF>

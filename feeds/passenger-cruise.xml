@@ -6,43 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266034/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266020/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266007/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266006/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266107/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266034/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;International hospitality professionals are sought for career opportunities with MSC Cruises. The recruitment event will take place in Kochi, India, on 5 February 2027. Candidates will be selected based on merit. Interested individuals are encouraged to apply via the provided link for consideration.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266034/</link>
-  <title>[AI Job] Hospitality Jobs on MSC Cruise Ships</title>
+ <item rdf:about="https://maritime-union.com/job/266107/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Azamara Cruises is advertising international career opportunities across marine engineering, hospitality, culinary services, guest relations, and financial management on their cruise ships. Available positions include 1st Engineer, 2nd Engineer, Commis Chef, Commis Pastry, Guest Relations Officer, and Manager, Treasury. Opportunities are located worldwide.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266107/</link>
+  <title>[AI Job] Cruise Ship Jobs - Azamara Cruises</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-10 21:16:44</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266020/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Technical Superintendent position is available for cruise vessels, based in Hamburg, Germany. The role requires a relevant engineering degree or Chief Engineer qualification, extensive sailing experience as a Senior Officer on cruise ships, or shore-based experience in cruise operations. Strong knowledge of marine regulations, dry-dock planning, and budget management is essential. The position offers flexible working hours, home-office options, and 28 days of annual leave.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266020/</link>
-  <title>[AI Job] Technical Superintendent Job - Cruise Vessels</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-10 21:16:42</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266007/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A career opportunity is available for a Commis de Rang position aboard a cruise vessel. This role is part of the Restaurant department.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Commis de Rang&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Department:&lt;/strong&gt; Restaurant&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Cruise Ship&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266007/</link>
-  <title>[AI Job] Commis de Rang Job - Cruise Ship</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-10 16:58:50</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266006/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for an operational 2nd Engineer with passenger experience, preferably polar expedition experience, has been collected from an external source.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; 2nd Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel type:&lt;/strong&gt; Passenger / Expedition&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; January&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266006/</link>
-  <title>[AI Job] 2nd Engineer Job on Passenger Expedition Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-10 15:37:56</dc:date>
+  <dc:date>2026-12-11 20:36:48</dc:date>
  </item>
 </rdf:RDF>

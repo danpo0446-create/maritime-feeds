@@ -6,25 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266040/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266029/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266130/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266128/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266114/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266040/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple technician roles are available for offshore operations, including Electrical, Instrument, Process, and Mechanical Technicians, as well as Senior Technician positions. Crane Operators and Offshore Medical Officers are also sought. This is an opportunity to join offshore operations.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266040/</link>
-  <title>[AI Job] Offshore Technician Jobs - Electrical, Instrument, Process, Mechanical</title>
+ <item rdf:about="https://maritime-union.com/job/266130/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Marine Electrician 1/C is sought for a position in Norfolk, VA. The role involves installing, testing, and repairing shipboard electrical systems, including power distribution, motors, and controllers. Responsibilities include reading schematics, running cable, troubleshooting electrical issues, and installing temporary services. A minimum of 5 years of relevant experience is required. Compensation is $25-$27 per hour, with an additional $140 per diem for non-local employees.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266130/</link>
+  <title>[AI Job] Marine Electrician Job in Norfolk, VA</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-10 21:16:45</dc:date>
+  <dc:date>2026-12-11 20:36:51</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266029/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An Electrical Technical Officer (ETO) is sought for a large container vessel (13000 TEUs, built 2023) with a MAN B&amp;amp;W 8G95ME-C10.6 main engine. The position requires good English, relevant experience on similar ships, and specific experience with MAN B&amp;amp;W ME engines. The contract duration is 6 months +/- 1 month, with a negotiable salary and family insurance benefits. Joining is expected in early February.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266029/</link>
-  <title>[AI Job] ETO Job on Large Container Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266128/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A hiring event is being held for various skilled trades positions, including shipfitters, welders, deck electricians, sheetmetal workers, pipefitters, outside machinists, riggers, marine painters, insulators, and blasters. These roles are crucial for building Navy aircraft carriers and submarines. Both experienced and entry-level candidates are encouraged to apply. Qualified individuals may receive on-the-spot interviews and potential contingent job offers, with sign-on bonuses available for experienced hires. Pre-application online is required before attending the event.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266128/</link>
+  <title>[AI Job] Skilled Trades Hiring Event for Shipbuilding</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-10 21:16:43</dc:date>
+  <dc:date>2026-12-11 20:36:51</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266114/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An Electrical Technical Officer (ETO) is sought for a container vessel with a capacity of 50532 DWT / 4250 TEUs. The position requires experience with MAN B&amp;amp;W 2-stroke engines and relevant experience in rank on similar ships. Effective English communication and experience in a multinational working environment are essential. The contract duration is 4 months +/- 1, with a negotiable salary. Joining is expected in mid-January.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266114/</link>
+  <title>[AI Job] ETO Job - Container Ship</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-11 20:36:49</dc:date>
  </item>
 </rdf:RDF>

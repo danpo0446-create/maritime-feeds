@@ -6,34 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266017/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266015/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/265996/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266095/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266017/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking an Able Seaman (AB) for a 3000 Grt cargo vessel. Joining is expected from Europe. The offered salary is 1100 USD. This position is for experienced candidates.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266017/</link>
-  <title>[AI Job] AB Seaman Job on 3000 Grt Cargo Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266095/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking an experienced AB/AB-Bosun for a General Cargo/MPP vessel operating in the Mediterranean Sea. The contract duration is 3 months, with joining expected in early January 2027. A monthly salary of €2,800 is offered, negotiable. Previous experience in rank is required for this direct employment opportunity.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266095/</link>
+  <title>[AI Job] AB / AB-BOSUN Job on General Cargo Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-10 21:16:41</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266015/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A number of seafarers are sought for positions on various vessels, including bulk carriers. These roles offer a standard contract duration with potential for flexibility.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Ordinary Seaman&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel type:&lt;/strong&gt; BULK CARRIER&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract duration:&lt;/strong&gt; 6 months +1 /-1 months&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266015/</link>
-  <title>[AI Job] Ordinary Seaman Vacancy on Bulk Carrier</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-10 19:38:13</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/265996/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Bosun or Stage 3 Crane Operator is sought for an Accommodation Vessel in South America. The position requires mobilization on December 17th for a 30-day contract. Essential qualifications include STCW, BOSIET, a valid offshore medical, and relevant certificates for Crane Operator and Bosun roles.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/265996/</link>
-  <title>[AI Job] Bosun / Crane Operator Job on Accommodation Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-10 12:41:35</dc:date>
+  <dc:date>2026-12-11 20:36:46</dc:date>
  </item>
 </rdf:RDF>

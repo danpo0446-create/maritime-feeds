@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266023/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266103/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266099/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266023/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 4th Engineer is sought for a large container vessel (140000 DWT / 13000 TEUs) built in 2023, featuring a MAN B&amp;amp;W 8G95ME-C10.6 engine. The position requires good English and relevant experience on similar ships with MAN B&amp;amp;W ME engines. Joining is expected in early February for a contract duration of 6 months +/- 1. Salary is negotiable.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266023/</link>
-  <title>[AI Job] 4th Engineer Job - Large Container Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266103/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Naval Architect with 8+ years of experience in basic or detail design is sought for a role involving ship type development, performance calculation, and hull form optimization. Responsibilities include leading design phases from concept to detail, coordinating technical interfaces, and reviewing documentation. Experience with complex vessel types like large container ships, LNG carriers, or cruise ships, and offshore projects is preferred. Strong English proficiency and communication skills are required.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266103/</link>
+  <title>[AI Job] Naval Architect Job - Ship Design &amp; Engineering</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-10 21:16:42</dc:date>
+  <dc:date>2026-12-11 20:36:48</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266099/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Third Engineer position is available on a Container Vessel. The role offers a salary of $4,500 per month, with joining scheduled for December 22, 2026. This is a contract opportunity for qualified seafarers.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266099/</link>
+  <title>[AI Job] Third Engineer Job on Container Vessel</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-11 20:36:47</dc:date>
  </item>
 </rdf:RDF>

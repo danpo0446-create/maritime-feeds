@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/265868/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/265865/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266089/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/265868/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Ticketing Reservations role is available. This position is collected from an external source and pertains to the maritime industry.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Ticketing Reservations&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/265868/</link>
-  <title>[AI Job] Ticketing Reservations Vacancy</title>
+ <item rdf:about="https://maritime-union.com/job/266089/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; British Columbia Coast&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;The British Columbia Coast Pilots Ltd. is seeking individuals to join their team as Marine Pilots. This is a highly rewarding career path focused on ensuring the safety of British Columbia&#x27;s waters.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Marine Pilot&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; British Columbia Coast&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Company:&lt;/strong&gt; The British Columbia Coast Pilots Ltd.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interested candidates are encouraged to learn more about this exciting career opportunity.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Extensive training and localized knowledge are essential.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266089/</link>
+  <title>[AI Job] Marine Pilot Vacancy - British Columbia Coast</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-09 15:10:40</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/265865/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This vacancy was collected from an external source for a Business Development role.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;File:&lt;/strong&gt; biz_dev.doc&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/265865/</link>
-  <title>[AI Job] Business Development Job</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-09 15:10:39</dc:date>
+  <location>British Columbia Coast</location>
+  <dc:date>2026-12-11 18:16:30</dc:date>
  </item>
 </rdf:RDF>

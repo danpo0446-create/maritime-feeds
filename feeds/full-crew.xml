@@ -6,25 +6,61 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266019/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266012/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266106/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266100/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266098/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266092/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266090/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266088/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266019/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Qualified seafarers of all ranks are sought for a Ro-Ro vessel operating between Mersin and Cyprus. Previous experience on Ro-Ro vessels is preferred, and senior positions require more than 12 months of time in rank. All applicants must possess valid certificates relevant to their position.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266019/</link>
-  <title>[AI Job] Seafarer Vacancies on Ro-Ro Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266106/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Deck officers and ratings are sought for maritime roles. Positions include Second Officer, Third Officer, Bosun, Pumpman, Able Seaman, and Ordinary Seaman. Applicants must possess relevant certificates of competency, STCW training, and valid medicals. Registration and application are to be completed via the company&#x27;s website.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266106/</link>
+  <title>[AI Job] Deck Crew Vacancies: Officers and Ratings</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-10 21:16:42</dc:date>
+  <dc:date>2026-12-11 20:36:48</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266012/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Zodiac Maritime is seeking new talent to join its expanding and diversifying fleet. This is an opportunity for seafarers to contribute to efficient and reliable service delivery.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Contact:&lt;/strong&gt; •••&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application:&lt;/strong&gt; Complete the application link or email CV to the closest Manning Office.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Support:&lt;/strong&gt; Assistance available for issues with the online application form.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The company is interested in candidates for its cadet programme.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Programme:&lt;/strong&gt; Cadet programme open to all nationalities.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application:&lt;/strong&gt; Send application and relevant person will be in touch.&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266012/</link>
-  <title>[AI Job] Maritime Vacancies at Zodiac Maritime</title>
+ <item rdf:about="https://maritime-union.com/job/266100/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime job opportunities are available across various vessel types including Bulk Carriers, Container Ships, Tankers, and LNG Carriers. Positions range from Captain and Chief Engineer to Able Seaman and Messman. Interested candidates should download The Hood app to access client job portals and apply directly. Further details on specific roles and application links are provided through the app.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266100/</link>
+  <title>[AI Job] Maritime Job Vacancies - Various Ranks and Vessels</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-10 18:22:00</dc:date>
+  <dc:date>2026-12-11 20:36:47</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266098/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Deck Training Seaman (DTS) position is available on a Panama-flagged container ship with a GRT of 16,129. The offered salary is USD 500. Freshers are encouraged to apply for this role, presenting a chance to commence a career in the maritime sector. This is an excellent opportunity for individuals seeking entry-level positions at sea.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266098/</link>
+  <title>[AI Job] Deck Training Seaman Job on Container Ship</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-11 20:36:47</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266092/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Singapore&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;MTM Ship Management Pte Ltd is seeking applications for various sea career opportunities from foreign nationals. This is an opportunity to join their fleet and contribute to maritime operations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Singapore&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266092/</link>
+  <title>[AI Job] Maritime Job Vacancies at MTM Ship Management</title>
+  <company></company>
+  <location>Singapore</location>
+  <dc:date>2026-12-11 18:16:30</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266090/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Singapore&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;MTM Ship Management Pte Ltd is seeking applications for various maritime positions at sea for international and Filipino crew. This is an opportunity to join their fleet and contribute to ship operations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Singapore&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266090/</link>
+  <title>[AI Job] Maritime Careers at Sea</title>
+  <company></company>
+  <location>Singapore</location>
+  <dc:date>2026-12-11 18:16:30</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266088/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Singapore &amp;amp; Mumbai Office (Ashore), At Sea (Various Nationalities &amp;amp; Filipino Crew)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This vacancy collection pertains to opportunities within MTM Ship Management Pte Ltd, offering roles both ashore in their Singapore and Mumbai offices, and at sea for various nationalities and Filipino crew.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Singapore &amp;amp; Mumbai Office (Ashore), At Sea (Various Nationalities &amp;amp; Filipino Crew)&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266088/</link>
+  <title>[AI Job] Maritime Careers Ashore &amp; At Sea</title>
+  <company></company>
+  <location>Singapore &amp; Mumbai Office (Ashore), At Sea (Various Nationalities &amp; Filipino Crew)</location>
+  <dc:date>2026-12-11 18:16:30</dc:date>
  </item>
 </rdf:RDF>
