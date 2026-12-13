@@ -6,16 +6,52 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266134/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266216/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266207/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266193/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266180/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266173/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266134/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Chief Officer (SDPO) is sought for a Cable Laying Vessel. Immediate joining is required in Saudi Arabia. Candidates must possess relevant experience and certifications, including a Certificate of Competency and IMCA Logbook.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266134/</link>
+ <item rdf:about="https://maritime-union.com/job/266216/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Chief Officer (SDPO) is sought for a Cable Laying Vessel operating in Saudi Arabia. Immediate joining is required. The role involves responsibilities typical of a senior deck officer on specialized offshore vessels. Candidates should possess relevant certifications and experience.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266216/</link>
   <title>[AI Job] Chief Officer SDPO Job on Cable Laying Vessel</title>
   <company></company>
   <location>Saudi Arabia</location>
-  <dc:date>2026-12-11 20:36:52</dc:date>
+  <dc:date>2026-12-12 20:58:06</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266207/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for Handymax/Panamax Bulk Carrier vessels, including Master, Chief Officer, Second Officer, Third Officer, Chief Engineer, Second Engineer, Third Engineer, Junior Fourth Engineer, ETR, Assistant Electrician, Bosun, AB, OS, Oiler, Fitter, Wiper, Chief Cook, and Catering Boy. Interested candidates should follow the provided link to submit their resumes.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266207/</link>
+  <title>[AI Job] Bulk Carrier Officer &amp; Rating Vacancies</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-12 20:58:04</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266193/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Third Officer position is available on a Container Vessel. The role offers a monthly salary of $3,300 – $3,400. Joining is scheduled for December 22, 2026. This opportunity is for experienced seafarers seeking a role within the maritime industry.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266193/</link>
+  <title>[AI Job] Third Officer Job on Container Vessel</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-12 20:58:01</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266180/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Tankerska Plovidba d.d. is seeking experienced maritime professionals for various roles. This opening is for a Master position on a bulk carrier.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Master&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Bulk carrier&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266180/</link>
+  <title>[AI Job] Master Vacancy on Bulk Carrier</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-12 20:12:52</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266173/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; New Westminster, BC&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opportunity exists for a Mate within the marine trades sector, as advertised by Fraser Pile &amp;amp; Dredge Limited. This role is associated with their dredging and marine construction operations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Mate&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; New Westminster, BC&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Union:&lt;/strong&gt; The Canadian Merchant Service Guild&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266173/</link>
+  <title>[AI Job] Mate Vacancy - Marine Trades</title>
+  <company></company>
+  <location>New Westminster, BC</location>
+  <dc:date>2026-12-12 17:47:47</dc:date>
  </item>
 </rdf:RDF>

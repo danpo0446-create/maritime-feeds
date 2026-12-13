@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266103/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266099/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266171/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266103/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Naval Architect with 8+ years of experience in basic or detail design is sought for a role involving ship type development, performance calculation, and hull form optimization. Responsibilities include leading design phases from concept to detail, coordinating technical interfaces, and reviewing documentation. Experience with complex vessel types like large container ships, LNG carriers, or cruise ships, and offshore projects is preferred. Strong English proficiency and communication skills are required.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266103/</link>
-  <title>[AI Job] Naval Architect Job - Ship Design &amp; Engineering</title>
+ <item rdf:about="https://maritime-union.com/job/266171/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a 1st Class Marine Engineer has been advertised for service on sealift vessels operated by Transport Nanuk Incorporated. This role is part of an innovative marine training and employment program.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; 1st Class Marine Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Sealift&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employer:&lt;/strong&gt; Transport Nanuk Incorporated&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266171/</link>
+  <title>[AI Job] 1st Class Marine Engineer Job - Sealift Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-11 20:36:48</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266099/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Third Engineer position is available on a Container Vessel. The role offers a salary of $4,500 per month, with joining scheduled for December 22, 2026. This is a contract opportunity for qualified seafarers.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266099/</link>
-  <title>[AI Job] Third Engineer Job on Container Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-11 20:36:47</dc:date>
+  <dc:date>2026-12-12 17:47:47</dc:date>
  </item>
 </rdf:RDF>

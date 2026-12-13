@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266089/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266186/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266170/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266089/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; British Columbia Coast&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;The British Columbia Coast Pilots Ltd. is seeking individuals to join their team as Marine Pilots. This is a highly rewarding career path focused on ensuring the safety of British Columbia&#x27;s waters.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Marine Pilot&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; British Columbia Coast&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Company:&lt;/strong&gt; The British Columbia Coast Pilots Ltd.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interested candidates are encouraged to learn more about this exciting career opportunity.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Extensive training and localized knowledge are essential.&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266089/</link>
-  <title>[AI Job] Marine Pilot Vacancy - British Columbia Coast</title>
+ <item rdf:about="https://maritime-union.com/job/266186/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Korčula, Croatia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A general application is open for seafarers to join Korkyra Shipping&#x27;s fleet. Interested candidates are invited to submit their professional details for potential future opportunities within the company&#x27;s maritime operations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Korčula, Croatia&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266186/</link>
+  <title>[AI Job] Maritime Job Application</title>
   <company></company>
-  <location>British Columbia Coast</location>
-  <dc:date>2026-12-11 18:16:30</dc:date>
+  <location>Korčula, Croatia</location>
+  <dc:date>2026-12-12 20:12:53</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266170/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Gent&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Kaaibediende position has been posted by Stukwerkers Havenbedrijf N.V. in Gent. This role is advertised as a full-time opportunity.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Kaaibediende&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Gent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Full Time&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266170/</link>
+  <title>[AI Job] Kaaibediende Job in Gent</title>
+  <company></company>
+  <location>Gent</location>
+  <dc:date>2026-12-12 16:37:21</dc:date>
  </item>
 </rdf:RDF>
