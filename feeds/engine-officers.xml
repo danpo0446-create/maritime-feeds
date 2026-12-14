@@ -6,16 +6,61 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266171/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266280/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266279/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266270/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266269/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266263/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266259/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266171/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a 1st Class Marine Engineer has been advertised for service on sealift vessels operated by Transport Nanuk Incorporated. This role is part of an innovative marine training and employment program.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; 1st Class Marine Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Sealift&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employer:&lt;/strong&gt; Transport Nanuk Incorporated&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266171/</link>
-  <title>[AI Job] 1st Class Marine Engineer Job - Sealift Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266280/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Avin International S.A. is seeking a qualified 2nd Engineer for their fleet. This is an opportunity to join a reputable shipping company.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; 2nd Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application Form:&lt;/strong&gt; 2nd Engineer&#x27;s Application Form&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266280/</link>
+  <title>[AI Job] 2nd Engineer Vacancy</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-12 17:47:47</dc:date>
+  <dc:date>2026-12-13 16:30:21</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266279/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opportunity is available for a 2nd Engineer to join a maritime fleet. This role is for individuals seeking shipboard employment within the maritime industry.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; 2nd Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application Form:&lt;/strong&gt; 2nd Engineer&#x27;s Application Form&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266279/</link>
+  <title>[AI Job] 2nd Engineer Vacancy</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-13 16:30:21</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266270/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Marine Engineer is sought for a major land reclamation project in Safaniyah, Saudi Arabia. The role requires a Bachelor&#x27;s degree in a relevant field and over 8 years of marine construction experience, with at least 3 years in dredging, land reclamation, or port/jetty projects. Previous Saudi Aramco experience is mandatory, along with familiarity with barges, tugs, vessels, and diving operations. Strong English communication and technical reporting skills are essential for this site-based position.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266270/</link>
+  <title>[AI Job] Marine Engineer Job - Land Reclamation Project</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-13 14:01:08</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266269/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Marine Engineer is sought for a major land reclamation project in Safaniyah, Saudi Arabia. The role requires a Bachelor&#x27;s degree in a relevant field and over 8 years of marine construction experience, including at least 3 years in dredging or port projects. Previous Saudi Aramco experience is mandatory. Responsibilities include managing marine operations and ensuring environmental protection. This position is based at the Safaniyah project site.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266269/</link>
+  <title>[AI Job] Marine Engineer Job - Land Reclamation Project</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-13 14:01:08</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266263/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Opportunities are available for Chief Engineers, Second Engineers, ETOs, Second Mates, and Third Engineers on a fleet of Container and Bulk Carriers. The company offers flexible terms and conditions, with fast-track promotion prospects for eligible officers. This is a chance to utilize NRE days and advance your maritime career.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266263/</link>
+  <title>[AI Job] Engineers &amp; Officers for Container &amp; Bulk Carriers</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-13 14:01:07</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266259/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Hapag-Lloyd is seeking a Second Engineer to join their fleet of modern container ships. This role offers the opportunity to grow skills with advanced technology and build expertise within a professional crew environment.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Second Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Container Ship&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Department:&lt;/strong&gt; Engine&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following are the requirements for this position:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Experience in maintaining high standards and driving the future of sustainable shipping.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266259/</link>
+  <title>[AI Job] Second Engineer Vacancy on Container Ship</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-13 12:54:59</dc:date>
  </item>
 </rdf:RDF>
