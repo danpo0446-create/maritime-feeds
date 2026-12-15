@@ -6,34 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266293/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266278/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266271/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266391/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266387/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266366/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266293/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Saos Ferries is seeking applications for potential crew positions on their ferry fleet. Interested individuals are invited to submit their resumes for consideration when suitable roles become available.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Company:&lt;/strong&gt; Saos Ferries&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Ferry&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application Method:&lt;/strong&gt; Submit CV to •••&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266293/</link>
-  <title>[AI Job] Ferry Crew Vacancies at Saos Ferries</title>
+ <item rdf:about="https://maritime-union.com/job/266391/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Norway (Oslo to Tromsø)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Norled is seeking new colleagues for various roles, including Sailor positions on their fleet of ferries and express boats operating across Norway.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Sailor&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Ferry, Express Boat&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract:&lt;/strong&gt; Full-time, Part-time, Summer Job&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Norway (Oslo to Tromsø)&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266391/</link>
+  <title>[AI Job] Sailor Vacancy on Ferries and Express Boats</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-13 20:03:03</dc:date>
+  <location>Norway (Oslo to Tromsø)</location>
+  <dc:date>2026-12-15 07:22:59</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266278/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Rügen&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Captain position on a ferry vessel has been posted by FRS Weiße Flotte GmbH. This role is based in Rügen.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Schiffsführer (Captain)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Ferry&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Rügen&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266278/</link>
-  <title>[AI Job] Schiffsführer (Captain) Job - Ferry</title>
+ <item rdf:about="https://maritime-union.com/job/266387/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Norway&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Norled is seeking several individuals to join their team for various roles on their fleet of ferries and fast ferries. These positions are available on a full-time, part-time, or summer job basis.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Matros (Ordinary Seaman)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Ferry, Fast Ferry&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Norway&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Full-time, Part-time, Summer Job&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266387/</link>
+  <title>[AI Job] Deck Rating (Ordinary Seaman) Vacancy on Ferry</title>
   <company></company>
-  <location>Rügen</location>
-  <dc:date>2026-12-13 15:18:57</dc:date>
+  <location>Norway</location>
+  <dc:date>2026-12-15 07:22:59</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266271/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Viking Cruises is offering numerous career opportunities aboard their fleet of river and ocean vessels. Positions include various officer ranks, engineers, deck ratings, catering staff, and hospitality roles. Candidates passionate about the maritime industry and providing exceptional guest experiences are encouraged to apply. This is an excellent chance to build a rewarding career while traveling the world.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266271/</link>
-  <title>[AI Job] Various Maritime &amp; Hospitality Jobs on Cruise Ships</title>
+ <item rdf:about="https://maritime-union.com/job/266366/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer is sought for a boutique cruise vessel operating in UK waters. The role involves a temporary maintenance period in Greenock until December 21st, with rejoining in January until the end of the month. A day rate of £313.48 (PAYE) is offered. Required qualifications include a 2nd Engineer Unlimited (UK) COC, Seafarers Medical, Safety Officer cert, Security Awareness, Pax vessel training, and UK Right to Work.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266366/</link>
+  <title>[AI Job] 2nd Engineer Job - Boutique Cruise Vessel (UK)</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-13 14:01:08</dc:date>
+  <location>United Kingdom</location>
+  <dc:date>2026-12-14 19:57:26</dc:date>
  </item>
 </rdf:RDF>

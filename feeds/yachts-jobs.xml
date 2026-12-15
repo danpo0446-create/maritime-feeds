@@ -6,34 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266206/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266205/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266204/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266359/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266206/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Yacht Deckhand position is available, with a focus on Pilates-Informed Personal Training. The role is Head of Department. Joining is in Alicante. Further details on contract duration and salary are not specified.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266206/</link>
-  <title>[AI Job] Yacht Deckhand Job in Alicante</title>
+ <item rdf:about="https://maritime-union.com/job/266359/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Deckhands are sought for a 29m motor yacht located in Dubai, UAE. The role involves exterior maintenance, assisting with vessel operations, tender handling, and supporting guest services. A salary of AED 5,000 per month is offered, with an immediate start date. Candidates require valid STCW Basic Training and preferably have previous yacht or marine experience. Good English communication skills and a strong work ethic are essential.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266359/</link>
+  <title>[AI Job] Deckhand Job - 29m Motor Yacht in Dubai</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-12 20:58:04</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266205/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Papua New Guinea&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A temporary Stewardess is sought for a 55m+ private motor yacht cruising in Papua New Guinea. The role requires assisting with all interior duties to a high standard, with previous yachting experience and up-to-date certificates being essential. Ideally, candidates should be located in Australia, New Zealand, or South East Asia and available to join on December 18th. The position offers a daily rate of €150.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266205/</link>
-  <title>[AI Job] Temporary Stewardess Job on 55m+ Motor Yacht</title>
-  <company></company>
-  <location>Papua New Guinea</location>
-  <dc:date>2026-12-12 20:58:04</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266204/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A yacht deckhand position is available, also requiring Pilates-informed Personal Training skills. This role is a Head of Department level. The joining location is Valladolid.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266204/</link>
-  <title>[AI Job] Yacht Deckhand Job - Pilates PT</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-12 20:58:04</dc:date>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-14 19:57:25</dc:date>
  </item>
 </rdf:RDF>

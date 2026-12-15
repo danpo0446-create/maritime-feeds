@@ -6,25 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266105/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266094/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266382/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266371/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266105/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple crew positions are available for offshore vessels. Seeking Bosuns, Able Seamen, Cooks, and Messmen. Interested candidates are invited to apply via the provided link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266105/</link>
-  <title>[AI Job] Offshore Vessel Crew Vacancies: Bosun, AB, Cook, Messman</title>
+ <item rdf:about="https://maritime-union.com/job/266382/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Ivory Coast&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime positions are available onboard a vessel operating in Ivory Coast waters. Roles include Ship&#x27;s Cook, Bosco, and Able Seaman. The rotation is 30 days onboard, with estimated operations duration of approximately 5 years. Candidates of Ivorian nationality are strongly encouraged to apply. Specific qualifications and experience are required for each role, including relevant maritime certifications and hygiene standards for the cook. Applications are accepted until December 27, 2026.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266382/</link>
+  <title>[AI Job] Maritime Jobs: Cook, Bosco, Able Seaman - Ivory Coast</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-11 20:36:48</dc:date>
+  <location>Ivory Coast</location>
+  <dc:date>2026-12-15 04:54:13</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266094/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Cook position is available for vessels primarily operating in the Africa region. The role involves catering duties onboard. Please submit applications via email or phone. No voyages to Russia or Ukraine are scheduled.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266094/</link>
-  <title>[AI Job] Cook Vacancy for Vessels Operating in Africa</title>
+ <item rdf:about="https://maritime-union.com/job/266371/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Steward position is available on a Ro-Ro cargo ship operating on UK routes. This role requires the right to work in the UK and involves providing catering services. The position offers a competitive salary, paid travel, fixed rotations, and long-term employment with industry-leading training and medical insurance.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266371/</link>
+  <title>[AI Job] Steward Job - Ro-Ro Cargo Ship (UK)</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-11 20:36:46</dc:date>
+  <location>United Kingdom</location>
+  <dc:date>2026-12-14 19:57:27</dc:date>
  </item>
 </rdf:RDF>

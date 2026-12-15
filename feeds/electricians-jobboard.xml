@@ -6,25 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266202/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266201/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266385/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266370/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266202/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; India&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple offshore positions are available in India, including Electrician, ETO, Hydraulic Technician, CTO, and Derrick Crane Operator. Interested candidates are encouraged to apply via the provided link. Only shortlisted applicants will be contacted.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266202/</link>
-  <title>[AI Job] Offshore Job Openings: Electrician, ETO, Technician</title>
-  <company></company>
-  <location>India</location>
-  <dc:date>2026-12-12 20:58:03</dc:date>
+ <item rdf:about="https://maritime-union.com/job/266385/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Guyana&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Marine Agency ALPHA CREW&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Position: ETO&lt;/p&gt;&lt;p&gt;Vessel: AHTS&lt;/p&gt;&lt;p&gt;Salary: 260 USD p/d&lt;/p&gt;&lt;p&gt;Joining: Beginning of January &lt;/p&gt;&lt;p&gt;Duration: 3 months on/off&lt;/p&gt;&lt;p&gt;Area: Guyana&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266385/</link>
+  <title>[AI Job] URGENT – ETO – AHTS – 260 USD p/d at Marine Agency ALPHA CREW</title>
+  <company>Marine Agency ALPHA CREW</company>
+  <location>Guyana</location>
+  <dc:date>2026-12-15 06:33:57</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266201/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; India&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple offshore positions are available in India, including Electrician, ETO, Hydraulic Technician, CTO, and Derrick Crane Operator. Interested candidates are encouraged to apply via the provided link. Only shortlisted applicants will be contacted.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266201/</link>
-  <title>[AI Job] Offshore Job Openings: Electrician, ETO, Technician</title>
+ <item rdf:about="https://maritime-union.com/job/266370/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced Electro-Technical Officer (ETO) with DP capabilities is sought for a DP2 Diving Support Vessel (DSV). The role requires a national ETO COC, DPVM certificate, High Voltage (HV) certification, and an IMCA DP logbook with over 2,000 logged hours. A minimum of two years of relevant experience on offshore vessels and valid STCW certificates are essential. The contract duration is 3 months on and 1 month off.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266370/</link>
+  <title>[AI Job] ETO (DP) Job on DP2 DSV</title>
   <company></company>
-  <location>India</location>
-  <dc:date>2026-12-12 20:58:03</dc:date>
+  <location></location>
+  <dc:date>2026-12-14 19:57:27</dc:date>
  </item>
 </rdf:RDF>

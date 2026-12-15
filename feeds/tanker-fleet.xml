@@ -6,43 +6,52 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266292/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266283/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266282/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266256/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266377/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266374/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266362/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266360/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266358/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266292/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Greece&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy exists for a Newbuildings &amp;amp; Plan Approval Engineer on an LNG vessel. This permanent position is based in Greece.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Newbuildings &amp;amp; Plan Approval Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; LNG&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Greece&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Job Type:&lt;/strong&gt; Permanent&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266292/</link>
-  <title>[AI Job] Newbuildings &amp; Plan Approval Engineer Job - LNG</title>
-  <company></company>
-  <location>Greece</location>
-  <dc:date>2026-12-13 20:03:03</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266283/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime positions are available for experienced officers on Crude Oil Tankers, Product Tankers, VLCCs, LPG/VLGC Carriers, and Bitumen Tankers. Openings include Chief Officers, 3rd Officers, 4th Engineers, ETOs, Chief Engineers, 2nd Engineers, Gas Engineers, Captains, 2nd Officers, and 3rd Officers. Specific experience requirements vary by rank and vessel type.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266283/</link>
-  <title>[AI Job] Chief Officer Vacancy on Tanker Vessels</title>
+ <item rdf:about="https://maritime-union.com/job/266377/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Qualified Indonesian seafarers with tanker experience are sought for an Aframax Tanker operating on Foreign Going routes. Available positions include Master, Chief Officer, 2nd Officer, 3rd Officer, Chief Engineer, 2nd Engineer, 3rd Engineer, 4th Engineer, and ETO. Candidates must possess relevant experience in the same rank and vessel type. Immediate joining is required.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266377/</link>
+  <title>[AI Job] Multiple Officer Vacancies on Aframax Tanker</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-13 17:17:19</dc:date>
+  <dc:date>2026-12-15 04:54:12</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266282/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer with 36 months of rank experience, including at least one contract on an LNG XDF vessel, is urgently required for an LNG vessel. A Chief Officer with 30 months of rank experience is also sought. This is an opportunity for those seeking a change or future promotion prospects.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266282/</link>
-  <title>[AI Job] 2nd Engineer Job - LNG Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266374/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Master position is available on an Oil Chemical Tanker (GRT 30259, Liberia flag). The contract duration is 6 months, with an immediate joining date. The salary offered is 12300 USD. Applicants require good English, valid BST MSC 560, and at least 18 months validity on all documents. A minimum of 2 years of ocean-going experience in the same rank and vessel type is mandatory, along with experience with mixed crew nationalities.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266374/</link>
+  <title>[AI Job] Master Vacancy on Oil Chemical Tanker</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-13 17:17:19</dc:date>
+  <dc:date>2026-12-15 04:54:11</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266256/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;DS Crewing is seeking qualified crew members for their VLCC crude oil tanker fleet. The company emphasizes high professional standards and a commitment to mutual trust within their team.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; VLCC Crude Oil Tanker&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266256/</link>
-  <title>[AI Job] VLCC Crude Oil Tanker Crew Vacancy</title>
+ <item rdf:about="https://maritime-union.com/job/266362/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Qualified and experienced Indonesian seafarers are sought for various international fleet opportunities. Positions are available on VLGCs, Bulk Carriers, Chemical Tankers, and Container Vessels. Interested candidates should submit an updated CV. All recruitment processes are free of charge.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266362/</link>
+  <title>[AI Job] Seafarer Jobs - VLGC, Bulk Carrier, Chemical Tanker, Container Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-13 11:39:36</dc:date>
+  <dc:date>2026-12-14 19:57:26</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266360/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Technical Superintendent with a Class 1 CoC (Chief Engineer preferred) is sought for shore-based duties managing oil tankers. The role requires proven experience in a similar position, with strong knowledge of SIRE, TMSA, Class, and Flag State compliance. The position is based in Sharjah, UAE.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266360/</link>
+  <title>[AI Job] Technical Superintendent Job - Oil Tankers</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-14 19:57:25</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266358/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A maritime company is seeking an Able Seaman (AB) and an Oiler for an LPG Gas vessel currently undergoing a shipyard period in Tuzla. The assignment is for approximately one week during the shipyard stay. Candidates interested in this short-term role should reach out via the provided contact details.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266358/</link>
+  <title>[AI Job] AB and Oiler Vacancy on LPG Gas Vessel</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-14 19:57:25</dc:date>
  </item>
 </rdf:RDF>
