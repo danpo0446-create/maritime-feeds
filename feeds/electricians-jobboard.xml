@@ -6,25 +6,70 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266385/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266370/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266447/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266445/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266425/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266422/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266417/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266410/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266407/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266385/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Guyana&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Marine Agency ALPHA CREW&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Position: ETO&lt;/p&gt;&lt;p&gt;Vessel: AHTS&lt;/p&gt;&lt;p&gt;Salary: 260 USD p/d&lt;/p&gt;&lt;p&gt;Joining: Beginning of January &lt;/p&gt;&lt;p&gt;Duration: 3 months on/off&lt;/p&gt;&lt;p&gt;Area: Guyana&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266385/</link>
-  <title>[AI Job] URGENT – ETO – AHTS – 260 USD p/d at Marine Agency ALPHA CREW</title>
-  <company>Marine Agency ALPHA CREW</company>
-  <location>Guyana</location>
-  <dc:date>2026-12-15 06:33:57</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266370/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced Electro-Technical Officer (ETO) with DP capabilities is sought for a DP2 Diving Support Vessel (DSV). The role requires a national ETO COC, DPVM certificate, High Voltage (HV) certification, and an IMCA DP logbook with over 2,000 logged hours. A minimum of two years of relevant experience on offshore vessels and valid STCW certificates are essential. The contract duration is 3 months on and 1 month off.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266370/</link>
-  <title>[AI Job] ETO (DP) Job on DP2 DSV</title>
+ <item rdf:about="https://maritime-union.com/job/266447/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced ETO required for a PSV vessel. Candidates must hold DP certificates and have over 1 year of experience in rank. The contract duration is 6 weeks. This is an urgent opening for a maritime professional seeking a short-term assignment.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266447/</link>
+  <title>[AI Job] ETO Job - PSV Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-14 19:57:27</dc:date>
+  <dc:date>2026-12-16 04:51:33</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266445/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Marine Electrician position is available in Honolulu, HI, focusing on ship repair. The role offers an hourly wage of $30–$40 based on experience, with a weekly per diem of $770 and paid hotel accommodations. Comprehensive benefits are included. This opportunity is ideal for skilled trades professionals seeking to apply their electrical expertise within the maritime industry.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266445/</link>
+  <title>[AI Job] Marine Electrician Job in Honolulu, HI</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-15 21:08:49</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266425/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Kuwait&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced ETO is sought for a DP2 PSV operating in Kuwait. The daily rate offered is USD 250. Immediate joining is required as the vessel is set to sail to Kuwait soon. Previous ETO experience on DP2 PSV vessels is essential for this role.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266425/</link>
+  <title>[AI Job] ETO Job on DP2 PSV - Offshore</title>
+  <company></company>
+  <location>Kuwait</location>
+  <dc:date>2026-12-15 21:08:46</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266422/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An Electrical Technical Officer (ETO) is sought for a VLCC tanker. The joining date is early January, with a contract duration of 4 months +/- 1. Salary is negotiable. Candidates require good English, relevant experience in rank, and experience with steam turbines, boilers, and multinational working environments.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266422/</link>
+  <title>[AI Job] ETO Job on VLCC Tanker</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-15 21:08:45</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266417/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An electrician is sought for a position, with availability to start as soon as possible. The role is based in London.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266417/</link>
+  <title>[AI Job] Electrician Job - London</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-15 21:08:45</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266410/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An electrician is sought for a bulk carrier. The offered salary is $5,400 per month. This sea-going position requires a qualified electrician to maintain and repair the vessel&#x27;s electrical systems.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266410/</link>
+  <title>[AI Job] Electrician Job on Bulk Carrier</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-15 21:08:43</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266407/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced officers are sought for a long-term UK DSV project. Immediate joining is available in Liverpool, UK. Positions include Chief Officer (GMDSS &amp;amp; DP certificate required), Electro Technical Officer (ETO), 2nd Engineer, and 3rd Engineer. A UK work permit or UK nationality, relevant COC, STCW certificates, valid medical, and BOSIET/CA-EBS are essential. Contract duration is 4-6 weeks.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266407/</link>
+  <title>[AI Job] Offshore DSV Crew Hiring: Chief Officer, ETO, Engineers</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-15 21:08:43</dc:date>
  </item>
 </rdf:RDF>

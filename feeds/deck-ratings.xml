@@ -6,25 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266350/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266346/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266441/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266438/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266350/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Delfzijl&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for an Able Seaman position on tug vessels has been collected from an external source. This role is based in Delfzijl.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Matroos&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Sleepdienst&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Delfzijl&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266350/</link>
-  <title>[AI Job] Able Seaman (Matroos) - Tugs</title>
+ <item rdf:about="https://maritime-union.com/job/266441/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Cement Carrier is seeking an Able Seaman (AB) with EU citizenship. The vessel trades within Greece and has a DWT of 3350 mt. The contract duration is 2 months, with potential for extension. Joining is expected within January 2027. The offered wage is EUR 2,100 per month, with additional extras based on performance. Each crew member will have a private cabin with internet access.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266441/</link>
+  <title>[AI Job] AB Seaman Job on Cement Carrier - EU Citizen</title>
   <company></company>
-  <location>Delfzijl</location>
-  <dc:date>2026-12-14 18:37:34</dc:date>
+  <location></location>
+  <dc:date>2026-12-15 21:08:48</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266346/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Denmark Operations - Harbour&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An Ordinary Seaman position is open within the harbour craft sector. This role is based in Denmark.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Ordinary Seaman&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Denmark Operations - Harbour&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Type:&lt;/strong&gt; Full time&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266346/</link>
-  <title>[AI Job] Ordinary Seaman Job - Harbour Craft</title>
+ <item rdf:about="https://maritime-union.com/job/266438/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A General Cargo Ship requires an Excavator Operator with an AB License (II/5) for a position trading within Greece. The contract duration is 2 months with potential for extension. Joining is scheduled for early January 2027. The role involves operating the vessel&#x27;s excavator for discharge operations. A competitive wage of EUR 4,100 plus monthly extras is offered. EU citizenship is required.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266438/</link>
+  <title>[AI Job] Excavator Operator Job on General Cargo Ship</title>
   <company></company>
-  <location>Denmark Operations - Harbour</location>
-  <dc:date>2026-12-14 18:37:34</dc:date>
+  <location></location>
+  <dc:date>2026-12-15 21:08:47</dc:date>
  </item>
 </rdf:RDF>

@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266353/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266348/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266444/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266353/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Philippines&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Nautical Manager position is available with Höegh Autoliners, a company specializing in Ro-Ro and car carrier services. This role is based in the Philippines.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Nautical Manager&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Philippines&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Reference:&lt;/strong&gt; 2762&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266353/</link>
-  <title>[AI Job] Nautical Manager Job - Ro-Ro / Car Carrier</title>
+ <item rdf:about="https://maritime-union.com/job/266444/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Nigeria&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Rigger Foreman position is available for construction vessels. The role is based in Nigeria. This opportunity is part of a broader recruitment drive for offshore and oil and gas roles, with direct applications to the recruiter.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266444/</link>
+  <title>[AI Job] Rigger Foreman Job on Construction Vessels</title>
   <company></company>
-  <location>Philippines</location>
-  <dc:date>2026-12-14 19:54:46</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266348/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Project-based (no fixed primary location)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Superintendent position is available for operations in the dredging and infrastructure sectors. This role involves coordinating activities, leading teams, and taking on responsibilities at project sites, with guidance from experienced colleagues.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Superintendent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Dredging&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Project-based (no fixed primary location)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Rotation:&lt;/strong&gt; Specified&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266348/</link>
-  <title>[AI Job] Superintendent Vacancy on Dredging Vessel</title>
-  <company></company>
-  <location>Project-based (no fixed primary location)</location>
-  <dc:date>2026-12-14 18:37:34</dc:date>
+  <location>Nigeria</location>
+  <dc:date>2026-12-15 21:08:48</dc:date>
  </item>
 </rdf:RDF>

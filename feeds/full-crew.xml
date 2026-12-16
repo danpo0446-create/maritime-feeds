@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266379/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266364/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266452/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266379/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Vacancies are available for various ranks including 2nd Engineer, 3rd Engineer, 2nd Officer, Bosun, Ordinary Seaman, and Able Seaman. Positions are open on General Cargo vessels trading in Asia and Bulk Carrier vessels trading worldwide. Salaries vary by rank and vessel type. All certificates and documents must be valid for at least 12 months, with a minimum of one contract served on the same vessel type. Candidates must possess good English communication skills and hold their own personal documents.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266379/</link>
-  <title>[AI Job] Multiple Ranks Job on General Cargo &amp; Bulk Carrier Vessels</title>
+ <item rdf:about="https://maritime-union.com/job/266452/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime job vacancies are available across various vessel types including tug boats, general cargo, chemical tankers, container vessels, and SPB vessels. Positions range from Fitter, Training Officer, Assistant 4th Engineer, 2nd Officer, 3rd Officer, 4th Engineer, Assistant Chief Engineer, Able Seaman, and Oiler. Specific joining dates and salary ranges are provided for each role. Requirements include valid documentation and relevant experience.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266452/</link>
+  <title>[AI Job] Multiple Maritime Job Vacancies Available</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-15 04:54:12</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266364/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime roles are available on a vessel operating in Ivorian waters. Positions include Ship&#x27;s Cook, Bosun, and Able Seaman. The contract duration is 30 days on board, with operations estimated for approximately 5 years. Ivorian nationals are encouraged to apply. Requirements vary by position, including culinary experience for the Cook, maritime certification and experience for the Bosun and Able Seaman, with a strong emphasis on safety procedures.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266364/</link>
-  <title>[AI Job] Multiple Maritime Positions - Ivorian Waters</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-14 19:57:26</dc:date>
+  <dc:date>2026-12-16 04:51:34</dc:date>
  </item>
 </rdf:RDF>

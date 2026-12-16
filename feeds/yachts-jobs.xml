@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266359/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266439/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266437/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266411/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266359/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Deckhands are sought for a 29m motor yacht located in Dubai, UAE. The role involves exterior maintenance, assisting with vessel operations, tender handling, and supporting guest services. A salary of AED 5,000 per month is offered, with an immediate start date. Candidates require valid STCW Basic Training and preferably have previous yacht or marine experience. Good English communication skills and a strong work ethic are essential.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266359/</link>
-  <title>[AI Job] Deckhand Job - 29m Motor Yacht in Dubai</title>
+ <item rdf:about="https://maritime-union.com/job/266439/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Bosun position is available on a 40m yacht. Requirements include Yachtmaster certification and Ace. A training budget is provided. The role is remote.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266439/</link>
+  <title>[AI Job] Bosun Job on 40m Yacht</title>
   <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-14 19:57:25</dc:date>
+  <location></location>
+  <dc:date>2026-12-15 21:08:48</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266437/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A permanent role is available for a Lead Stewardess on a 56m private yacht. This position requires experience in yacht hospitality and service. The successful candidate will be responsible for managing the interior and ensuring high standards of guest service.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266437/</link>
+  <title>[AI Job] Lead Stewardess Job on Private Yacht</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-15 21:08:47</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266411/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are open for crew members on a motor yacht. Roles include Deck / Divemaster, Sole Chef, Cook / Crew Chef, Head of Housekeeping, Chief Steward(ess), Service Steward(ess), Steward(ess), 3rd Steward(ess), Nurse, and Hairdresser / Barber. Interested candidates should follow the provided link to submit their resume.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266411/</link>
+  <title>[AI Job] Multiple Yacht Crew Positions Available</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-15 21:08:43</dc:date>
  </item>
 </rdf:RDF>
