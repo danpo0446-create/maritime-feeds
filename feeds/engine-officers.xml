@@ -6,34 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266448/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266409/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266408/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266472/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266470/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266468/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266448/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer is sought for an ASD Tug operating in Terengganu, Malaysia. The contract duration is 4 months on and 2 months off, with a salary of MYR 6,800 per month plus a MYR 600 meal allowance. Immediate joining is required. Candidates must possess a valid ATT II Certificate and have experience with Cummins engines; previous ASD Tug experience is highly preferred.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266448/</link>
-  <title>[AI Job] Chief Engineer Job - ASD Tug Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266472/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Hiring is open for Third Engineer and Motorman positions on a Bulk Carrier. Monthly salary is as posted by the agency. Seafarers can sign up to receive job matches. This is a DMW licensed agency.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266472/</link>
+  <title>[AI Job] Third Engineer &amp; Motorman Job - Bulk Carrier</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 04:51:33</dc:date>
+  <dc:date>2026-12-16 11:31:30</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266409/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 3rd Engineer position is available for a Bulk Carrier with a minimum of 2 years&#x27; experience on vessels of 10,000 HP and above. This role requires a qualified engineer to join the vessel&#x27;s engine department.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266409/</link>
-  <title>[AI Job] 3rd Engineer Job - Bulk Carrier</title>
+ <item rdf:about="https://maritime-union.com/job/266470/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer is sought for a container vessel. The contract duration is 4 months, with a potential variation of 1 month. Embarkation is scheduled for December 23, 2026. Key engine details include MAN B&amp;amp;W 8K90MC-C. This role requires experience with this engine model.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266470/</link>
+  <title>[AI Job] 2nd Engineer Job on Container Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-15 21:08:43</dc:date>
+  <dc:date>2026-12-16 11:31:30</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266408/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy exists for a Second Engineer on a Bulk Carrier. The offered salary is $5,114 per month. This position requires relevant experience and qualifications for engine department duties on this vessel type.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266408/</link>
-  <title>[AI Job] 2nd Engineer Job on Bulk Carrier</title>
+ <item rdf:about="https://maritime-union.com/job/266468/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced Chief Engineer is sought to oversee vessel engineering operations, ensure operational readiness, and maintain maritime safety standards on a catamaran. Responsibilities include managing mechanical, electrical, and propulsion systems, leading engine room operations, and supervising engineering crew. The role requires a minimum of 3 years of experience as Chief Engineer or First Engineer, ATT-IV Management Level certification, and familiarity with SOLAS and MARPOL. The position is based in Bintan, Indonesia, on a rotational contract basis.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266468/</link>
+  <title>[AI Job] Chief Engineer Job on Catamaran Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-15 21:08:43</dc:date>
+  <dc:date>2026-12-16 11:31:29</dc:date>
  </item>
 </rdf:RDF>

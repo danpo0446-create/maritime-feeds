@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266251/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266516/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266515/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266497/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266251/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Afrique centrale&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A position for a Marine Deck &amp;amp; Cargo Supervisor has been advertised by Perenco, a company involved in the oil and gas sector. This role is based in Central Africa.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Marine - Deck &amp;amp; Cargo Supervisor&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Afrique centrale&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266251/</link>
-  <title>[AI Job] Marine Deck &amp; Cargo Supervisor Vacancy</title>
+ <item rdf:about="https://maritime-union.com/job/266516/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Qatar&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple oil and gas positions are available for a long-term project in Qatar. Roles include Support Supervisor, Maintenance Technician, Offshore Crane Operator, Mechanical Design AutoCAD Draftsman, Environment Technician, Coded Welder, Oil Spill Responder, Heavy Duty Driver/Operator, Technical Document Assistant, Lubrication Technician, Assistant Rotary Technician, and Pipe Fitter. Candidates must be currently in India with mandatory GCC work experience. Salary ranges from QAR 1,500 to QAR 8,000 per month, with free food and accommodation provided.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266516/</link>
+  <title>[AI Job] Oil &amp; Gas Roles in Qatar - Long-term Project</title>
   <company></company>
-  <location>Afrique centrale</location>
-  <dc:date>2026-12-13 10:24:18</dc:date>
+  <location>Qatar</location>
+  <dc:date>2026-12-16 20:00:31</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266515/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for experienced candidates on oil &amp;amp; gas rig sites in Sharjah, UAE. The rotation is 60/30, with provided food, accommodation, and transportation. Salaries range from AED 2,900 to AED 6,000 per month. Mobile crane experience is mandatory for the Crane Operator role.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266515/</link>
+  <title>[AI Job] Oil &amp; Gas Rig Site Jobs in Sharjah, UAE</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-16 20:00:31</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266497/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple long-term job vacancies are available for an oil and gas project in Europe. Positions include electricians, welders, riggers, drivers, cooks, and storekeepers. Salaries range from a minimum of 750 to 4430 Euro, with 8 hours of duty plus overtime. Free food and employment visa are provided. Interviews are scheduled from December 16th to 22nd, 2026.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266497/</link>
+  <title>[AI Job] Oil and Gas Project Vacancies in Europe</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-16 20:00:25</dc:date>
  </item>
 </rdf:RDF>

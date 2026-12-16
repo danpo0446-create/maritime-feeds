@@ -6,142 +6,97 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266456/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266455/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266454/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266446/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266443/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266440/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266436/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266435/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266431/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266427/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266426/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266420/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266419/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266418/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266412/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266517/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266513/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266512/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266510/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266506/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266505/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266500/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266488/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266479/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266473/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266456/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;AOS Offshore is seeking qualified candidates for multiple positions including Barge Engineer, Chief Electrician, Electrician, Mechanical Supervisor, Instrument Technician, and Mechanic. Rig experience is preferred for some roles. Specific certifications like ECITB are required for FM Supervisor and Technician positions. Further details and application instructions are available via the provided link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266456/</link>
-  <title>[AI Job] Offshore Job Vacancies - Various Roles</title>
+ <item rdf:about="https://maritime-union.com/job/266517/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United States&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple marine and offshore positions are available for upcoming contract opportunities across vessel operations and offshore projects in the United States and internationally. Roles include vessel crew, riggers, deck foreman, DPOs, crane operators, mate/master, and engine/technical crew. Contract terms are flexible with competitive rates offered for diverse project opportunities.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266517/</link>
+  <title>[AI Job] Offshore &amp; Marine Job Opportunities - US</title>
+  <company></company>
+  <location>United States</location>
+  <dc:date>2026-12-16 20:00:31</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266513/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Senior Drilling &amp;amp; Completion Supervisor is sought for a technically challenging HPHT drilling campaign on a jack-up rig in the UK North Sea. This long-term rolling contract offers a 3/3 offshore rotation. Key requirements include direct UK North Sea operator experience, HPHT and Managed Pressure Drilling (MPD) experience, strong offshore supervisory skills, and IWCF Level 4 Well Control certification.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266513/</link>
+  <title>[AI Job] Senior Drilling Supervisor Job - Jack-up Rig</title>
+  <company></company>
+  <location>United Kingdom</location>
+  <dc:date>2026-12-16 20:00:30</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266512/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; India&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An offshore position for L2CC-Level 1 is available, requiring a LEEA Foundation Certificate (FOUG) and a minimum of 2 years of experience in offshore marine construction, lifting operations, rigging, or certification management. Experience on Pipe Lay Barges, Construction Vessels, Derrick Barges, or Heavy Lift Vessels is preferred. The role involves knowledge of lifting gear inspections, wire rope management, and offshore marine compliance. Joining is required as soon as possible in India.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266512/</link>
+  <title>[AI Job] Offshore L2CC-Level 1 Job - India</title>
+  <company></company>
+  <location>India</location>
+  <dc:date>2026-12-16 20:00:29</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266510/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple offshore positions are available, including Barge Engineer, Chief Electrician, Electrician, Electrical Supervisor, Mechanical Supervisor, Instrument Supervisor, Leak Testing Supervisor, Instrument Technician, Leak Testing Technician, Mechanical Technician, FM Supervisor, FM Technician, Mechanic, and Senior Mechanic. Some roles require rig experience or specific certifications like ECITB. Interested candidates can find more details and apply via the provided link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266510/</link>
+  <title>[AI Job] Offshore Jobs - Various Supervisor &amp; Technician Roles</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 04:51:35</dc:date>
+  <dc:date>2026-12-16 20:00:29</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266455/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;AOS Offshore is seeking qualified personnel for various roles including Barge Engineer, Chief Electrician, Electrician, Supervisors (Electrical, Mechanical, Instrument, FM, Leak Testing), Technicians (Instrument, Leak Testing, Mechanical), and Mechanics. Rig experience is preferred for some positions. ECITB certificate required for FM Supervisor and Technician roles.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266455/</link>
-  <title>[AI Job] Offshore Job Vacancies - Various Roles</title>
+ <item rdf:about="https://maritime-union.com/job/266506/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer with significant offshore experience on MPSV, OCV, or DSV vessels is sought for a multipurpose offshore vessel. The position requires a 2nd Engineer CoC (STCW A-III/2), all valid STCW certificates, a medical certificate, passport, seaman&#x27;s book, and knowledge of security duties. Joining is scheduled for January 6, 2027, with a contract duration of 4 weeks, operating in the North Sea.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266506/</link>
+  <title>[AI Job] 2nd Engineer Job - Multipurpose Offshore Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 04:51:35</dc:date>
+  <dc:date>2026-12-16 20:00:28</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266454/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for qualified personnel within the offshore sector. Roles include Barge Engineer, Chief Electrician, Electrician, Electrical Supervisor, Mechanical Supervisor, Instrument Supervisor, Leak Testing Supervisor, Instrument Technician, Leak Testing Technician, Mechanical Technician, FM Supervisor, FM Technician, Mechanic, and Senior Mechanic. Specific experience requirements, such as rig experience or ECITB certification, may apply to certain roles.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266454/</link>
-  <title>[AI Job] Offshore Job Vacancies - Multiple Roles</title>
+ <item rdf:about="https://maritime-union.com/job/266505/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Second Engineer is needed for a DP2 Fast Supply Intervention Vessel/Crew Boat operating in Saudi Arabia for ARAMCO. The contract duration is 120 days, with travel scheduled for 31/12/2026. A minimum of 12 months of experience as a Second Engineer on DP2 FSIV, AHTS, or PSV vessels is required.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266505/</link>
+  <title>[AI Job] Second Engineer Job - DP2 FSIV/Crew Boat</title>
+  <company></company>
+  <location>Saudi Arabia</location>
+  <dc:date>2026-12-16 20:00:28</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266500/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple offshore positions are available for experienced professionals on a deep-water drilling vessel. Roles include Dynamic Positioning Officer (DPO), Senior DPO, Barge Engineer, and Master / Offshore Installation Manager (O.I.M). Requirements vary by position but generally include relevant certificates, extensive DP experience, and specific operational knowledge. Candidates should possess significant experience in deep-water drilling operations.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266500/</link>
+  <title>[AI Job] Offshore Positions - Deepwater Drilling Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 04:51:34</dc:date>
+  <dc:date>2026-12-16 20:00:26</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266446/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Officer position is available on a Self-Propelled Barge operating offshore for coal transshipment and transportation. The role is based in Dubai, UAE, with joining scheduled for January 2027. Salary is dependent on experience. Applicants require a valid Chief Officer CoC or higher, with previous experience on SPBs or bulk carriers preferred. Strong knowledge of cargo operations, vessel stability, anchoring, and mooring is essential, alongside good leadership and communication skills.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266446/</link>
-  <title>[AI Job] Chief Officer Job on Self-Propelled Barge</title>
-  <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-16 04:51:33</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266443/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mexico&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An offshore rig is seeking a Roustabout in the Gulf of Mexico. Responsibilities include supporting rig operations under the Crane Operator, assisting with helicopter and boat freight, and upholding safety and environmental compliance. The ideal candidate will possess positive energy and a willingness to contribute to team success.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266443/</link>
-  <title>[AI Job] Roustabout Job - Offshore Rig in Gulf of Mexico</title>
-  <company></company>
-  <location>Mexico</location>
-  <dc:date>2026-12-15 21:08:48</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266440/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Pipe Lay Barge requires an L2CC responsible for managing, inspecting, certifying, documenting, and coordinating maintenance for all onboard lifting appliances, wire ropes, and rigging equipment. The role ensures compliance with all relevant regulations and maintains auditable records. Minimum 2 years of offshore marine construction, lifting operations, rigging, or certification management experience is required. Experience on Pipe Lay Barges, Construction Vessels, Derrick Barges, or Heavy Lift Vessels is preferred.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266440/</link>
-  <title>[AI Job] L2CC Job on Pipe Lay Barge</title>
+ <item rdf:about="https://maritime-union.com/job/266488/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple offshore positions are available in Port Harcourt, Nigeria. Seeking an Engineer Trainer with STCW OOW Engine Unlimited III/1 or higher and over 7 years of sea experience, including 3 as a senior engineer officer. Also hiring a Junior Crane Operator requiring Trade Test I/II/III or OND, crane/forklift certification, and 5+ years of experience. An OOW Deck with OOW Deck NCV/Unlimited, STCW, and 2+ years as a Deck Officer or Surfer Pilot is also sought. All roles are full-time.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266488/</link>
+  <title>[AI Job] Offshore Roles: Engineer Trainer, Crane Operator, OOW Deck</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-15 21:08:48</dc:date>
+  <dc:date>2026-12-16 20:00:23</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266436/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced Chief Engineer with a National CE COC Unlimited is sought for an offshore ASD Tug vessel. Minimum 2 years of experience as Chief Engineer on offshore vessels, including at least 6 months on ASD Tugs, is required, along with valid STCW certificates. The contract duration is approximately 2 months on and 1 month off. Daily salary is $240.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266436/</link>
-  <title>[AI Job] Chief Engineer Job - Offshore ASD Tug Boat</title>
+ <item rdf:about="https://maritime-union.com/job/266479/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Aberdeen, UK&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Technical Superintendent position is available within the offshore sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Technical Superintendent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application Date:&lt;/strong&gt; 11.01.2027&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Aberdeen, UK&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266479/</link>
+  <title>[AI Job] Technical Superintendent Job - Offshore Sector</title>
+  <company></company>
+  <location>Aberdeen, UK</location>
+  <dc:date>2026-12-16 13:25:20</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266473/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Senior Project Engineer position is available to lead complex offshore survey and geophysical projects that support marine, offshore energy, and infrastructure developments.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Sr. Project Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Offshore Operations&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Leading engineering, preparation, and execution of offshore survey and geophysical projects worldwide.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Client Interaction:&lt;/strong&gt; Primary point of contact for clients, ensuring customer satisfaction.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Teamwork:&lt;/strong&gt; Coordinate activities between offshore teams, vessel crews, specialists, subcontractors, and internal stakeholders.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Key requirements for this role include extensive project management experience and technical expertise.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Ability to lead projects, manage stakeholders, and drive results.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266473/</link>
+  <title>[AI Job] Senior Project Engineer - Offshore Survey</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-15 21:08:47</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266435/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A qualified Second Engineer with a National 2nd Engineer &amp;amp; CE COC (Unlimited / Limited) is sought for an offshore ASD Tug vessel. The role requires a minimum of 2 years of experience as a Second Engineer on offshore vessels, with at least 6 months of sea service specifically on ASD Tugs. All valid STCW certificates are mandatory. The contract duration is 3 months on and 1 month off (unpaid), with a daily salary of $125.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266435/</link>
-  <title>[AI Job] 2nd Engineer Job - Offshore ASD Tug Boat</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-15 21:08:47</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266431/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple urgent offshore opportunities are available for experienced professionals on FPSO vessels. Positions include Cargo Operator, Production Superintendent, Mechanical &amp;amp; Hydraulic Supervisor, Instrument Technician, Electrical Technician, Engine Room Supervisor, ICSS Technician, and Mechanical Technician. Candidates with relevant FPSO, offshore Oil &amp;amp; Gas, petrochemical, tanker, and marine experience are encouraged to apply for early mobilization.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266431/</link>
-  <title>[AI Job] Offshore FPSO Vessel Vacancies - Multiple Positions</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-15 21:08:46</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266427/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Nigeria&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore professionals are sought for FPSO operations in Nigeria. Positions include technical, engineering, production, operations, support, marine, medical, and lab roles. The rotation schedule is 28 days on and 28 days off. This is an opportunity to work in a dynamic offshore environment.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266427/</link>
-  <title>[AI Job] Offshore Jobs on FPSO in Nigeria</title>
-  <company></company>
-  <location>Nigeria</location>
-  <dc:date>2026-12-15 21:08:46</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266426/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Nigeria&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore professionals are sought for FPSO operations in Nigeria. Roles include technical, engineering, production, operations, support, marine, medical, and lab positions. The rotation schedule is 28 days on and 28 days off. This is an opportunity to work in a dynamic offshore environment.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266426/</link>
-  <title>[AI Job] Offshore Professionals for FPSO in Nigeria</title>
-  <company></company>
-  <location>Nigeria</location>
-  <dc:date>2026-12-15 21:08:46</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266420/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced technical, operational, and marine professionals are sought for upcoming offshore, maritime, and oil &amp;amp; gas assignments. Roles include Mechanical, Electrical, Instrument &amp;amp; Control, Production, Marine, HVAC, and Telecommunications Technicians, as well as Marine Pilots. Assignments are international, with an anticipated initial 2-year contract and potential for extension. The rotation is 4 weeks on / 4 weeks off, with 12-hour working shifts.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266420/</link>
-  <title>[AI Job] Offshore &amp; Marine Technical Roles - International Assignments</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-15 21:08:45</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266419/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Deckpusher sought for an offshore project in Congo, West Africa. The role involves supervising deck crew and organizing deck operations, including cargo handling and supply vessel management. Requires proven offshore experience, OGUK medical, Crane Operator Stage 3 certification, BOSIET/FOET, yellow fever vaccination, and availability for fast mobilization. Experience on Jack-Up rigs in Africa is essential.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266419/</link>
-  <title>[AI Job] Deckpusher Job - Offshore Project in West Africa</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-15 21:08:45</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266418/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Deckpusher required for an offshore project in Congo, West Africa. The role involves supervising deck crew and organizing all deck operations, including crane lifts and cargo handling. Candidates must have proven offshore experience, a valid OGUK medical certificate, Crane Operator Stage 3 certification, and a valid BOSIET or FOET. Availability for fast mobilization is essential.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266418/</link>
-  <title>[AI Job] Deckpusher Job on Offshore Project in West Africa</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-15 21:08:45</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266412/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mozambique&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Various offshore and maritime positions are available this week, including roles such as Subsea Base Site Representative, Surveyor, Offshore Geophysical Engineer, Subsea Engineer, Subsea Supervisor, Marine Section Leader, Electronic Technician, Medic, Mechanic, Able Bodied Seaman, Derrickman, and Engine Room Rating. Opportunities are located in Mozambique, UK, and the United States, with some roles on drilling units and jack-up rigs. Specific details on rotation, vessel types, and responsibilities vary by position.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266412/</link>
-  <title>[AI Job] Offshore Job Openings This Week</title>
-  <company></company>
-  <location>Mozambique</location>
-  <dc:date>2026-12-15 21:08:44</dc:date>
+  <dc:date>2026-12-16 12:12:56</dc:date>
  </item>
 </rdf:RDF>

@@ -6,43 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266442/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266429/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266428/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266414/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266492/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266442/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Chief Cook or Night Cook with eligibility to work in the UK is sought for an urgent offshore vessel position. The role requires experience on offshore vessels. Joining is scheduled for 16/12 for a duration of 4 weeks in the UK area. Candidates must be eligible to work in the UK.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266442/</link>
-  <title>[AI Job] Chief Cook Job on OSV - UK Area</title>
+ <item rdf:about="https://maritime-union.com/job/266492/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Indian seafarers are sought for multiple positions on a Landing Craft vessel joining in the UAE. Open roles include Able Seaman (AB) with a salary of USD 382/month, Oiler with a salary of USD 420/month, and Cook with a salary of USD 382/month, requiring previous hotel or hospitality experience. The contract duration is 11 months. Relevant experience and valid travel documents are preferred. Candidates must be ready for UAE joining.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266492/</link>
+  <title>[AI Job] AB, Oiler, Cook Vacancies on Landing Craft Vessel</title>
   <company></company>
-  <location>United Kingdom</location>
-  <dc:date>2026-12-15 21:08:48</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266429/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Urgent vacancies are available for an Oiler and a Cook on an ASD Tugboat. Candidates must possess valid STCW documents for at least 12 months, relevant certificates (Ship&#x27;s Cook Certificate for Cook, Marlins for Officer), ILO medical, H2S certificate, and a minimum of 2 years of experience in the applied position. All STCW documents must be valid for 12 months.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266429/</link>
-  <title>[AI Job] Oiler and Cook Vacancies on ASD Tugboat</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-15 21:08:46</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266428/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Urgent vacancies are available for seafarers on an ASD tugboat. Positions include Able Seaman (AB) with STCW II/5, Oiler with STCW III/5, and Cook with a Ships Cook Certificate. Applicants must possess valid STCW documents for at least 12 months, ILO medical, H2S certificate, and a minimum of 2 years of experience in the applied position. Marlins certificate is required for officers.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266428/</link>
-  <title>[AI Job] Seafarer Jobs on ASD Tugboat - AB, Oiler, Cook</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-15 21:08:46</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266414/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Cook position is available on an Accommodation Vessel operating in the Middle East. The contract is temporary, lasting 6 weeks, with a joining date of January 4, 2027. Key responsibilities include managing the galley and catering services for the vessel&#x27;s crew and passengers.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266414/</link>
-  <title>[AI Job] Chief Cook Vacancy on Accommodation Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-15 21:08:44</dc:date>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-16 20:00:24</dc:date>
  </item>
 </rdf:RDF>
