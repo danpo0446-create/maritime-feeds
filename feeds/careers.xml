@@ -6,52 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266496/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266484/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266482/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266480/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266477/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266577/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266575/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266557/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266496/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A shipowning company is seeking an experienced Ship Broker for its Dubai office, focusing on Breakbulk and Project Cargo. The role requires 4-5 years of experience in shipbroking or chartering, a strong network within the shipping industry, and solid knowledge of market dynamics and regulations. Proficiency in digital tools and understanding of Middle East and Africa trade routes are essential. Strong negotiation and communication skills are necessary for developing client relationships and identifying business opportunities.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266496/</link>
-  <title>[AI Job] Ship Broker Job - Breakbulk &amp; Project Cargo in Dubai</title>
-  <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-16 20:00:25</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266484/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mumbai&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Husbandry Global Agent has been posted by Wilhelmsen Ship Management. This role is based in Mumbai.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Location:&lt;/strong&gt; Mumbai&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266484/</link>
-  <title>[AI Job] Husbandry Global Agent Job</title>
-  <company></company>
-  <location>Mumbai</location>
-  <dc:date>2026-12-16 15:53:17</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266482/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Papendrecht&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A student position is available within the Salvage department for an Intern in Communication and Content Creation based in Papendrecht. This role is part of the broader activities at Boskalis Nederland.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Department:&lt;/strong&gt; Salvage&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Papendrecht&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Type of Job:&lt;/strong&gt; Student&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266482/</link>
-  <title>[AI Job] Intern Communication and Content Creation Job - Salvage</title>
-  <company></company>
-  <location>Papendrecht</location>
-  <dc:date>2026-12-16 14:42:12</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266480/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This is a general careers announcement from Ishima Private Limited, highlighting opportunities for growth and development within the company. They are seeking motivated individuals to join their team and contribute to their vision of becoming a preferred ship management company.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Employer:&lt;/strong&gt; Ishima Private Limited&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Career growth and development&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vision:&lt;/strong&gt; To be the ship owners’ most preferred ship management company&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266480/</link>
-  <title>[AI Job] Maritime Careers at Ishima</title>
+ <item rdf:about="https://maritime-union.com/job/266577/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Norse Ship Management is seeking qualified professionals to join their fleet of eco container feeders.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Eco container feeders (1100 - 1800 TEU)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fleet:&lt;/strong&gt; Includes 4x Mawei Eco Geared 1800 TEU Bangkokmax vessels&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266577/</link>
+  <title>[AI Job] Container Feeder Vessel Opportunities</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 13:25:22</dc:date>
+  <dc:date>2026-12-17 15:42:28</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266477/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mumbai, Maharashtra, India&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opportunity is available for a Bunker Operations Executive based in Mumbai, India, within the Integr8 division of Navig8 Group.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Department:&lt;/strong&gt; Integr8&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Mumbai, Maharashtra, India&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employment type:&lt;/strong&gt; Full time&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266477/</link>
-  <title>[AI Job] Bunker Operations Executive</title>
+ <item rdf:about="https://maritime-union.com/job/266575/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Corpus Christi, TX (Hybrid)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A boarding agent role is available within maritime ship services, focusing on supporting vessel operations and logistics.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Boarding Agent, Maritime Ship Agent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Corpus Christi, TX (Hybrid)&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266575/</link>
+  <title>[AI Job] Boarding Agent Job - Maritime Ship Agent</title>
   <company></company>
-  <location>Mumbai, Maharashtra, India</location>
-  <dc:date>2026-12-16 13:25:15</dc:date>
+  <location>Corpus Christi, TX (Hybrid)</location>
+  <dc:date>2026-12-17 15:41:21</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266557/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This program offers early-career professionals a chance to gain exposure to maritime markets and infrastructure activities within an international context.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Program Focus:&lt;/strong&gt; Shipbroking, tank terminal infrastructure, and maritime logistics.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Work Environment:&lt;/strong&gt; Embedded in live market activity and infrastructure processes, involving commercial, analytical, and operational tasks.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Learning Method:&lt;/strong&gt; Direct participation in real market activity, analysis, and client interaction.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The program seeks individuals with analytical rigour and clear communication skills for fast-moving environments.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Understanding of markets or infrastructure, precision, conviction, analytical rigour, clear communication, ability to work in fast-moving environments, ownership from day one.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Progression:&lt;/strong&gt; Responsibilities include market support, execution assistance, and analytical work across shipbroking and terminal development.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266557/</link>
+  <title>[AI Job] Young Professionals Program in Maritime</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-17 10:23:07</dc:date>
  </item>
 </rdf:RDF>

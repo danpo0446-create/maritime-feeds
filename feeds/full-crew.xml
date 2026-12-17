@@ -6,43 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266514/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266501/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266478/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266476/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266541/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266514/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seismic Mechanics, Observers, and Navigators are sought for temporary positions on a seismic vessel. The contract duration is 5 weeks. Key requirements include relevant experience for the seismic roles.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266514/</link>
-  <title>[AI Job] Seismic Crew Vacancies on Seismic Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266541/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Opportunities are available for maritime professionals to join a global team of over 15,000 seafarers across a wide range of vessels and professions. Wilhelmsen is seeking to expand its crew to help shape the future of the maritime industry.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Company:&lt;/strong&gt; Wilhelmsen&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Maritime&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Crew Size:&lt;/strong&gt; Over 15,000 seafarers&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266541/</link>
+  <title>[AI Job] Maritime Careers at Wilhelmsen</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 20:00:30</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266501/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced professional is sought for an Operations Director position within the shipping and maritime industry. The role involves formulating and implementing operational strategies, overseeing fleet management, ensuring cost efficiency, and maintaining safety standards. Key responsibilities include managing marine operations, crew management, and stakeholder relations. Previous experience with tugboat and barge operations is advantageous. The position is full-time and based at the Head Office in Samarinda.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266501/</link>
-  <title>[AI Job] Operations Director Job - Shipping &amp; Maritime</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-16 20:00:26</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266478/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Global&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This is a collection of maritime job vacancies from NYK Shipmanagement. Opportunities are available across their global operations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Company:&lt;/strong&gt; NYK Shipmanagement&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Global&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266478/</link>
-  <title>[AI Job] NYK Shipmanagement - Maritime Vacancies</title>
-  <company></company>
-  <location>Global</location>
-  <dc:date>2026-12-16 13:25:18</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266476/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opportunity has arisen for maritime crew to join a fleet managed by PT Berlian Laju Tanker Tbk. This is a general call for applications for various onboard positions.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Contact Email:&lt;/strong&gt; •••&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266476/</link>
-  <title>[AI Job] Maritime Crew Vacancy</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-16 12:12:57</dc:date>
+  <dc:date>2026-12-17 09:07:18</dc:date>
  </item>
 </rdf:RDF>

@@ -6,25 +6,43 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266508/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266485/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266574/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266573/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266565/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266548/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266508/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for offshore vessels, including Bosun, AB/Deck Sailor, Oiler/Engine Rating, Ship&#x27;s Cook, Engine Cadet, and Bridge Cadet. Interested candidates are encouraged to apply.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266508/</link>
-  <title>[AI Job] Offshore Crew Vacancies - Bosun, AB, Ratings, Cook, Cadets</title>
+ <item rdf:about="https://maritime-union.com/job/266574/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Worldwide&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Eidesvik Shipping is seeking an Apprentice to join their team. This is a global opportunity within the maritime industry.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Apprentice&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Worldwide&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266574/</link>
+  <title>[AI Job] Apprentice Vacancy - Eidesvik Shipping</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-16 20:00:28</dc:date>
+  <location>Worldwide</location>
+  <dc:date>2026-12-17 14:20:48</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266485/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A fleet traineeship opportunity is open. This program is designed for individuals looking to start their career in the maritime industry.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Job Type:&lt;/strong&gt; Traineeship&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266485/</link>
-  <title>[AI Job] Fleet Traineeship Vacancy</title>
+ <item rdf:about="https://maritime-union.com/job/266573/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Fednav is seeking candidates for its Shipping Trainee Program, an entry point for aspiring maritime professionals within the bulk shipping sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Program:&lt;/strong&gt; Shipping Trainee Program&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266573/</link>
+  <title>[AI Job] Shipping Trainee Program</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 15:53:17</dc:date>
+  <dc:date>2026-12-17 14:18:53</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266565/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; India&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available in the Merchant Navy, Shipping, and Marine sectors for both freshers and experienced candidates. Roles span Deck, Engine, Electrical, and Catering departments, including positions like Deck Cadet, Ordinary Seaman, Able Seaman, Third Officer, Chief Officer, Captain, Engine Cadet, Wiper, Oiler, Motorman, Fourth Engineer, Chief Engineer, ETO, Marine Electrician, Cook, Steward, and Messman. Opportunities are located in various Indian ports including Mumbai, Chennai, and Kolkata. Eligibility criteria vary based on position, with 10th, 12th, ITI, Diploma, B.Tech, and BE qualifications accepted.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266565/</link>
+  <title>[AI Job] Merchant Navy Job Openings Across India</title>
+  <company></company>
+  <location>India</location>
+  <dc:date>2026-12-17 11:05:37</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266548/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Tarbit Shipping AB is seeking motivated individuals to join their cadet program on tanker vessels. This program offers a unique opportunity to combine theoretical knowledge with practical experience and learn essential seamanship skills.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Cadet&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tanker&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Company Philosophy:&lt;/strong&gt; Commitment to a robust cadet programme for professional development.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Interested candidates are encouraged to apply.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266548/</link>
+  <title>[AI Job] Cadet Vacancy on Tanker Vessel</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-17 09:07:19</dc:date>
  </item>
 </rdf:RDF>

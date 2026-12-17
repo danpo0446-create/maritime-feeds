@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266472/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266470/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266468/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266579/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266554/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266472/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Hiring is open for Third Engineer and Motorman positions on a Bulk Carrier. Monthly salary is as posted by the agency. Seafarers can sign up to receive job matches. This is a DMW licensed agency.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266472/</link>
-  <title>[AI Job] Third Engineer &amp; Motorman Job - Bulk Carrier</title>
+ <item rdf:about="https://maritime-union.com/job/266579/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opportunity is available for a Cadetship programme within the Merchant Navy, offering a pathway to an Officer of the Watch (OOW) certificate in either Deck or Engineering.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Programme Duration:&lt;/strong&gt; 3 years&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Qualification Aim:&lt;/strong&gt; Officer of the Watch (OOW) certificate (Deck or Engineering) and Advanced Certificate&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Requirements for this programme are not explicitly stated in the source text.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266579/</link>
+  <title>[AI Job] Cadetship Programme for Merchant Navy</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 11:31:30</dc:date>
+  <dc:date>2026-12-17 15:43:09</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266470/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer is sought for a container vessel. The contract duration is 4 months, with a potential variation of 1 month. Embarkation is scheduled for December 23, 2026. Key engine details include MAN B&amp;amp;W 8K90MC-C. This role requires experience with this engine model.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266470/</link>
-  <title>[AI Job] 2nd Engineer Job on Container Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266554/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A maritime job vacancy is available for experienced Captains or Chief Engineers seeking to join a fleet of bulk, general cargo, and log carriers. The company operates twenty-three vessels ranging from 11,000 to 82,000 tons, offering frequent opportunities due to a young fleet age.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Captain / Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Qualifications:&lt;/strong&gt; Possession of a national first-class certificate of competency and STCW 2010 training. Captains require experience on bulk/general cargo/log carriers.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Types:&lt;/strong&gt; 11,000 DWT to 82,000 DWT Bulk Carriers, General Cargo Vessels, Log Carriers.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266554/</link>
+  <title>[AI Job] Captain/Chief Engineer Vacancy - Bulk/General Cargo Vessels</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 11:31:30</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266468/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced Chief Engineer is sought to oversee vessel engineering operations, ensure operational readiness, and maintain maritime safety standards on a catamaran. Responsibilities include managing mechanical, electrical, and propulsion systems, leading engine room operations, and supervising engineering crew. The role requires a minimum of 3 years of experience as Chief Engineer or First Engineer, ATT-IV Management Level certification, and familiarity with SOLAS and MARPOL. The position is based in Bintan, Indonesia, on a rotational contract basis.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266468/</link>
-  <title>[AI Job] Chief Engineer Job on Catamaran Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-16 11:31:29</dc:date>
+  <dc:date>2026-12-17 10:23:05</dc:date>
  </item>
 </rdf:RDF>

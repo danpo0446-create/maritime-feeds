@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266441/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266438/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266547/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266441/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Cement Carrier is seeking an Able Seaman (AB) with EU citizenship. The vessel trades within Greece and has a DWT of 3350 mt. The contract duration is 2 months, with potential for extension. Joining is expected within January 2027. The offered wage is EUR 2,100 per month, with additional extras based on performance. Each crew member will have a private cabin with internet access.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266441/</link>
-  <title>[AI Job] AB Seaman Job on Cement Carrier - EU Citizen</title>
+ <item rdf:about="https://maritime-union.com/job/266547/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Gothenburg, Sweden&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;SOL Lines AB is seeking driven individuals with a background at sea or in shipping, logistics, or business support functions to join their team in Gothenburg. The company values entrepreneurialism, new ideas, personal responsibility, and work-life balance, fostering a positive and permissive work environment.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Gothenburg, Sweden&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Company Culture:&lt;/strong&gt; Flat organization, teamwork, autonomy, trustful environment&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Problem-solving, entrepreneurial mindset, customer solutions&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The company is interested in connecting with new talent that complements their existing team.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Experience in shipping, logistics, or business support; strong problem-solving skills; entrepreneurial mindset.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266547/</link>
+  <title>[AI Job] Shipping and Logistics Professionals - SOL Lines AB</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-15 21:08:48</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266438/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A General Cargo Ship requires an Excavator Operator with an AB License (II/5) for a position trading within Greece. The contract duration is 2 months with potential for extension. Joining is scheduled for early January 2027. The role involves operating the vessel&#x27;s excavator for discharge operations. A competitive wage of EUR 4,100 plus monthly extras is offered. EU citizenship is required.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266438/</link>
-  <title>[AI Job] Excavator Operator Job on General Cargo Ship</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-15 21:08:47</dc:date>
+  <location>Gothenburg, Sweden</location>
+  <dc:date>2026-12-17 09:07:19</dc:date>
  </item>
 </rdf:RDF>

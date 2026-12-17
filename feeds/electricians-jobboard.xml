@@ -6,16 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266499/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266537/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266499/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An Electrical Technical Officer (ETO) is sought for an offshore supply vessel. The contract duration is 3 months, with embarkation scheduled for December 21, 2026. The vessel has a DWT of 3900 and was built in 2026.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266499/</link>
-  <title>[AI Job] ETO Job on Offshore Supply Ship</title>
+ <item rdf:about="https://maritime-union.com/job/266537/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced seafarers are sought for immediate opportunities within a managed fleet comprising SOVs, ASD tugs, Multicats, anchor handling tugs, ocean tugs, pilot boats, survey vessels, and accommodation vessels. Positions include Tug Master, Second Mate/DPO, Second Engineer, Third Engineer, ETO, and Crane Operator. Availability over the Christmas and New Year period is required for these short-notice roles.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266537/</link>
+  <title>[AI Job] Offshore Crew Availability - Tug Master, Engineers, ETO</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 20:00:25</dc:date>
+  <dc:date>2026-12-17 06:29:50</dc:date>
  </item>
 </rdf:RDF>
