@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266541/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266681/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266633/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266541/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Opportunities are available for maritime professionals to join a global team of over 15,000 seafarers across a wide range of vessels and professions. Wilhelmsen is seeking to expand its crew to help shape the future of the maritime industry.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Company:&lt;/strong&gt; Wilhelmsen&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Maritime&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Crew Size:&lt;/strong&gt; Over 15,000 seafarers&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266541/</link>
-  <title>[AI Job] Maritime Careers at Wilhelmsen</title>
+ <item rdf:about="https://maritime-union.com/job/266681/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Hapag-Lloyd is seeking individuals to join their vessels and build a future at sea within a crew-first culture. The company emphasizes teamwork, safety, and development as guiding principles for every watch and voyage.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Container&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Crew-first culture, teamwork, safety, development&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266681/</link>
+  <title>[AI Job] Maritime Careers on Container Vessels</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-17 09:07:18</dc:date>
+  <dc:date>2026-12-18 14:24:40</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266633/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking experienced crew for temporary positions on a seismic vessel. Roles include Seismic Mechanics, Seismic Observers, and Seismic Navigators. The contract duration is 5 weeks. This is an excellent opportunity to join a professional maritime team.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266633/</link>
+  <title>[AI Job] Seismic Crew Positions on Seismic Vessel</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-17 20:40:42</dc:date>
  </item>
 </rdf:RDF>

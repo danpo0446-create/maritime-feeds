@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266579/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266554/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266669/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266579/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opportunity is available for a Cadetship programme within the Merchant Navy, offering a pathway to an Officer of the Watch (OOW) certificate in either Deck or Engineering.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Programme Duration:&lt;/strong&gt; 3 years&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Qualification Aim:&lt;/strong&gt; Officer of the Watch (OOW) certificate (Deck or Engineering) and Advanced Certificate&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Requirements for this programme are not explicitly stated in the source text.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266579/</link>
-  <title>[AI Job] Cadetship Programme for Merchant Navy</title>
+ <item rdf:about="https://maritime-union.com/job/266669/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; West Coast&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A career opportunity is available for a Chief Engineer on a tug vessel. This position is with a company operating on the West Coast.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tug&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; West Coast&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266669/</link>
+  <title>[AI Job] Chief Engineer Vacancy on Tug Vessel</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-17 15:43:09</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266554/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A maritime job vacancy is available for experienced Captains or Chief Engineers seeking to join a fleet of bulk, general cargo, and log carriers. The company operates twenty-three vessels ranging from 11,000 to 82,000 tons, offering frequent opportunities due to a young fleet age.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Captain / Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Qualifications:&lt;/strong&gt; Possession of a national first-class certificate of competency and STCW 2010 training. Captains require experience on bulk/general cargo/log carriers.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Types:&lt;/strong&gt; 11,000 DWT to 82,000 DWT Bulk Carriers, General Cargo Vessels, Log Carriers.&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266554/</link>
-  <title>[AI Job] Captain/Chief Engineer Vacancy - Bulk/General Cargo Vessels</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-17 10:23:05</dc:date>
+  <location>West Coast</location>
+  <dc:date>2026-12-18 07:00:46</dc:date>
  </item>
 </rdf:RDF>

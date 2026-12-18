@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266444/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266675/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266649/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266444/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Nigeria&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Rigger Foreman position is available for construction vessels. The role is based in Nigeria. This opportunity is part of a broader recruitment drive for offshore and oil and gas roles, with direct applications to the recruiter.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266444/</link>
-  <title>[AI Job] Rigger Foreman Job on Construction Vessels</title>
+ <item rdf:about="https://maritime-union.com/job/266675/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Middle East/United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Bid Manager position is available for infrastructure and marine projects in the Middle East/United Arab Emirates.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Bid Manager&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Infrastructure &amp;amp; Marine&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Middle East/United Arab Emirates&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266675/</link>
+  <title>[AI Job] Bid Manager Job - Marine Infrastructure</title>
   <company></company>
-  <location>Nigeria</location>
-  <dc:date>2026-12-15 21:08:48</dc:date>
+  <location>Middle East/United Arab Emirates</location>
+  <dc:date>2026-12-18 09:22:58</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266649/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced Engine Superintendent is sought to supervise tugboat engine maintenance and technical operations. Responsibilities include overseeing inspections, troubleshooting, overhauls, and coordinating repair schedules to ensure engine performance and compliance with maritime safety regulations. Previous sailing experience and hands-on experience in tugboat engine overhauls are required, with Yanmar Engine experience being preferred. A minimum ATT III certificate and a valid seafarer&#x27;s book are necessary.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266649/</link>
+  <title>[AI Job] Engine Superintendent Job - Tugboat Operations</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-18 04:19:40</dc:date>
  </item>
 </rdf:RDF>

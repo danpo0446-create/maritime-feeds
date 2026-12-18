@@ -6,34 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266509/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266507/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266504/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266655/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266654/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266646/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266509/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available on board a motor yacht, including Captain, 2nd Officer, Bosun, Deckhand, Senior Deckhand, 2nd Engineer, Private Chef, Head Chef, Sous Chef, Temp Stew, Temp Sous Chef, and Housekeeper. Salaries are listed for some roles, with Captain at €5500, Bosun at €4500, Deckhand at €3500, Senior Deckhand at €3700, 2nd Engineer at €8500, Temp Stew at €4000, Head Chef at €8500, and Sous Chef at €5000. Daily rate for Temp Sous Chef is $450.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266509/</link>
-  <title>[AI Job] Motor Yacht Crew Vacancies - Captain, Engineers, Deckhands</title>
+ <item rdf:about="https://maritime-union.com/job/266655/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Opportunities are available for shipboard roles on luxury yachts. This listing provides information on career growth and employment within the maritime sector. Interested candidates can apply online through the provided link for potential job openings and career development.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266655/</link>
+  <title>[AI Job] Luxury Yacht Careers and Shipboard Opportunities</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 20:00:29</dc:date>
+  <dc:date>2026-12-18 04:19:41</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266507/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Deckhand required for a 70m motor yacht currently in a European shipyard. This permanent role involves supporting deck operations, including maintenance, tender duties, and guest setups, with an ASAP start. Candidates must hold a Yachtmaster Offshore certification and possess at least one year of previous yacht experience, demonstrating commitment and stability.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266507/</link>
-  <title>[AI Job] Deckhand Job on 70m Motor Yacht</title>
+ <item rdf:about="https://maritime-union.com/job/266654/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief of Staff position is available in Dubai, UAE, for a UHNW private office managing residences, real estate, yachts, and private aircraft. The role offers a monthly compensation of AED 90,000 - 140,000, plus a UAE visa and international travel. Previous experience in similar private office, real estate, or private aviation roles is required.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266654/</link>
+  <title>[AI Job] Chief of Staff Job - Yachts | Dubai</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-16 20:00:28</dc:date>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-18 04:19:41</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266504/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Yacht Stewardess with Yoga/Pilates skills is sought for a position on a yacht. The role involves providing specialized wellness services to guests. Key responsibilities include maintaining high standards of service and guest comfort onboard. This is an excellent opportunity to work in the luxury yachting sector.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266504/</link>
-  <title>[AI Job] Yacht Stewardess Job - Yoga/Pilates Speciality</title>
+ <item rdf:about="https://maritime-union.com/job/266646/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Officer position is available on a 50m+ yacht, involving leadership of the deck and bridge operations for a world trip. The role is based in Palma de Mallorca. Key responsibilities include managing deck activities and navigation. This is a significant opportunity for experienced maritime professionals.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266646/</link>
+  <title>[AI Job] Chief Officer Job on 50m+ Yacht</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-16 20:00:27</dc:date>
+  <dc:date>2026-12-18 04:19:40</dc:date>
  </item>
 </rdf:RDF>
