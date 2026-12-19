@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266669/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266722/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266695/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266688/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266669/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; West Coast&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A career opportunity is available for a Chief Engineer on a tug vessel. This position is with a company operating on the West Coast.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tug&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; West Coast&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266669/</link>
-  <title>[AI Job] Chief Engineer Vacancy on Tug Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266722/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Johor Bahru, Kota Kinabalu, Lahad Datu&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A sales engineering position is available for the marine and industrial sector. This role involves sales and marketing responsibilities, with a preference for candidates experienced in specific equipment.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Sales Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Marine &amp;amp; Industrial&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 2 - 3 years in Sales &amp;amp; Marketing&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Preferred Experience:&lt;/strong&gt; Gensets, pumps, welding machine, motor, air compressor, marine engine, outboard&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Johor Bahru, Kota Kinabalu, Lahad Datu&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Languages:&lt;/strong&gt; English, Bahasa Malaysia, and Mandarin&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications are desirable for applicants.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Diploma or Degree in Mechanical or Electrical Engineering&lt;/li&gt;&lt;li&gt;Self-motivated individual with a determined, mature approach&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266722/</link>
+  <title>[AI Job] Sales Engineer Job - Marine &amp; Industrial</title>
   <company></company>
-  <location>West Coast</location>
-  <dc:date>2026-12-18 07:00:46</dc:date>
+  <location>Johor Bahru, Kota Kinabalu, Lahad Datu</location>
+  <dc:date>2026-12-19 09:15:32</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266695/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Chief, 2nd, 3rd, and 4th Engineers are urgently required for VLGC vessels. Immediate joining is needed. Candidates with prior experience on this vessel type are preferred. This is a critical shortage position.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266695/</link>
+  <title>[AI Job] Engine Officers Needed for VLGC Fleet</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-19 04:20:20</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266688/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Japan&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Deck Officers and Engineers of all ranks are sought for VLGC vessels. Delivery is expected in Japan on December 25th, 2026. Candidates must have VLGC experience. European candidates are preferred.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266688/</link>
+  <title>[AI Job] Deck Officers and Engineers Job - VLGC</title>
+  <company></company>
+  <location>Japan</location>
+  <dc:date>2026-12-18 17:53:33</dc:date>
  </item>
 </rdf:RDF>

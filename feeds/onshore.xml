@@ -6,11 +6,28 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266713/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266689/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/266675/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266649/"/>
    </rdf:Seq>
   </items>
  </channel>
+ <item rdf:about="https://maritime-union.com/job/266713/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Dry Bulk Chartering Manager is sought with a minimum of 5 years of experience. Responsibilities include managing chartered tonnage, executing fixtures, optimizing freight trading, negotiating charterparties, and managing market risks. Strong commercial relationships with owners, brokers, and charterers are essential. This role is based in Mumbai.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266713/</link>
+  <title>[AI Job] Chartering Manager Job - Dry Bulk Shipping</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-19 04:20:28</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266689/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Technical Superintendent with experience on Bulk Carriers is sought for a new role. Key responsibilities include overseeing vessel technical operations and maintenance. This position offers a new career move for qualified candidates. Further details and application instructions are available via the provided link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266689/</link>
+  <title>[AI Job] Technical Superintendent Job - Bulk Carrier</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-18 17:53:34</dc:date>
+ </item>
  <item rdf:about="https://maritime-union.com/job/266675/">
   <description>&lt;strong&gt;Location:&lt;/strong&gt; Middle East/United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Bid Manager position is available for infrastructure and marine projects in the Middle East/United Arab Emirates.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Bid Manager&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Infrastructure &amp;amp; Marine&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Middle East/United Arab Emirates&lt;/li&gt;&lt;/ul&gt;</description>
   <link>https://maritime-union.com/job/266675/</link>
@@ -18,13 +35,5 @@
   <company></company>
   <location>Middle East/United Arab Emirates</location>
   <dc:date>2026-12-18 09:22:58</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266649/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced Engine Superintendent is sought to supervise tugboat engine maintenance and technical operations. Responsibilities include overseeing inspections, troubleshooting, overhauls, and coordinating repair schedules to ensure engine performance and compliance with maritime safety regulations. Previous sailing experience and hands-on experience in tugboat engine overhauls are required, with Yanmar Engine experience being preferred. A minimum ATT III certificate and a valid seafarer&#x27;s book are necessary.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266649/</link>
-  <title>[AI Job] Engine Superintendent Job - Tugboat Operations</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-18 04:19:40</dc:date>
  </item>
 </rdf:RDF>

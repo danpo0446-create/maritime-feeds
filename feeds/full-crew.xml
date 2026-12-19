@@ -6,11 +6,28 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266721/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266703/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/266681/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266633/"/>
    </rdf:Seq>
   </items>
  </channel>
+ <item rdf:about="https://maritime-union.com/job/266721/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Brazil&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Wilson Sons is offering various maritime job opportunities within Brazil. These positions are available through their talent bank, encouraging applications from individuals seeking to build their careers in the maritime sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Brazil&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266721/</link>
+  <title>[AI Job] Maritime Job Vacancies in Brazil</title>
+  <company></company>
+  <location>Brazil</location>
+  <dc:date>2026-12-19 09:15:32</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266703/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Senior maritime professionals are sought for a new and advanced Cable Laying Vessel. Positions include Master, Chief Officer/SDPO, 2nd Officer/DPO, Chief Engineer, 2nd Engineer, and ETO. Candidates require experience on CLV or similar vessels, with strong DP capabilities. Joining is scheduled for mid-January 2027, with a 2:1 rotation. Experience on DP vessels is essential.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266703/</link>
+  <title>[AI Job] Senior Crew Vacancies on Cable Laying Vessel</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-19 04:20:24</dc:date>
+ </item>
  <item rdf:about="https://maritime-union.com/job/266681/">
   <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Hapag-Lloyd is seeking individuals to join their vessels and build a future at sea within a crew-first culture. The company emphasizes teamwork, safety, and development as guiding principles for every watch and voyage.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Container&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Crew-first culture, teamwork, safety, development&lt;/li&gt;&lt;/ul&gt;</description>
   <link>https://maritime-union.com/job/266681/</link>
@@ -18,13 +35,5 @@
   <company></company>
   <location></location>
   <dc:date>2026-12-18 14:24:40</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266633/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking experienced crew for temporary positions on a seismic vessel. Roles include Seismic Mechanics, Seismic Observers, and Seismic Navigators. The contract duration is 5 weeks. This is an excellent opportunity to join a professional maritime team.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266633/</link>
-  <title>[AI Job] Seismic Crew Positions on Seismic Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-17 20:40:42</dc:date>
  </item>
 </rdf:RDF>
