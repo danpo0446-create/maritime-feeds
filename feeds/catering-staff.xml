@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266717/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266693/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266773/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266717/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking an Able Seaman (AB), Pumpman, and Chief Cook for an Aframax tanker. This is a direct hiring opportunity for experienced maritime professionals. Specific joining dates and contract durations will be provided upon successful application. Interested candidates should inquire directly for further details.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266717/</link>
-  <title>[AI Job] AB, Pumpman, Cook Jobs on Aframax Tanker</title>
+ <item rdf:about="https://maritime-union.com/job/266773/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Cook position is available for seafarers to join the reserve crew base. The role requires at least 3 years of maritime experience as a Cook and relevant certifications, including a &quot;Work Diploma&quot; from the State Maritime Agency. Proficiency in Russian is required, with English being desirable. Responsibilities include menu planning, food preparation, inventory management, and maintaining cleanliness in galley areas. The contract is fixed-term.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266773/</link>
+  <title>[AI Job] Cook Vacancy - Maritime</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-19 04:20:29</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266693/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime job openings are available across various fleets including LNG carriers, bulk carriers, oil/chemical tankers, and offshore vessels. Positions range from Master and Chief Engineer to Officers, Engineers, Ratings, and Catering staff. Salaries can reach up to $24,000 per month. Immediate joining is possible for some roles, with opportunities in the UAE also listed. Explore a wide array of vacancies to find your next contract.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266693/</link>
-  <title>[AI Job] Maritime Job Openings - All Ranks &amp; Fleets</title>
-  <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-18 17:53:35</dc:date>
+  <dc:date>2026-12-20 10:54:14</dc:date>
  </item>
 </rdf:RDF>

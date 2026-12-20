@@ -6,34 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266721/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266703/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266681/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266782/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266772/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266769/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266721/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Brazil&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Wilson Sons is offering various maritime job opportunities within Brazil. These positions are available through their talent bank, encouraging applications from individuals seeking to build their careers in the maritime sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Brazil&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266721/</link>
-  <title>[AI Job] Maritime Job Vacancies in Brazil</title>
-  <company></company>
-  <location>Brazil</location>
-  <dc:date>2026-12-19 09:15:32</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266703/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Senior maritime professionals are sought for a new and advanced Cable Laying Vessel. Positions include Master, Chief Officer/SDPO, 2nd Officer/DPO, Chief Engineer, 2nd Engineer, and ETO. Candidates require experience on CLV or similar vessels, with strong DP capabilities. Joining is scheduled for mid-January 2027, with a 2:1 rotation. Experience on DP vessels is essential.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266703/</link>
-  <title>[AI Job] Senior Crew Vacancies on Cable Laying Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266782/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Immediate vacancies are available for freshers in the marine industry across India. This role offers an attractive salary and long-term growth opportunities with full training provided. Open to all qualifications, including postgraduate, graduate, diploma, and ITI. Both male and female candidates can apply. Benefits include good salary, OT, incentives, bonus, canteen, transport, and accommodation guidance.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266782/</link>
+  <title>[AI Job] Marine Jobs for Freshers - Immediate Joining</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-19 04:20:24</dc:date>
+  <dc:date>2026-12-20 10:54:16</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266681/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Hapag-Lloyd is seeking individuals to join their vessels and build a future at sea within a crew-first culture. The company emphasizes teamwork, safety, and development as guiding principles for every watch and voyage.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Container&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Crew-first culture, teamwork, safety, development&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266681/</link>
-  <title>[AI Job] Maritime Careers on Container Vessels</title>
+ <item rdf:about="https://maritime-union.com/job/266772/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Pakistan&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Pakistan National Shipping Corporation is seeking applications for multiple management positions including Manager (Marine, Safety, Security, Quality &amp;amp; Environment), Superintendent Engineer (Tanker), Deputy Manager CPP (Tanker)/Chartering, and Asst Manager (Insurance &amp;amp; Claims). The last date to apply is January 3, 2027. Applications are to be submitted online.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266772/</link>
+  <title>[AI Job] Management Positions - Pakistan National Shipping Corporation</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-18 14:24:40</dc:date>
+  <location>Pakistan</location>
+  <dc:date>2026-12-20 10:54:14</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266769/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Rostock office&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A position is open for a Port Agent/Agency Operator to ensure the safe and smooth handling of vessels in port operations. This role involves coordinating ship handling with various stakeholders.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Port Agent / Agency Operator&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Rostock office&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; Operative ship handling, organizational and commercial tasks, acting as a contact for shipping companies, terminals, and crews.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Involvement:&lt;/strong&gt; Ensuring successful port calls for ships.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266769/</link>
+  <title>[AI Job] Port Agent Job - Maritime Agency Operations</title>
+  <company></company>
+  <location>Rostock office</location>
+  <dc:date>2026-12-20 10:35:06</dc:date>
  </item>
 </rdf:RDF>

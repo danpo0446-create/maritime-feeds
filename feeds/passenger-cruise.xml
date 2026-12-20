@@ -6,34 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266702/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266699/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266698/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266737/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266702/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available on cruise ships, including Ordinary Seaman, Motorman, 3rd Engineer, Electrician, and various technician roles. Salaries range from $1,400 to $5,500 per month for contract durations of 3, 4, or 6 months. Applicants require a C1/D visa, previous cruise ship experience, a positive appraisal from their last vessel, and fluent English.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266702/</link>
-  <title>[AI Job] Cruise Ship Jobs: Deck, Engine &amp; Hotel Staff Vacancies</title>
+ <item rdf:about="https://maritime-union.com/job/266737/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available on cruise ships operated by a leading global cruise vacation company. Roles span various departments including deck, engine, hotel, and entertainment. Opportunities exist for officers, ratings, technical staff, and hospitality personnel. Interested candidates should review the full list of vacancies and apply via the provided link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266737/</link>
+  <title>[AI Job] Multiple Cruise Ship Jobs - Royal Caribbean Group</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-19 04:20:23</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266699/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime positions are available on a cruise liner operating worldwide. Openings include deck officers (Master, Chief Officer, 2nd Officer, 3rd Officer, Junior Officer, Safety Officer, Staff Captain, Security Officer), engine department roles (2nd Engineer, 3rd Engineer, Sanitation Engineer, Fitter, Mechanic, Oiler, Motorman, Wiper), deck ratings (AB, Sailor OS, Quartermaster), catering staff (Baker, Cook, Commis, Galley Utility, Galley Steward, Cleaner), and other specialized roles such as Nurse/Doctor, Upholsterer, Tailor, Housekeeping Supervisor, and Deck Cadets.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266699/</link>
-  <title>[AI Job] Multiple Maritime Positions on Cruise Liner</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-19 04:20:22</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266698/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced seafarers are invited to join the cruise vessel EMPRESS for various officer positions across Deck, Engine, and Electrical departments. Key roles include Staff Captain, 1st Officer, 3rd Officer, 1st, 2nd, and 3rd Engineer, Engine Foreman, Chief Electrician, and Electronic Engineer. Previous cruise vessel experience, valid STCW, CoC, CoP, and medical certificates are mandatory for officers. The vessel operates in Indian waters, offering competitive wages and timely relief.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266698/</link>
-  <title>[AI Job] Staff Captain Job on Cruise Vessel EMPRESS</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-19 04:20:21</dc:date>
+  <dc:date>2026-12-20 00:30:31</dc:date>
  </item>
 </rdf:RDF>

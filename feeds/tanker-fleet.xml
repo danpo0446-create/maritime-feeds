@@ -6,61 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266718/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266700/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266696/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266685/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266683/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266682/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266741/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266718/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced seafarers are sought for an upcoming oil tanker deployment. Open positions include Second Officer, Third Officer, Pumpman, Bosun, AB, Oiler, and Chief Cook. Previous experience on similar vessels is mandatory, with specific requirements for ratings. Joining is expected in Dubai within one week. Candidates must be immediately available with valid documents.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266718/</link>
-  <title>[AI Job] Multiple Maritime Ranks Vacancy on Oil Tanker</title>
-  <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-19 04:20:29</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266700/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Master Mariner position is available on an oil tanker. This role requires IGF certification. The vessel is currently in Alaskan waters. Further details regarding joining date and contract duration are to be confirmed.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266700/</link>
-  <title>[AI Job] Master Mariner Job on Oil Tanker</title>
+ <item rdf:about="https://maritime-union.com/job/266741/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced officers are urgently required for an LNG Carrier. Candidates must possess good relevant LNG experience, which is mandatory for this position. The vessel has a GRT of 114,000. This is an excellent opportunity for qualified seafarers to secure a role within the maritime industry.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266741/</link>
+  <title>[AI Job] LNG Carrier Officers Job Vacancy</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-19 04:20:22</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266696/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Urgent vacancies are available for a 3rd Officer and 3rd/4th Engineer positions on a Panama-flagged Suezmax tanker. The contract duration is 6 months, with joining required in early January. A minimum of 2 years of ocean-going experience in the same rank and vessel type is essential, along with valid documents for at least 18 months. Experience with RT-flex engines is required for 3rd and 4th Engineers. Candidates must possess good English skills and experience with mixed nationality crews.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266696/</link>
-  <title>[AI Job] 3rd Officer &amp; Engineer Jobs on Suezmax Tanker</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-19 04:20:20</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266685/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple officer positions are available on various tanker vessels including Crude Oil Tankers, Product Tankers, VLCCs, LPG/VLGC Carriers, Bitumen Tankers, and Bunker Tankers. Required ranks include Master, Chief Officer, Chief Engineer, 2nd Engineer, 2nd Officer, 3rd Engineer, 3rd Officer, 4th Engineer, ETO, and Gas Engineer, with specific experience requirements for each. Contract duration is 24 months. Previous experience on similar vessel types is mandatory.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266685/</link>
-  <title>[AI Job] Multiple Officer Vacancies on Tankers and Gas Carriers</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-18 17:53:33</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266683/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking an Able Seaman (AB) for a chemical tanker (Italian flag) trading in the Mediterranean/ARA area. The contract duration is 3 months +/-1 month, with a salary of 4650 EUR per month. Immediate joining is required. Candidates must possess a valid STCW II/5 certificate and have 5-10 voyages experience as an AB on chemical tankers.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266683/</link>
-  <title>[AI Job] AB Vacancy on Chemical Tanker</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-18 17:53:32</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266682/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced officers and ratings are sought for various maritime positions across multiple vessel types including LNG/LPG tankers, Oil/Chemical tankers, and Sea Tug Boats. Openings include 2nd Officer, Chief Officer, 3rd Officer, 2nd Engineer, Chief Engineer, and Ordinary Seaman. Contract durations vary from 3 to 4 months, with joining dates from immediate to January. Trading areas are worldwide and Europe. Specific experience requirements and valid STCW certificates are necessary for most roles. EU citizenship or residence may be required for certain positions.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266682/</link>
-  <title>[AI Job] Multiple Maritime Officer &amp; Rating Vacancies - LNG, LPG, Tanker, Tug</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-18 17:53:32</dc:date>
+  <dc:date>2026-12-20 04:19:43</dc:date>
  </item>
 </rdf:RDF>

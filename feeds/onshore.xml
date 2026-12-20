@@ -6,34 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266713/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266689/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266675/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266786/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266713/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Dry Bulk Chartering Manager is sought with a minimum of 5 years of experience. Responsibilities include managing chartered tonnage, executing fixtures, optimizing freight trading, negotiating charterparties, and managing market risks. Strong commercial relationships with owners, brokers, and charterers are essential. This role is based in Mumbai.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266713/</link>
-  <title>[AI Job] Chartering Manager Job - Dry Bulk Shipping</title>
+ <item rdf:about="https://maritime-union.com/job/266786/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Skilled Pipe Fitters, Pipe Welders, Steel Fitters, and Steel Welders are sought for a major naval shipbuilding and marine project in Saudi Arabia. Candidates require relevant shipyard and marine industry experience, with specific experience in new vessel construction or submarine construction for piping roles. Trade qualifications and valid technical certifications are essential. The recruitment campaign is tentatively scheduled for January 2027 in South Africa, with the job located in Saudi Arabia.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266786/</link>
+  <title>[AI Job] Shipyard Workers for Naval Shipbuilding Project</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-19 04:20:28</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266689/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Technical Superintendent with experience on Bulk Carriers is sought for a new role. Key responsibilities include overseeing vessel technical operations and maintenance. This position offers a new career move for qualified candidates. Further details and application instructions are available via the provided link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266689/</link>
-  <title>[AI Job] Technical Superintendent Job - Bulk Carrier</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-18 17:53:34</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266675/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Middle East/United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Bid Manager position is available for infrastructure and marine projects in the Middle East/United Arab Emirates.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Bid Manager&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Infrastructure &amp;amp; Marine&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Middle East/United Arab Emirates&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266675/</link>
-  <title>[AI Job] Bid Manager Job - Marine Infrastructure</title>
-  <company></company>
-  <location>Middle East/United Arab Emirates</location>
-  <dc:date>2026-12-18 09:22:58</dc:date>
+  <location>Saudi Arabia</location>
+  <dc:date>2026-12-20 10:54:17</dc:date>
  </item>
 </rdf:RDF>
