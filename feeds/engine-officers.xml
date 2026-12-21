@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266771/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266865/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266850/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266847/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266771/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer position is available in Saudi Arabia. This role requires a qualified professional to manage the engine department. Further details regarding the specific vessel type, contract duration, and joining date can be found via the provided application link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266771/</link>
-  <title>[AI Job] Chief Engineer Job in Saudi Arabia</title>
+ <item rdf:about="https://maritime-union.com/job/266865/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Chief Officers, 3rd Officers, 2nd Engineers, and 3rd Engineers are sought for bulk carrier vessels (Supramax, Panamax &amp;amp; Capesize). Contracts are for 4 +/- 1 months for officers and 6 +/- 1 months for engineers. Joining dates are in December and January. Candidates require good English, stable sea service, experience on similar vessel types and DWT, and a USA C1/D visa. Experience with electronic engines is preferred for engineers.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266865/</link>
+  <title>[AI Job] Officers &amp; Engineers for Bulk Carrier Fleet</title>
   <company></company>
-  <location>Saudi Arabia</location>
-  <dc:date>2026-12-20 10:54:13</dc:date>
+  <location></location>
+  <dc:date>2026-12-21 19:10:34</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266850/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer is required for a Geared Bulk Carrier. Immediate joining is available for this position. Key responsibilities include engine room operations and maintenance.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266850/</link>
+  <title>[AI Job] 2nd Engineer Job - Geared Bulk Carrier</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-21 19:10:28</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266847/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 1st Engineer is sought for Bulk Carrier vessels ranging from 58,000 to 180,000 DWT. Joining is planned for January. Candidates with relevant qualifications are invited to apply.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266847/</link>
+  <title>[AI Job] 1st Engineer Job - Bulk Carrier</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-21 19:10:28</dc:date>
  </item>
 </rdf:RDF>

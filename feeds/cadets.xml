@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266652/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266831/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266829/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266828/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266652/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Marine engineering graduates are invited to apply for a training program focused on offshore drilling operations. The program offers hands-on experience, technical development, and mentorship. Candidates should hold a degree in marine engineering or a relevant maritime qualification, with good academic performance and strong English skills. This is an opportunity to build a career in the offshore sector.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266652/</link>
-  <title>[AI Job] Assistant Barge Trainee - Offshore Drilling Program</title>
+ <item rdf:about="https://maritime-union.com/job/266831/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Stade&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A trainee position for a Ship Management Clerk (m/f/d) is available within a traditional company. This role is suitable for individuals who are sociable, enjoy interacting with diverse people and cultures, and are comfortable with non-standard working hours.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Trainee Ship Management Clerk (m/f/d)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Stade&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Company:&lt;/strong&gt; Meyer GmbH &amp;amp; Co. KG&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266831/</link>
+  <title>[AI Job] Trainee Ship Management Clerk Vacancy</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-18 04:19:41</dc:date>
+  <location>Stade</location>
+  <dc:date>2026-12-21 12:19:35</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266829/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Rendsburg and Rostock&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vocational education opportunity is available for aspiring Shipping and Chartering Managers in tramp trades, provided by an internationally active maritime service company. This training offers a comprehensive understanding of international maritime logistics and operations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Trainee Shipping and Chartering Manager (tramp trade)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Duration:&lt;/strong&gt; Generally 3 years, potentially shorter&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Rendsburg and Rostock&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Start:&lt;/strong&gt; Annually from August or September&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Education:&lt;/strong&gt; Dual education with block classes at Kiel vocational school and practical work within the company&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Key requirements for this training program include:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Good middle school graduation or high school diploma&lt;/li&gt;&lt;li&gt;Good English language skills&lt;/li&gt;&lt;li&gt;Possession of a car driving license&lt;/li&gt;&lt;li&gt;Sociability and eloquence&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266829/</link>
+  <title>[AI Job] Trainee Shipping and Chartering Manager Vacancy</title>
+  <company></company>
+  <location>Rendsburg and Rostock</location>
+  <dc:date>2026-12-21 11:07:32</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266828/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Rendsburg (Head Office)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A trainee position for Shipping and Chartering Manager is available, focusing on tramp trade operations. This opportunity is based at the head office in Rendsburg.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Trainee for Shipping and Chartering Manager&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Trade:&lt;/strong&gt; Tramp trade&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Rendsburg (Head Office)&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266828/</link>
+  <title>[AI Job] Trainee for Shipping and Chartering Manager</title>
+  <company></company>
+  <location>Rendsburg (Head Office)</location>
+  <dc:date>2026-12-21 11:07:32</dc:date>
  </item>
 </rdf:RDF>

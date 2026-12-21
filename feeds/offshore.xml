@@ -6,214 +6,142 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266785/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266784/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266783/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266781/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266779/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266777/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266768/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266767/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266765/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266764/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266763/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266762/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266761/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266760/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266759/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266758/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266753/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266752/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266750/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266749/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266748/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266739/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266738/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266861/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266857/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266856/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266855/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266854/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266853/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266845/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266842/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266841/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266840/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266839/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266833/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266823/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266822/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266820/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266785/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore professionals are sought for an FPSO project located offshore Gabon, West Africa. Open positions include Electrical &amp;amp; Instrument Lead, Senior Engineer – Compressor, Maintenance Supervisor, Marine Superintendent, Field Operator – Utility, Marine Operator, Construction Supervisor, and Mechanical Engineer. The contract duration is 6 months or longer, with a rotation of 28 days on and 28 days off. Mobilisation is on short notice.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266785/</link>
-  <title>[AI Job] Offshore Professionals for FPSO Project in West Africa</title>
+ <item rdf:about="https://maritime-union.com/job/266861/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Poland&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Welder is sought for a Jack-Up Vessel with a short-term contract. Joining is required as soon as possible for a duration of two weeks. Candidates must possess relevant certifications including STCW Basic Safety or BOSIET, STCW/OGUK medical, GWO Working at Heights, and HUET w/ CA-EBS. Panama Flag documents can be arranged.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266861/</link>
+  <title>[AI Job] Welder Job on Jack-Up Vessel - Gdansk, Poland</title>
+  <company></company>
+  <location>Poland</location>
+  <dc:date>2026-12-21 19:10:32</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266857/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Second Officers (Non-DP) are sought for AHTS, Supply, and LCT vessels operating offshore in the UAE. The contract offers a rotation of 3 months on and 1 month off, with a daily rate of $100. Applicants must possess at least 2 years of experience in rank on offshore vessels, with a minimum of 12 months on similar vessel types. A valid National Master/Chief Officer CoC and experience in the Persian Gulf are mandatory.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266857/</link>
+  <title>[AI Job] Second Officer Job on AHTS/Supply/LCT Vessels in UAE</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-21 19:10:31</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266856/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced European crew are sought for an AHTS DP2 vessel operating in Europe. Positions include Master, Chief Officer, Chief Engineer, 2nd Engineer, ETO, Bosun, and Cook. Candidates must have relevant experience on AHTS and/or DP2 vessels, valid documentation, and be available from the end of January for a fixed rotation. A strong safety mindset and team-oriented attitude are required.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266856/</link>
+  <title>[AI Job] AHTS DP2 Crew Vacancies in Europe</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-20 10:54:17</dc:date>
+  <dc:date>2026-12-21 19:10:30</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266784/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Offshore positions are available for 2026 with opportunities for short-notice mobilisation. Roles include Crane Operators, Deck Foremen, Equipment Operators, Excavator Operators, Lifting Supervisors, Rigger/Welders, Riggers, and Welders. Candidates interested in working over the festive period are encouraged to register their availability for potential deployment.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266784/</link>
-  <title>[AI Job] Offshore Job Openings for Crane Operators and Supervisors</title>
+ <item rdf:about="https://maritime-union.com/job/266855/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced European seafarers are sought for an AHTS DP2 vessel operating in Europe. Positions include Master, Chief Officer, Chief Engineer, 2nd Engineer, ETO, Bosun, and Cook. Candidates should possess experience on AHTS and/or DP2 vessels, a strong safety mindset, and valid maritime documentation. Joining is expected at the end of January 2027 for a fixed rotation. The vessel operates within European waters.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266855/</link>
+  <title>[AI Job] Offshore Crew Vacancies on AHTS DP2 Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-20 10:54:17</dc:date>
+  <dc:date>2026-12-21 19:10:30</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266783/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Offshore positions are available for candidates ready for short-notice mobilization. Roles include Crane Operators, Deck Foremen, Equipment Operators, Excavator Operators, Lifting Supervisors, Rigger/Welders, Riggers, and Welders. Interested individuals with availability over the festive period are encouraged to register.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266783/</link>
-  <title>[AI Job] Offshore Jobs - Crane Operators, Welders &amp; More</title>
+ <item rdf:about="https://maritime-union.com/job/266854/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced European crew are sought for an AHTS DP2 vessel operating in Europe. Positions include Master, Chief Officer, Chief Engineer, 2nd Engineer, ETO, Bosun, and Cook. Candidates must have prior experience on AHTS and/or DP2 vessels, possess valid maritime documentation, and a strong safety mindset. Joining is expected at the end of January 2027 for a fixed rotation. The vessel operates within European waters.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266854/</link>
+  <title>[AI Job] Offshore Crew Vacancies on AHTS DP2 Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-20 10:54:17</dc:date>
+  <dc:date>2026-12-21 19:10:30</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266781/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Angola&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced professionals are sought for various roles supporting oil &amp;amp; gas and offshore projects in Angola. Opportunities include positions in subsea, drilling, engineering, construction, and maintenance. Key roles mentioned are Wells Completion &amp;amp; Subsea Supervisor, Offshore Area Lifting Specialist, and Maritime Security &amp;amp; ISPS Advisor. Candidates with relevant industry experience are encouraged to explore these career openings.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266781/</link>
-  <title>[AI Job] Offshore &amp; Oil/Gas Job Opportunities in Angola</title>
-  <company></company>
-  <location>Angola</location>
-  <dc:date>2026-12-20 10:54:16</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266779/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced PSV Technician is sought for a position based in Somerset. The role offers a rate of £35 per hour. Further details and application instructions are available via the company&#x27;s website.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266779/</link>
-  <title>[AI Job] PSV Technician Job in Somerset</title>
+ <item rdf:about="https://maritime-union.com/job/266853/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced seafarers are sought for exciting career opportunities with a global oil and gas company. Current vacancies include 3rd Officer DPO, 4th Engineer, Able Seaman (AB), Ordinary Seaman (OS), Electrician, Safety Officer, Cook, and Steward. The company offers competitive remuneration, comprehensive benefits, professional development, and a supportive culture.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266853/</link>
+  <title>[AI Job] Maritime &amp; Offshore Job Vacancies</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-20 10:54:16</dc:date>
+  <dc:date>2026-12-21 19:10:29</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266777/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Malaysia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore marine, barge, and subsea professionals are invited to explore career opportunities in Malaysia. Available positions include Barge Master, Crane Operator, Electrician, Mechanic, and other technical roles. Candidates should possess relevant offshore, marine construction, or subsea experience, along with valid offshore safety certifications and trade qualifications. Experience on offshore construction vessels, crane barges, or pipelay vessels is advantageous.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266777/</link>
-  <title>[AI Job] Offshore &amp; Subsea Career Opportunities in Malaysia</title>
-  <company></company>
-  <location>Malaysia</location>
-  <dc:date>2026-12-20 10:54:15</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266768/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Rønne&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A freelance stevedore position is available for work in the offshore area near Rønne. This role involves handling cargo operations and requires flexibility for freelance engagement.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Contract:&lt;/strong&gt; Freelance&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Rønne&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following requirements are necessary for this role:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Experience as a stevedore&lt;/li&gt;&lt;li&gt;Availability for freelance work&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266768/</link>
-  <title>[AI Job] Freelance Stevedore Job on Offshore Area</title>
-  <company></company>
-  <location>Rønne</location>
-  <dc:date>2026-12-20 10:34:58</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266767/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Nyborg, Denmark&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A DP2 Diving Salvage Support Vessel with spud legs is available for charter. This vessel is equipped with an a-frame, offshore cranes, and extensive work deck space, along with accommodation for 15 persons.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel:&lt;/strong&gt; Offshore DP2 Diving Salvage Support Vessel&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Dimensions:&lt;/strong&gt; 54 x 14.7 m&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Equipment:&lt;/strong&gt; 15 t swl a-frame, 2 x 48t/m offsh cranes, +300 m2 work deck&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Accommodation:&lt;/strong&gt; 15 single cabins on main deck&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Availability:&lt;/strong&gt; Prompt/onwards&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Nyborg, Denmark&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266767/</link>
-  <title>[AI Job] Offshore DP2 Diving Salvage Support Vessel Available</title>
-  <company></company>
-  <location>Nyborg, Denmark</location>
-  <dc:date>2026-12-20 10:34:52</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266765/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Angola&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Qualified professionals are sought for various onshore and offshore positions within the Oil &amp;amp; Gas sector in Angola. Opportunities span engineering, technical roles, piping, structural, construction, QA/QC, HSE, safety, operations, maintenance, planning, procurement, and administration. Specific roles include E&amp;amp;I Supervisors, Process Engineers, Piping Superintendents, Safety Engineers, and Maritime Security Advisors.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266765/</link>
-  <title>[AI Job] Offshore Oil &amp; Gas Job Opportunities in Angola</title>
-  <company></company>
-  <location>Angola</location>
-  <dc:date>2026-12-20 04:19:50</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266764/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced professionals are sought for a prestigious Offshore FPSO and Oil &amp;amp; Gas Project. Openings include supervisors, technicians, coordinators, and operators with expertise in Offshore Production, Marine Operations, Mechanical Maintenance, Electrical &amp;amp; Instrumentation, and Plant Operations. A strong background in FPSO, Offshore Platforms, Oil &amp;amp; Gas Production Facilities, Marine Operations, LNG, Petrochemical, or Offshore Maintenance is required for this international career opportunity.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266764/</link>
-  <title>[AI Job] Offshore FPSO &amp; Oil &amp; Gas Professionals Hiring</title>
+ <item rdf:about="https://maritime-union.com/job/266845/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple offshore positions are available in South America for rotational assignments. Open roles include ROV Operators, Welder Riggers, Deck Foremen, Crane Operators, HSE Officers, Electrical Maintenance Technicians, and Mechanical Maintenance Technicians. Candidates for HSE Officer roles must have prior offshore experience.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266845/</link>
+  <title>[AI Job] Offshore Personnel Roles - South America</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-20 04:19:50</dc:date>
+  <dc:date>2026-12-21 19:10:27</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266763/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced professionals are sought for a prestigious Offshore FPSO and Oil &amp;amp; Gas Project. Openings include supervisors, technicians, coordinators, and operators with expertise in Offshore Production, Marine Operations, Mechanical Maintenance, Electrical &amp;amp; Instrumentation, and Plant Operations. A strong background in FPSO, Offshore Platforms, Oil &amp;amp; Gas Production Facilities, Marine Operations, LNG, Petrochemical, or Offshore Maintenance is required. This is an opportunity to build an international career within the energy sector.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266763/</link>
-  <title>[AI Job] Offshore FPSO &amp; Oil &amp; Gas Professionals Hiring</title>
+ <item rdf:about="https://maritime-union.com/job/266842/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced professionals are sought for an international offshore oil and gas project. Openings include Chief Engineer, Heavy Mechanic, Electrical Officer, Welders, Motorman, Fitters, Crane Operators, Floorman, Roustabout, Oilers, and Cooks. This is an opportunity for high-paying roles within marine operations and rig maintenance.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266842/</link>
+  <title>[AI Job] Offshore Oil &amp; Gas Project - Multiple Positions</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-20 04:19:49</dc:date>
+  <dc:date>2026-12-21 19:10:26</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266762/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An oil and gas offshore firm in Africa is seeking to hire various supervisors and technicians. Positions include Marine Supervisor, Production Supervisor, Deck/Crane Operator, Mechanical Supervisor, Electrical Supervisor, Instrument Supervisor, Deck Supervisor, Engine Room Supervisor, Engine Room Mechanical Technician, Instrument Technician, Control System Technician, Metering Technician, Pump Technician, Motor Technician, CC Production Technician, and Production Technician. Coordinator roles such as Material and Logistics Coordinator, FPS Coordinator, and PTW Coordinator are also available. Salaries range from $150 to $350.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266762/</link>
-  <title>[AI Job] Offshore Supervisors and Technicians Job in Africa</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-20 04:19:49</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266761/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Qatar&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced professionals are sought for long-term onshore and offshore technical roles in Qatar. The contract duration is 48 months with a rotation of 28 days on and 28 days off. Benefits include provided food, accommodation, and transportation. Open positions include Electrical Technician, Mechanical Technician, Instrument &amp;amp; Control Technician, and Crane Operator.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266761/</link>
-  <title>[AI Job] Offshore Technical Roles in Qatar</title>
-  <company></company>
-  <location>Qatar</location>
-  <dc:date>2026-12-20 04:19:49</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266760/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Lead Wells Operations Engineer is sought for upstream oil and gas operations in Doha, Qatar. The role requires over 15 years of experience in wells operations, including rig and service contractor management, operational readiness, HSE, and cost control. This is a senior position focused on operated upstream assets.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266760/</link>
-  <title>[AI Job] Lead Wells Operations Engineer Job - Offshore Oil &amp; Gas</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-20 04:19:49</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266759/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A position is available for an FRC Coxswain to join an offshore supply vessel (PSV) in the UK. The role offers a 4/4 rotation contract. Mandatory requirements include OPITO FRC Coxswain, OPITO ITSO, STCW BST, STCW DSD, ENG1/Seafarers Medical, Seamans Book, and a valid Passport. Joining is scheduled for December 21st.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266759/</link>
-  <title>[AI Job] FRC Coxswain Job on PSV in UK</title>
+ <item rdf:about="https://maritime-union.com/job/266841/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Urgent requirement for Deckhands and a Mechanic to join an offshore jack-up unit operating in UK waters. Candidates must possess a BOSIET, OEUK Medical, MIST, and UK Right to Work. Deckhand positions ideally require Banksman-3 and HOIT certifications. Joining is scheduled for Wednesday, December 23, 2026, in Blackpool, UK.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266841/</link>
+  <title>[AI Job] Deckhand &amp; Mechanic Vacancy - Offshore Jack-Up Unit</title>
   <company></company>
   <location>United Kingdom</location>
-  <dc:date>2026-12-20 04:19:48</dc:date>
+  <dc:date>2026-12-21 19:10:26</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266758/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available on an offshore drilling vessel in Côte d&#x27;Ivoire, with immediate joining. Roles include Assistant Driller, Derrickhand, Floorhand, Pumpman, Motorman, AB Seaman, Foreman Deck, DP Operator, Crane Operator, Radio Operator, 4th Engineer, Mechanic, Electrician, Electronic Technician, Welder, Offshore HSE Advisor, and Offshore Warehouse Keeper. Applicants must meet the required qualifications and experience for their specific roles. The application deadline is December 31, 2026.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266758/</link>
-  <title>[AI Job] Offshore Drilling Vessel Jobs in Côte d&#x27;Ivoire</title>
+ <item rdf:about="https://maritime-union.com/job/266840/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Urgent vacancies exist for two Deckhands and one Mechanic to join an offshore jack-up unit operating in UK waters. Candidates must possess BOSIET, OEUK Medical, MIST, and UK Right to Work. Previous experience with Banksman-3 and HOIT is preferred for Deckhand roles. Joining is scheduled for Wednesday, December 23, 2026, in Blackpool, UK.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266840/</link>
+  <title>[AI Job] Deckhand &amp; Mechanic Jobs - Offshore Jack-Up Unit (UK)</title>
+  <company></company>
+  <location>United Kingdom</location>
+  <dc:date>2026-12-21 19:10:26</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266839/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Rig Chief Mechanic sought for a jack-up rig reactivation project. Previous experience in overhaul, reactivation, and commissioning is highly desirable. Candidates should submit their CV, availability, and expected daily rate.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266839/</link>
+  <title>[AI Job] Rig Chief Mechanic Job on Jack-Up Drilling Rig</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-20 04:19:48</dc:date>
+  <dc:date>2026-12-21 19:10:25</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266753/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking experienced Crawler Crane Operators for marine sheet piling, jetty construction, and shoreline protection projects. Responsibilities include operating 60-100 ton crawler cranes on barges, executing pile driving and extraction, and adhering to marine lift plans and HSE procedures. Daily equipment inspections are required. Previous experience with barge trim, list, tide, and wave motion is essential.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266753/</link>
-  <title>[AI Job] Crawler Crane Operator Job on Barge for Marine Operations</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-20 04:19:47</dc:date>
+ <item rdf:about="https://maritime-union.com/job/266833/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Nigeria&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Marine Agency ALPHA CREW&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Position: Master&lt;/p&gt;&lt;p&gt;Vessel: PSV&lt;/p&gt;&lt;p&gt;Salary: 400-420 p/d&lt;/p&gt;&lt;p&gt;Joining: Beginning of January 2027&lt;/p&gt;&lt;p&gt;Duration: 3 MONTHS&lt;/p&gt;&lt;p&gt;Area: Nigeria&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266833/</link>
+  <title>[AI Job] URGENT – MASTER – PSV – 400-420 p/d at Marine Agency ALPHA CREW</title>
+  <company>Marine Agency ALPHA CREW</company>
+  <location>Nigeria</location>
+  <dc:date>2026-12-21 13:07:59</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266752/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;HSE Engineer positions are available for an offshore Oil &amp;amp; Gas role in Abu Dhabi, UAE. The role requires a Bachelor’s Degree with at least 10 years of offshore experience (vessels/platforms/barges) and mandatory NEBOSH IGC Level 3, TBOSIET, and ISO 45001 certifications. Immediate availability is highly preferred. The salary offered ranges from AED 16,000 to 20,000.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266752/</link>
-  <title>[AI Job] HSE Engineer Job - Offshore Oil &amp; Gas</title>
-  <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-20 04:19:47</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266750/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple career opportunities are available for experienced oil &amp;amp; gas professionals in Saudi Arabia. Positions include various drilling rig, offshore, technical, maintenance, and management roles. Qualified candidates are encouraged to apply for these roles within the oil and gas sector.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266750/</link>
-  <title>[AI Job] Offshore &amp; Drilling Crew Recruitment in Saudi Arabia</title>
-  <company></company>
+ <item rdf:about="https://maritime-union.com/job/266823/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Ryan Ship Management Pvt Ltd&lt;/strong&gt; · 3rd Engineer · Offshore fleet · Saudi Arabia · 90 USD&lt;/p&gt;&lt;p&gt;Contract Duration: 120 days&lt;/p&gt;&lt;p&gt;Location: Saudi Arabia / ARAMCO&lt;/p&gt;&lt;p&gt;Certificates &amp;amp; Qualifications: STCW III/1 COC&lt;/p&gt;&lt;p&gt;Experience: 12 months of experience as a Third Engineer – DP on DP2 AHTS / PSV vessels&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266823/</link>
+  <title>[AI Job] Third Engineer for DP2 PSV vessel at Ryan Ship Management Pvt Ltd</title>
+  <company>Ryan Ship Management Pvt Ltd</company>
   <location>Saudi Arabia</location>
-  <dc:date>2026-12-20 04:19:46</dc:date>
+  <dc:date>2026-12-21 06:41:52</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266749/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Tugboat Captain is required to safely navigate, tow, and position barges for marine and piling barge support operations. The role involves coordinating barge movements, planning operations around tidal and weather conditions, and supervising the tugboat crew. Key requirements include a valid NIMASA Certificate of Competency as Master, STCW certificates, a valid medical certificate, and a minimum of 5 years of relevant experience in Niger Delta waterways. Willingness to work tide-dependent shifts is necessary.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266749/</link>
-  <title>[AI Job] Tugboat Captain Job - Marine &amp; Piling Barge Support</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-20 04:19:46</dc:date>
+ <item rdf:about="https://maritime-union.com/job/266822/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Ryan Ship Management Pvt Ltd&lt;/strong&gt; · Chief Officer · Offshore fleet · Saudi Arabia · 325 USD&lt;/p&gt;&lt;p&gt;Contract Duration: 120 days&lt;/p&gt;&lt;p&gt;Location: Saudi Arabia / ARAMCO&lt;/p&gt;&lt;p&gt;Certificates &amp;amp; Qualifications: STCW II/2 COC and DP Unlimited certificate&lt;/p&gt;&lt;p&gt;Experience: 24 months of experience as a Chief Officer DPO on DP2 AHTS / PSV vessels&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266822/</link>
+  <title>[AI Job] Chief Officer DPO for DP2 PSV vessel at Ryan Ship Management Pvt Ltd</title>
+  <company>Ryan Ship Management Pvt Ltd</company>
+  <location>Saudi Arabia</location>
+  <dc:date>2026-12-21 06:41:33</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266748/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced professionals are invited to submit CVs for upcoming maritime and offshore assignments. Open positions include Master, Chief Officer, Deck Officer, DPO, Chief Engineer, 2nd Engineer, ETO, Engine Ratings, AB, Bosun, Crane Operator, Deck Foreman, Rigger, Banksman/Slinger, Winch Operator, Deckhand, Superintendent, Project Engineer, Installation Engineer, Surveyor, ROV Personnel, Cable Technician, Wind Turbine Technician, Diving Personnel, Dredge Master &amp;amp; Operators, Lifting Supervisor, Welder &amp;amp; Fitter, Ballast Control Operator, QHSE Personnel. Interested candidates should submit their updated CV for consideration.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266748/</link>
-  <title>[AI Job] Offshore &amp; Maritime Job Opportunities - Talent Pool</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-20 04:19:46</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266739/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Qatar&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple offshore positions are available for DP2 PSV vessels operating in Qatar. Seeking experienced 2nd Mate/DPO, 2nd Engineer with DPM, and Electro Technical Officer (ETO). Candidates must have prior experience on DP2 PSV vessels. This is an excellent opportunity for qualified seafarers to join offshore operations.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266739/</link>
-  <title>[AI Job] Offshore Crew Vacancies on DP2 PSV Vessels</title>
-  <company></company>
-  <location>Qatar</location>
-  <dc:date>2026-12-20 00:30:33</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266738/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;HSE Engineers and HSE Officers are sought for offshore projects in Abu Dhabi. Candidates require a Bachelor&#x27;s Degree in Engineering for Engineer roles or a Degree/Diploma for Officer roles, along with NEBOSH IGC and relevant offshore experience. Valid OPITO BOSIET or FOET, H2S awareness, first-aid, and offshore medical fitness certificates are mandatory. Experience with ADNOC offshore projects and specific certifications like ISO 45001 Lead Auditor are advantageous. The contract is for one year, extendable, with a rotation of 90 days on and 30 days off. Benefits include food, accommodation, and transportation.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266738/</link>
-  <title>[AI Job] HSE Engineer &amp; Officer Jobs - Offshore Projects, Abu Dhabi</title>
-  <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-20 00:30:32</dc:date>
+ <item rdf:about="https://maritime-union.com/job/266820/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Ryan Ship Management Pvt Ltd&lt;/strong&gt; · Master · Offshore fleet · Saudi Arabia · 280 USD&lt;/p&gt;&lt;p&gt;Contract Duration: 120 days&lt;/p&gt;&lt;p&gt;Location: Saudi Arabia / ARAMCO&lt;/p&gt;&lt;p&gt;Certificates &amp;amp; Qualifications: STCW II/2 COC&lt;/p&gt;&lt;p&gt;Experience: 24 months of onboard experience as a Master on Crew Boat&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266820/</link>
+  <title>[AI Job] Master for NON DP Crew Boat at Ryan Ship Management Pvt Ltd</title>
+  <company>Ryan Ship Management Pvt Ltd</company>
+  <location>Saudi Arabia</location>
+  <dc:date>2026-12-21 05:47:04</dc:date>
  </item>
 </rdf:RDF>

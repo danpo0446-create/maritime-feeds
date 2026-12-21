@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266786/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266868/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266838/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266830/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266786/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Skilled Pipe Fitters, Pipe Welders, Steel Fitters, and Steel Welders are sought for a major naval shipbuilding and marine project in Saudi Arabia. Candidates require relevant shipyard and marine industry experience, with specific experience in new vessel construction or submarine construction for piping roles. Trade qualifications and valid technical certifications are essential. The recruitment campaign is tentatively scheduled for January 2027 in South Africa, with the job located in Saudi Arabia.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266786/</link>
-  <title>[AI Job] Shipyard Workers for Naval Shipbuilding Project</title>
+ <item rdf:about="https://maritime-union.com/job/266868/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opportunity for an experienced Operations professional is available, focusing on end-to-end operational activities within the shipping and logistics sector. This role requires comprehensive management of vessel operations, container surveys, and customs liaisoning.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 8–22 years&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Locations:&lt;/strong&gt; Bangalore / Hyderabad / Chennai / Vizag&lt;/li&gt;&lt;li&gt;&lt;strong&gt;CTC:&lt;/strong&gt; As per experience and industry standards&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications and skills are essential for this position:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;8–22 years of relevant experience in shipping, logistics, marine services, or related domains&lt;/li&gt;&lt;li&gt;Strong knowledge of port operations, container handling, and customs processes&lt;/li&gt;&lt;li&gt;Ability to manage teams and operational workflow efficiently&lt;/li&gt;&lt;li&gt;Excellent communication and coordination skills&lt;/li&gt;&lt;li&gt;Ability to handle high-pressure operational environments&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266868/</link>
+  <title>[AI Job] Operations Manager Vacancy - Shipping &amp; Logistics</title>
   <company></company>
-  <location>Saudi Arabia</location>
-  <dc:date>2026-12-20 10:54:17</dc:date>
+  <location></location>
+  <dc:date>2026-12-21 19:27:52</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266838/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A shore-based Designated Person Ashore (DPA) position is available for a Master Mariner with DPA/Deputy DPA experience and knowledge of ISM/ISPS/MLC codes. This role requires a strong understanding of maritime safety and compliance regulations.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266838/</link>
+  <title>[AI Job] DPA Job - Shore Based Maritime Position</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-21 19:10:25</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266830/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Hamburg&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This is a shore-based opportunity for a SSHEQ Superintendent within the Ship Management team. The role involves supporting the safe and compliant operation of vessels and ensuring adherence to company standards and international regulations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Role:&lt;/strong&gt; SSHEQ Superintendent (m/f/d)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Hamburg&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Responsibilities include:&lt;/strong&gt; Supporting Masters and crews, monitoring quality, safety, security, health and environmental protection, conducting ship visits, analysing incidents, and implementing the Safety Management System.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Required profile:&lt;/strong&gt; Several years of experience as Master, Chief Officer or Marine Superintendent, nautical science degree, valid CoC, experience with management systems, incident investigation, risk management, and knowledge of maritime regulations.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Offer:&lt;/strong&gt; Varied responsibilities, individual development, competitive remuneration, mobile working, flexible hours, attractive workplace with Elbe views.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application details:&lt;/strong&gt; Earliest possible starting date and salary expectations required.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The ideal candidate will possess strong communication and teamwork skills, fluent English, very good MS Office skills, and an independent, structured work approach.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266830/</link>
+  <title>[AI Job] Shore-based Maritime Superintendent Job</title>
+  <company></company>
+  <location>Hamburg</location>
+  <dc:date>2026-12-21 11:07:32</dc:date>
  </item>
 </rdf:RDF>

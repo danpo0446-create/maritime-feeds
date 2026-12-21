@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266741/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266866/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266848/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266836/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266741/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced officers are urgently required for an LNG Carrier. Candidates must possess good relevant LNG experience, which is mandatory for this position. The vessel has a GRT of 114,000. This is an excellent opportunity for qualified seafarers to secure a role within the maritime industry.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266741/</link>
-  <title>[AI Job] LNG Carrier Officers Job Vacancy</title>
+ <item rdf:about="https://maritime-union.com/job/266866/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Gas Engineer is sought for an LPG Tanker position. The contract duration is 4 months, with joining expected at the end of December 2026. The monthly salary offered is $6500. Key requirements include experience as a Gas Engineer on LPG Tankers.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266866/</link>
+  <title>[AI Job] Gas Engineer Job on LPG Tanker</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-20 04:19:43</dc:date>
+  <dc:date>2026-12-21 19:10:34</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266848/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced UTM &amp;amp; NDT Technicians are sought for marine inspection roles, involving ultrasonic thickness measurements and non-destructive testing on various vessels including bulk carriers, tankers, and container ships. Key responsibilities include performing inspections, reporting defects, and maintaining equipment. Candidates require 2-5 years of relevant experience, ASNT UT Level II certification, and willingness to travel extensively. Additional NDT qualifications are preferred.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266848/</link>
+  <title>[AI Job] UTM &amp; NDT Technician Job - Marine Inspection</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-21 19:10:28</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266836/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Oman&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Senior Panel Operator or Senior Field Operator with mandatory LNG experience is sought for a one-year renewable contract in Sohar, Oman. The role involves control room operations within an LNG facility, requiring strong knowledge of plant operations, process monitoring, and safety procedures. The initial work schedule is 5 days on/2 days off, transitioning to a 28 days on/28 days off rotation.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266836/</link>
+  <title>[AI Job] Senior Panel Operator Job - LNG Facility in Oman</title>
+  <company></company>
+  <location>Oman</location>
+  <dc:date>2026-12-21 19:10:23</dc:date>
  </item>
 </rdf:RDF>
