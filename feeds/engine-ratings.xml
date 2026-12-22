@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266544/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266540/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266954/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266544/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Puerto Real (Cádiz)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A mechanical maintenance technician position is available for a company operating in the maritime sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Técnico/a de Mantenimiento Mecánico&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining Date:&lt;/strong&gt; 02/12/2026&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Puerto Real (Cádiz)&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266544/</link>
-  <title>[AI Job] Mechanical Maintenance Technician Job</title>
+ <item rdf:about="https://maritime-union.com/job/266954/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Boilermaker Welder has become available within the SIVOM organization. This role is related to waste management services.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Boilermaker Welder&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following are the requirements for this role:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Skills:&lt;/strong&gt; Welding and boilermaking expertise&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/266954/</link>
+  <title>[AI Job] Boilermaker Welder Vacancy</title>
   <company></company>
-  <location>Puerto Real (Cádiz)</location>
-  <dc:date>2026-12-17 09:07:18</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266540/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Madrid&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A welder position is open with Boluda Shipping, operating in Madrid. This role is part of the container ship fleet.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Soldador/a&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Madrid&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266540/</link>
-  <title>[AI Job] Welder Vacancy - Boluda Shipping Container Fleet</title>
-  <company></company>
-  <location>Madrid</location>
-  <dc:date>2026-12-17 09:07:18</dc:date>
+  <location></location>
+  <dc:date>2026-12-22 11:50:59</dc:date>
  </item>
 </rdf:RDF>

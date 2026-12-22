@@ -6,70 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266864/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266863/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266862/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266860/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266859/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266858/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266824/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266955/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266930/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266929/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266864/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking a Welder and a Single ETO for a Jack-Up Vessel, joining ASAP for a 2-week contract. Candidates require relevant CoC/CoP and specific certifications including STCW Basic Safety or BOSIET, STCW/OGUK medical, GWO Working at Heights, and HUET w/ CA-EBS. Panama Flag documentation can be arranged. The position is located offshore Gdansk, Poland.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266864/</link>
-  <title>[AI Job] Welder &amp; ETO Jobs on Jack-Up Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266955/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Guyana&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Marine Agency ALPHA CREW&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Position: ETO&lt;/p&gt;&lt;p&gt;Vessel: AHTS&lt;/p&gt;&lt;p&gt;Salary: 260 USD p/d&lt;/p&gt;&lt;p&gt;Joining: Beginning of January &lt;/p&gt;&lt;p&gt;Duration: 3 months on/off&lt;/p&gt;&lt;p&gt;Area: Guyana&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266955/</link>
+  <title>[AI Job] URGENT – ETO – AHTS – 260 USD p/d - START IN OFFSHORE at Marine Agency ALPHA CREW</title>
+  <company>Marine Agency ALPHA CREW</company>
+  <location>Guyana</location>
+  <dc:date>2026-12-22 11:51:09</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266930/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Vessel operators are seeking qualified officers for multiple positions. Opportunities are available for 2nd Officers with Chief Mate&#x27;s ticket, 3rd Officers, Junior Engineers, and ETOs. Roles will be assigned to Oil, Bulk, Chemical, or Container vessels. Interested candidates should submit their CVs for consideration.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266930/</link>
+  <title>[AI Job] Deck Officer &amp; ETO Jobs on Tanker, Bulk, Container Vessels</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-21 19:10:33</dc:date>
+  <dc:date>2026-12-22 10:21:55</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266863/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Poland&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Welder and a Single ETO are sought for immediate joining on a Jack-Up Vessel operating outside 12 NM. The contract duration is two weeks. Required certifications include STCW Basic Safety or BOSIET, STCW/OGUK medical, GWO Working at Heights, and HUET with CA-EBS. Panama Flag documentation can be arranged.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266863/</link>
-  <title>[AI Job] Welder and ETO Jobs on Jack-Up Vessel in Poland</title>
-  <company></company>
-  <location>Poland</location>
-  <dc:date>2026-12-21 19:10:32</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266862/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Jack-Up Vessel requires a Welder and a Single ETO for immediate joining. The contract duration is two weeks. Candidates must possess relevant CoC/CoP and required certifications including STCW Basic Safety or BOSIET, STCW/OGUK medical, GWO Working at Heights, and HUET w/ CA-EBS. Panama Flag documents can be arranged.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266862/</link>
-  <title>[AI Job] Welder &amp; ETO Jobs on Jack-Up Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266929/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Vessel operators are seeking qualified officers for multiple positions. Opportunities are available for 2nd Officers with Chief Mate&#x27;s ticket, 3rd Officers, Junior Engineers, and ETOs. Roles will be assigned to Oil, Bulk, Chemical, or Container vessels. Interested candidates should submit their CVs for consideration.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266929/</link>
+  <title>[AI Job] Deck Officer &amp; ETO Jobs on Tanker, Bulk, Container Vessels</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-21 19:10:32</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266860/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Urgent vacancies exist for a Welder and a Single ETO to join a Jack-Up Vessel in Gdansk, Poland. The contract duration is 2 weeks, with joining ASAP. Required certifications include STCW Basic Safety or BOSIET, STCW/OGUK medical, GWO Working at Heights, and HUET w/ CA-EBS. Panama Flag documents can be arranged.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266860/</link>
-  <title>[AI Job] Welder &amp; ETO Vacancies on Jack-Up Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-21 19:10:32</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266859/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Welder and a Single ETO are urgently required for a Jack-Up Vessel, joining ASAP for a 2-week contract. Candidates must possess relevant CoC/CoP and required certifications including STCW Basic Safety or BOSIET, STCW/OGUK medical, GWO Working at Heights, and HUET with CA-EBS. Panama Flag documents can be arranged.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266859/</link>
-  <title>[AI Job] Welder &amp; ETO Vacancy on Jack-Up Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-21 19:10:31</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266858/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Jack-Up Vessel is seeking a Welder and a single ETO for immediate joining in Gdansk, Poland. The contract duration is two weeks. Candidates must possess relevant CoC/CoP and required certifications including STCW Basic Safety or BOSIET, STCW/OGUK medical, GWO Working at Heights, and HUET w/ CA-EBS. Panama Flag documents can be arranged.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266858/</link>
-  <title>[AI Job] Welder &amp; ETO Jobs on Jack-Up Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-21 19:10:31</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266824/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Ryan Ship Management Pvt Ltd&lt;/strong&gt; · ETO · Offshore fleet · Saudi Arabia · 225 USD&lt;/p&gt;&lt;p&gt;Contract Duration: 120 days&lt;/p&gt;&lt;p&gt;Location: Saudi Arabia / ARAMCO&lt;/p&gt;&lt;p&gt;Certificates &amp;amp; Qualifications: STCW III/6 COC and DP Maintenance certificate&lt;/p&gt;&lt;p&gt;Experience: 24 months of experience as an ETO – DP on DP2 AHTS / PSV vessels&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266824/</link>
-  <title>[AI Job] ETO for DP2 PSV vessel at Ryan Ship Management Pvt Ltd</title>
-  <company>Ryan Ship Management Pvt Ltd</company>
-  <location>Saudi Arabia</location>
-  <dc:date>2026-12-21 06:42:22</dc:date>
+  <dc:date>2026-12-22 10:21:55</dc:date>
  </item>
 </rdf:RDF>

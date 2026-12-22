@@ -6,25 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266692/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266686/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266957/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266938/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/266937/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266692/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An Able Seaman is sought for a General Cargo vessel with a DWT of 2181. The joining date is January 4, 2027, with a contract duration of 3 months. The monthly salary offered is €2400.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266692/</link>
-  <title>[AI Job] Able Seaman Job - General Cargo Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266957/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mizushima, Kure, Tokuyama (Chugoku region) or Hakata, Moji (Kyushu region)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A maritime job opportunity exists for a Deckhand position on a tugboat, with operations based in either the Chugoku or Kyushu regions of Japan.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Mizushima, Kure, Tokuyama (Chugoku region) or Hakata, Moji (Kyushu region)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tugboat&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Department:&lt;/strong&gt; Deck&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Progression:&lt;/strong&gt; Potential to become a tugboat captain&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Requirements for this role are not specified in the provided text.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266957/</link>
+  <title>[AI Job] Deckhand Vacancy on Tugboat</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-18 17:53:35</dc:date>
+  <location>Mizushima, Kure, Tokuyama (Chugoku region) or Hakata, Moji (Kyushu region)</location>
+  <dc:date>2026-12-22 13:04:29</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266686/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Seeking an Able Seaman (AB) for a TSHD vessel with joining on January 4, 2027. The contract duration is 5 weeks, with the vessel operating in Europe. This is a temporary position for several trips.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266686/</link>
-  <title>[AI Job] AB Vacancy on TSHD Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/266938/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Bosun position is available on a fishery vessel. The role is based in St Helena Bay, Western Cape. This is a permanent position with a minimum of associate experience required. The primary industry of the company is Fishery, and the job functional area is Operations.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266938/</link>
+  <title>[AI Job] Bosun Job on Fishery Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-18 17:53:33</dc:date>
+  <dc:date>2026-12-22 10:22:17</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/266937/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Bosun position is available on a fishery vessel. The role is based in St Helena Bay, Western Cape. This is a permanent position with a minimum of associate experience required. The primary industry of the company is Fishery, and the job functional area is Operations.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/266937/</link>
+  <title>[AI Job] Bosun Job on Fishery Vessel</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-22 10:22:17</dc:date>
  </item>
 </rdf:RDF>
