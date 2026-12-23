@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266936/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266935/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266922/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267010/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267009/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266936/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A hands-on Mate/Engineer is sought for a 30m private performance sailing yacht currently finishing a refit in the Pacific. This long-term role involves a 50/50 split between deck duties, including sailing and maintenance, and independent engine room responsibilities covering all onboard systems. The ideal candidate will be a strong sailor with high-level engineering skills, comfortable working across mechanical, electrical, hydraulic, and plumbing systems. Joining is ASAP, with the yacht remaining in the region through 2028/29.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266936/</link>
-  <title>[AI Job] Mate/Engineer Job on 30m Private Sailing Yacht</title>
+ <item rdf:about="https://maritime-union.com/job/267010/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced First Mate is sought for a 35m+ private and charter sailing yacht operating a dual-season program. The role involves full responsibility for the deck department, overseeing all operations, maintenance, and sailing activities. The position requires a strong, confident sailor with previous experience on sailing yachts of 30m or more, ideally with Yachtmaster Ocean certification. Racing and water sports experience are advantageous. The yacht will be based in the Caribbean and Mediterranean.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267010/</link>
+  <title>[AI Job] First Mate Job on 35m+ Sailing Yacht</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-22 10:22:12</dc:date>
+  <dc:date>2026-12-23 09:25:38</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266935/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A hands-on Mate/Engineer is sought for a 30m private performance sailing yacht currently finishing a refit in the Pacific. This long-term role involves a 50/50 split between deck duties, including sailing and maintenance, and independent engine room responsibilities covering all onboard systems. The ideal candidate will be a strong sailor with high-level engineering skills, comfortable working across mechanical, electrical, hydraulic, and plumbing systems. Joining is ASAP, with the yacht remaining in the region through 2028/29.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266935/</link>
-  <title>[AI Job] Mate/Engineer Job on 30m Private Sailing Yacht</title>
+ <item rdf:about="https://maritime-union.com/job/267009/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Italy&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Bosun is sought for a 50m+ private/charter sailing yacht undertaking a single-season Mediterranean program. Joining in Italy in March, the role involves leading the deck team, managing deckhands, and overseeing tender and jet operations. Essential requirements include a minimum of two years&#x27; experience on yachts over 40m, ideally in a senior role, and strong sailing skills. Woodwork, varnishing, and carpentry abilities are advantageous. The position is seasonal with potential for permanency.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267009/</link>
+  <title>[AI Job] Bosun Job on 50m+ Sailing Yacht</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-22 10:22:12</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266922/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Sole Engineer is sought for a private 35m+ motor yacht operating in the Mediterranean. The role involves daily running and maintenance of the engine room, including engines, generators, tenders, and water toys. Key responsibilities include planned maintenance, fault-finding, troubleshooting, managing repairs, and maintaining engineering records. Candidates should possess a minimum of AEC 1 &amp;amp; 2, with higher qualifications preferred, and have prior experience as a Sole Engineer on similar yachts, demonstrating strong knowledge of MTU engines and Kohler generators.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266922/</link>
-  <title>[AI Job] Sole Engineer Job - Private Motor Yacht</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-22 10:20:39</dc:date>
+  <location>Italy</location>
+  <dc:date>2026-12-23 09:25:38</dc:date>
  </item>
 </rdf:RDF>

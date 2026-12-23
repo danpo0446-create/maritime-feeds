@@ -6,196 +6,241 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266946/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266945/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266944/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266943/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266942/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266941/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266940/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266939/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266934/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266933/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266928/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266927/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266921/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266920/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266919/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266918/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266913/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266912/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266911/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266910/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266909/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267049/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267048/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267042/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267041/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267038/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267037/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267036/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267035/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267034/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267033/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267027/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267026/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267023/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267022/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267021/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267020/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267019/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267018/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267017/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267016/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267015/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267014/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267013/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267012/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267011/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267008/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266946/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for offshore drilling operations on a Jack-Up Rig, with project commencement in January 2027. Roles include Chief Mechanic, Offshore Installation Manager (OIM), Rig Electrician, Rig Mechanic, Toolpusher, Rig Manager, and other offshore drilling personnel. This is an excellent opportunity within the offshore oil and gas industry.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266946/</link>
-  <title>[AI Job] Offshore Drilling Jobs - Jack-Up Rig Vacancies</title>
+ <item rdf:about="https://maritime-union.com/job/267049/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore professionals are sought for jack-up units operating in the UK and Europe. Open positions include Steward(ess) with a start date of 27 December 2026 for a 3-week contract, AB with a start date of 28 December 2026 for a 6-week contract, and Chief Engineer with a start date of 10 February 2027 for a 4-week contract.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267049/</link>
+  <title>[AI Job] Offshore Crew Vacancies on Jack-Up Units</title>
+  <company></company>
+  <location>United Kingdom</location>
+  <dc:date>2026-12-23 14:14:22</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267048/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced Offshore Methods Draftsman with 3-5 years of experience is required for offshore projects in the Oil &amp;amp; Gas industry. The role involves preparing detailed drawings for offshore installations, pipelines, and structures. Candidates must be proficient in AutoCAD and have practical exposure to offshore construction activities. A diploma or degree in Mechanical, Civil, or Structural Engineering is preferred. The contract is for 1 year, extendable, with immediate joining.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267048/</link>
+  <title>[AI Job] Offshore Methods Draftsman Job - UAE</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-23 14:14:21</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267042/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced professionals are sought for various offshore and marine opportunities in Johor Bahru. Roles include positions in construction, electrical, instrumentation, mechanical, piping, HVAC, QA/QC, safety, planning, and commercial departments. Candidates should be local to the region. Specific roles require expertise in areas such as structural engineering, commissioning, and procurement.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267042/</link>
+  <title>[AI Job] Offshore &amp; Marine Roles in Johor Bahru</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-22 10:22:34</dc:date>
+  <dc:date>2026-12-23 14:14:03</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266945/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for offshore drilling operations on a Jack-Up Rig, with project commencement in January 2027. Roles include Chief Mechanic, Offshore Installation Manager (OIM), Rig Electrician, Rig Mechanic, Toolpusher, Rig Manager, and other offshore drilling personnel. This is an excellent opportunity within the offshore oil and gas industry.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266945/</link>
-  <title>[AI Job] Offshore Drilling Jobs - Jack-Up Rig Vacancies</title>
+ <item rdf:about="https://maritime-union.com/job/267041/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; South Korea&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An offshore service technician is sought for a site-based role at the Shinan-ui offshore wind farm in South Korea. The position involves maintenance, servicing, and repair of V236-15.0 MW offshore turbines, requiring a technical background with electrical and mechanical experience. Candidates must possess good computer and English skills, a valid driving licence, and the ability to perform physically demanding work at height. Travel to other sites may be required.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267041/</link>
+  <title>[AI Job] Offshore Service Technician Job - South Korea</title>
+  <company></company>
+  <location>South Korea</location>
+  <dc:date>2026-12-23 14:13:58</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267038/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore and drilling professionals are sought for upcoming opportunities in worldwide offshore drilling operations. Positions include Offshore Installation Manager, Toolpusher, Driller, Assistant Driller, Derrickman, Roughneck, Roustabout, and Crane Operator. Qualified candidates are invited to submit their updated CVs via the provided application link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267038/</link>
+  <title>[AI Job] Offshore Drilling &amp; Marine Job Vacancies</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-22 10:22:34</dc:date>
+  <dc:date>2026-12-23 09:25:55</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266944/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are anticipated for an offshore drilling operation on a Jack-Up Rig, with project commencement in January 2027. Roles include Chief Mechanic, Offshore Installation Manager (OIM), Rig Electrician, Rig Mechanic, Toolpusher, Rig Manager, and other offshore drilling personnel. The work location is offshore.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266944/</link>
-  <title>[AI Job] Offshore Drilling Jobs - Jack-Up Rig Vacancies</title>
+ <item rdf:about="https://maritime-union.com/job/267037/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Professionals are invited to apply for upcoming and ongoing international projects within the Oil &amp;amp; Gas and Offshore sectors. Positions include various engineering, technical, operational, and supervisory roles. Candidates with relevant experience are encouraged to submit their CVs for consideration.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267037/</link>
+  <title>[AI Job] Offshore &amp; Oil/Gas Project Roles - International</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-22 10:22:30</dc:date>
+  <dc:date>2026-12-23 09:25:55</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266943/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are anticipated for an offshore drilling operation on a Jack-Up Rig, with project commencement in January 2027. Roles include Chief Mechanic, Offshore Installation Manager (OIM), Rig Electrician, Rig Mechanic, Toolpusher, Rig Manager, and other offshore drilling personnel. The work location is offshore.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266943/</link>
-  <title>[AI Job] Offshore Drilling Jobs - Jack-Up Rig Vacancies</title>
+ <item rdf:about="https://maritime-union.com/job/267036/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Offshore company is seeking experienced Crane Operators, LEEA-certified lifting crew, riggers, and deck foremen for upcoming projects starting in 2027. Candidates must possess valid Stage 3 Crane Operator certification, BOSIET/FOET, offshore medical, trade certificates, passport, and seaman&#x27;s book. Priority will be given to those with up-to-date documentation. Joining the roster does not guarantee employment.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267036/</link>
+  <title>[AI Job] Crane Operator Job - Offshore Fleet</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-22 10:22:30</dc:date>
+  <dc:date>2026-12-23 09:25:55</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266942/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Qatar&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Skilled professionals are sought for offshore Oil &amp;amp; Gas projects in Qatar. Openings include Mechanical Technicians, Fitters, Electrical Technicians, Instrument &amp;amp; Control Technicians, and Offshore Crane Operators. Candidates should possess relevant experience for these roles.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266942/</link>
-  <title>[AI Job] Oil &amp; Gas Jobs in Qatar - Offshore Technicians &amp; Operators</title>
+ <item rdf:about="https://maritime-union.com/job/267035/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Qatar&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Gulf Drilling International (GDI) is hiring for various positions within its offshore and onshore drilling operations in Qatar. Opportunities are available for roles in drilling, engineering, technical services, maintenance, HSE, and corporate departments. Both freshers and experienced candidates are encouraged to apply, depending on the specific role. This is a chance to develop a career in the oil and gas industry with a leading company.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267035/</link>
+  <title>[AI Job] Offshore Drilling Jobs in Qatar</title>
   <company></company>
   <location>Qatar</location>
-  <dc:date>2026-12-22 10:22:26</dc:date>
+  <dc:date>2026-12-23 09:25:54</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266941/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Qatar&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Skilled professionals are sought for offshore Oil &amp;amp; Gas projects in Qatar. Openings include Mechanical Technicians, Fitters, Electrical Technicians, Instrument &amp;amp; Control Technicians, and Offshore Crane Operators. Candidates should possess relevant experience for these roles.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266941/</link>
-  <title>[AI Job] Oil &amp; Gas Jobs in Qatar - Offshore Technicians &amp; Operators</title>
+ <item rdf:about="https://maritime-union.com/job/267034/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore and drilling professionals are sought for upcoming opportunities in worldwide offshore drilling operations. Positions include Offshore Installation Manager, Toolpusher, Driller, Assistant Driller, Derrickman, Roughneck, Roustabout, and Crane Operator. Qualified candidates are invited to submit their updated CVs.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267034/</link>
+  <title>[AI Job] Offshore Drilling &amp; Marine Job Vacancies Worldwide</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-23 09:25:54</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267033/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Nigeria&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Roustabout position is available for a long-term deepwater offshore drilling project. The role requires a commitment to safety, assisting in deck area management, and ensuring good housekeeping. Candidates must have at least two years of related experience, a valid Seafarer&#x27;s Book and Medical, STCW Security Awareness, OPITO BOSIET/FOET with CAEBS, and IWCF Well Control Level 1. Proven experience handling drill pipe and tubulars is essential.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267033/</link>
+  <title>[AI Job] Roustabout Job - Offshore Nigeria Drilling Project</title>
+  <company></company>
+  <location>Nigeria</location>
+  <dc:date>2026-12-23 09:25:53</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267027/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced and qualified professionals are sought for upcoming offshore projects within the Oil &amp;amp; Gas sector. Positions range from management and engineering roles to technicians, deck crew, and marine crew. Interested candidates should submit their updated CV detailing experience, qualifications, certifications, and current location.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267027/</link>
+  <title>[AI Job] Offshore Professionals Required for International Client</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-23 09:25:50</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267026/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Qatar&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Gulf Drilling International (GDI) is hiring for various positions within Qatar&#x27;s oil and gas industry, focusing on offshore and onshore drilling operations. Opportunities exist for engineers, rig personnel, technicians, and HSE professionals. Candidates require relevant qualifications, industry experience, and strong safety knowledge. Roles are full-time, with salary dependent on position and experience. Work is located in Doha and various drilling sites.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267026/</link>
+  <title>[AI Job] Offshore Drilling Jobs in Qatar - GDI</title>
   <company></company>
   <location>Qatar</location>
-  <dc:date>2026-12-22 10:22:26</dc:date>
+  <dc:date>2026-12-23 09:25:50</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266940/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for offshore rig operations with a 28/28 rotation schedule. Roles include Roustabout, Floorman, Electrical Supervisor, NDT Technician, Crane Operator, Fitter, Motorman, Welder, Cook, Rig Medic, Safety Officer, Storekeeper, Mechanic, Electrician, and Mechanical Technician. Key requirements and specific joining dates will be provided to shortlisted candidates.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266940/</link>
-  <title>[AI Job] Offshore Rig Crew Vacancies - 28/28 Rotation</title>
+ <item rdf:about="https://maritime-union.com/job/267023/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Motorman is sought for a Jack-up vessel operating offshore Aberdeen. The position offers a 3/3 rotation with an approximate contract duration of six months, commencing on January 26th, 2027. Applicants must possess an OEUK Medical, MIST, Survival including CA-EBS, and Shoulders certifications, along with the Right to Work in the UK. Flights are not covered by the travel allowance.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267023/</link>
+  <title>[AI Job] Motorman Job on Jack-up Offshore Aberdeen</title>
+  <company></company>
+  <location>United Kingdom</location>
+  <dc:date>2026-12-23 09:25:49</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267022/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore marine professionals are sought for operations on a Self-Propelled Jack-Up Barge in the United Arab Emirates. Positions include Second Officer, Master (DP), Chief Engineer (DPM), Chief Officer (DP), Second Engineer (DPM), and Safety Officer. Candidates require specific certifications and relevant offshore experience, particularly on SPJUBs.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267022/</link>
+  <title>[AI Job] Offshore Crew Vacancies on SPJUB in UAE</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-23 09:25:49</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267021/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore marine professionals are sought for operations on a Self-Propelled Jack-Up Barge in the United Arab Emirates. Roles include Second Officer, Master (DP), Chief Engineer (DPM), Chief Officer (DP), Second Engineer (DPM), and Safety Officer. Minimum experience requirements vary by position, with specific licenses and certifications needed for each role.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267021/</link>
+  <title>[AI Job] Offshore Crew for SPJUB in UAE</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-23 09:25:48</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267020/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore marine professionals are sought for a Self-Propelled Jack-Up Barge (SPJUB) operation in the United Arab Emirates. Positions include Master (DP), Chief Officer (DP), Second Officer, Chief Engineer (DPM), Second Engineer (DPM), and Safety Officer. Minimum experience requirements and specific certifications are necessary for each role, including DP and DPM licenses and relevant offshore vessel experience.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267020/</link>
+  <title>[AI Job] Offshore Crew Vacancies on SPJUB in UAE</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-23 09:25:48</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267019/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore marine professionals are sought for operations on a Self-Propelled Jack-Up Barge in the United Arab Emirates. Roles include Second Officer, Master (DP), Chief Engineer (DPM), Chief Officer (DP), Second Engineer (DPM), and Safety Officer. Candidates require specific certifications and offshore experience, with minimums varying by role. Relevant experience on SPJUBs is essential for most positions.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267019/</link>
+  <title>[AI Job] Offshore Crew Vacancies on SPJUB in UAE</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-23 09:25:48</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267018/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore marine professionals are sought for operations on a Self-Propelled Jack-Up Barge in the United Arab Emirates. Roles include Second Officer, Master (DP), Chief Engineer (DPM), Chief Officer (DP), Second Engineer (DPM), and Safety Officer. Candidates require relevant certifications and offshore experience, with specific requirements for DP and DPM licenses, and NEBOSH for the Safety Officer position.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267018/</link>
+  <title>[AI Job] Offshore Crew Vacancies on Self-Propelled Jack-Up Barge</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-23 09:25:47</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267017/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore marine professionals are sought for a Self-Propelled Jack-Up Barge (SPJUB) operation in the United Arab Emirates. Open positions include Second Officer, Master (DP), Chief Engineer (DPM), Chief Officer (DP), Second Engineer (DPM), and Safety Officer. Minimum experience requirements and specific certifications, including DP and DPM licenses, are necessary for each role. Candidates must possess relevant offshore vessel or SPJUB experience.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267017/</link>
+  <title>[AI Job] Offshore Crew Vacancies on SPJUB in UAE</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-23 09:25:46</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267016/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore marine professionals are sought for a Self-Propelled Jack-Up Barge (SPJUB) operating in the United Arab Emirates. Open roles include Second Officer, Master (DP), Chief Engineer (DPM), Chief Officer (DP), Second Engineer (DPM), and Safety Officer. Candidates require relevant CoC, DP, DPM licenses, and specific offshore vessel or SPJUB experience as detailed in the original posting. All necessary certificates must be valid.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267016/</link>
+  <title>[AI Job] Offshore Crew Vacancies on Jack-Up Barge (UAE)</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-23 09:25:44</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267015/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore marine professionals are sought for operations on a Self-Propelled Jack-Up Barge (SPJUB) in the United Arab Emirates. Open roles include Second Officer, Master (DP), Chief Engineer (DPM), Chief Officer (DP), Second Engineer (DPM), and Safety Officer. Minimum experience requirements vary by position, typically including relevant licenses and offshore vessel experience, with specific needs for SPJUB operations.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267015/</link>
+  <title>[AI Job] Offshore Crew for SPJUB in UAE</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-23 09:25:43</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267014/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced offshore marine professionals are sought for DSV DP2/DP3 vessel positions on a Saudi Aramco project in KSA. Open roles include Master, Chief Officer, Second Officer, Chief Engineer, Second Engineer, Third Engineer, ETO, and Crane Operator, all requiring relevant DP DSV experience and previous Saudi Aramco experience. Day rates will be discussed during the interview.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267014/</link>
+  <title>[AI Job] Offshore Marine Professionals for DSV DP2/DP3 Vessels</title>
+  <company></company>
+  <location>Saudi Arabia</location>
+  <dc:date>2026-12-23 09:25:42</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267013/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Angola&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for offshore projects in Angola. Roles include Project/Construction Manager, Supervisors (General, HSE), Foremen (Fitter, Mechanical, HVAC, Lifting &amp;amp; Rigging, Insulation), Surveyors (Engineer, Pipe, 3D Scan), Inspectors (QC), Technicians (PSV, Instrument, HVAC), Electricians, Welders (6GT, TIG, Duplex), Riggers, Painters, Scaffolders, and General Workers. The rotation is 28 days on and 28 days off.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267013/</link>
+  <title>[AI Job] Offshore Project Jobs in Angola</title>
+  <company></company>
+  <location>Angola</location>
+  <dc:date>2026-12-23 09:25:41</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267012/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Angola&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for offshore projects in Angola, Block 15. Roles include Project/Construction Manager, Supervisors (HSE), Foremen (Mechanical, HVAC, Lifting &amp;amp; Rigging, Insulation), Surveyors, Inspectors, Technicians (PSV, HVAC, Instrument), Welders (6GT, TIG, Duplex), Riggers, Painters, and General Workers. The rotation is 28 days on and 28 days off.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267012/</link>
+  <title>[AI Job] Offshore Project Roles - Angola</title>
+  <company></company>
+  <location>Angola</location>
+  <dc:date>2026-12-23 09:25:39</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267011/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Angola&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple project positions are available for offshore operations in Angola, Block 15, with a 28 days on / 28 days off rotation. Roles include Project/Construction Manager, Supervisors (HSE, General), Foremen (Mechanical, HVAC, Lifting, etc.), Surveyors, Inspectors, Technicians (PSV, Instrument, HVAC), Welders (6GT, TIG, Duplex), Riggers, Painters, and General Workers. Qualified candidates are encouraged to apply via the provided link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267011/</link>
+  <title>[AI Job] Offshore Project Roles in Angola - 28/28 Rotation</title>
+  <company></company>
+  <location>Angola</location>
+  <dc:date>2026-12-23 09:25:38</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267008/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple offshore positions are available for European seafarers on an AHTS DP2 vessel operating in Europe. Required experience includes AHTS and/or DP2 vessels, a strong safety mindset, and team-oriented attitude. Valid maritime documentation and DP certification are necessary. Joining is expected at the end of January 2027 for a fixed rotation. Candidates must be available from the specified date and ready to work in European waters.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267008/</link>
+  <title>[AI Job] Offshore Crew Vacancies on AHTS DP2 Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-22 10:22:22</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266939/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for offshore rig operations with a 28/28 rotation schedule. Roles include Roustabout, Floorman, Electrical Supervisor, NDT Technician, Crane Operator, Fitter, Motorman, Welder, Cook, Rig Medic, Safety Officer, Storekeeper, Mechanic, Electrician, and Mechanical Technician. Key requirements and specific joining dates will be provided to shortlisted candidates.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266939/</link>
-  <title>[AI Job] Offshore Rig Crew Vacancies - 28/28 Rotation</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-22 10:22:22</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266934/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Algeria&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Deck Barge requires experienced Masters for immediate hiring. Joining is expected by the end of February, with the vessel operating in Algeria. This is an urgent requirement for qualified seafarers.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266934/</link>
-  <title>[AI Job] Master Vacancy on Deck Barge</title>
-  <company></company>
-  <location>Algeria</location>
-  <dc:date>2026-12-22 10:22:08</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266933/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Algeria&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Deck Barge requires experienced Masters for immediate hiring. Joining is expected by the end of February, with the vessel operating in Algeria. This is an urgent requirement for qualified seafarers.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266933/</link>
-  <title>[AI Job] Master Vacancy on Deck Barge</title>
-  <company></company>
-  <location>Algeria</location>
-  <dc:date>2026-12-22 10:22:07</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266928/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Indonesia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple offshore and marine positions are available in Indonesia. Qualified and experienced professionals are invited to apply for roles including Welder, Electrician, HSE Officer, Crane Operator, and Radio Operator. Further details and application instructions can be found via the provided link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266928/</link>
-  <title>[AI Job] Offshore &amp; Marine Job Vacancies in Indonesia</title>
-  <company></company>
-  <location>Indonesia</location>
-  <dc:date>2026-12-22 10:21:50</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266927/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Indonesia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple offshore and marine positions are available in Indonesia. Qualified and experienced professionals are invited to apply for roles including Welder, Electrician, HSE Officer, Crane Operator, and Radio Operator. Further details and application instructions can be found via the provided link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266927/</link>
-  <title>[AI Job] Offshore &amp; Marine Job Vacancies in Indonesia</title>
-  <company></company>
-  <location>Indonesia</location>
-  <dc:date>2026-12-22 10:21:50</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266921/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Malaysia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Qualified candidates with FPSO/offshore industry experience are sought for various project roles in Malaysia. Positions include engineering, supervisory, and inspection roles across structural, electrical, instrumentation, mechanical, piping, and SSHE disciplines. Opportunities also exist for construction management, procurement, welding, HVAC, painting, auditing, planning, quantity surveying, and dimensional surveying. This is a project-based hiring initiative for an offshore oil and gas project.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266921/</link>
-  <title>[AI Job] FPSO / Offshore Project Jobs in Malaysia</title>
-  <company></company>
-  <location>Malaysia</location>
-  <dc:date>2026-12-22 10:20:19</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266920/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer is urgently required for a Multipurpose Offshore Vessel operating in the Middle East. Immediate start is available for qualified candidates. This is a critical role for an experienced professional seeking a new opportunity at sea.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266920/</link>
-  <title>[AI Job] Chief Engineer Vacancy on Multipurpose Offshore Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-22 10:19:54</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266919/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Qatar&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced CNC Machine Operator sought for shipyard or heavy fabrication roles in Qatar. Responsibilities include operating CNC machines for cutting, assisting with planning, ensuring safety, and maintaining quality standards. Minimum 3 years of relevant experience required. Open to Qatar residents only.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266919/</link>
-  <title>[AI Job] CNC Machine Operator Job - Shipyard/Offshore Fabrication</title>
-  <company></company>
-  <location>Qatar</location>
-  <dc:date>2026-12-22 10:19:40</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266918/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Indonesia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple offshore and marine positions are available in Indonesia. Qualified and experienced candidates are invited to apply for roles including Welder, Electrician, HSE Officer, Crane Operator, and Radio Operator. Further details and application instructions can be found via the provided link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266918/</link>
-  <title>[AI Job] Offshore &amp; Marine Job Vacancies in Indonesia</title>
-  <company></company>
-  <location>Indonesia</location>
-  <dc:date>2026-12-22 10:19:28</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266913/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Indonesia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced professionals are sought for multiple urgent vacancies within offshore and drilling projects in Indonesia. Opportunities are available across Senior Drilling &amp;amp; Workover, Coiled Tubing Unit (CTU), and Offshore Jack-Up Drilling operations. Roles include Drilling Supervisor, Mud Specialist, CTU Supervisor, Pumpman, Derrickman, Crane Operator, and Roustabout, among others. Candidates with relevant experience are encouraged to apply.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266913/</link>
-  <title>[AI Job] Offshore &amp; Drilling Project Vacancies in Indonesia</title>
-  <company></company>
-  <location>Indonesia</location>
-  <dc:date>2026-12-22 08:23:59</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266912/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Indonesia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple urgent job vacancies are available for experienced professionals in offshore and drilling projects located in Indonesia. Opportunities exist across Senior Drilling &amp;amp; Workover, Coiled Tubing Unit (CTU), and Offshore Jack-Up Drilling operations. Roles include supervisors, specialists, engineers, operators, mechanics, and various ratings.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266912/</link>
-  <title>[AI Job] Offshore &amp; Drilling Jobs in Indonesia</title>
-  <company></company>
-  <location>Indonesia</location>
-  <dc:date>2026-12-22 08:23:59</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266911/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced Subsea Project Engineer is sought to support the delivery of a subsea project in St. John&#x27;s, NL, starting January 2027. The role involves coordinating subsea installation activities from onshore planning through offshore execution. Key requirements include a bachelor&#x27;s degree in Engineering, at least 5 years of oil and gas experience, and familiarity with subsea construction projects, ideally involving Dive Support Vessels. Previous offshore engineering or client representative experience is also beneficial.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266911/</link>
-  <title>[AI Job] Subsea Project Engineer Job - Offshore Projects</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-22 08:23:59</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266910/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Gabon&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Marine Superintendent position is available on an FPSO vessel operating offshore Gabon, West Africa. This role requires proven offshore experience, preferably on FPSO units, and excellent English communication skills. The contract duration is 6 months or longer, with a rotation of 28 days on and 28 days off. Short-notice mobilization is required.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266910/</link>
-  <title>[AI Job] Marine Superintendent Job on FPSO Offshore Gabon</title>
-  <company></company>
-  <location>Gabon</location>
-  <dc:date>2026-12-22 08:23:59</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266909/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced Mechanical Integrity Engineer is sought to support the Gulf of Mexico Mechanical Integrity Program for offshore production facilities. Responsibilities include coordinating inspections and repairs, evaluating equipment integrity, performing fitness-for-service assessments, and managing corrosion risks. The role requires a Bachelor&#x27;s degree in Engineering and at least 15 years of relevant experience in oil and gas production or similar facilities, with strong knowledge of API standards.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266909/</link>
-  <title>[AI Job] Mechanical Integrity Engineer Job - Offshore Oil &amp; Gas</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-22 08:23:59</dc:date>
+  <dc:date>2026-12-23 09:25:37</dc:date>
  </item>
 </rdf:RDF>

@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266958/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266953/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266917/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267053/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267052/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266958/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Sharq, Safat&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A position for a Marine Surveyor has become available in Kuwait, as advertised by a maritime services provider.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Marine Surveyor&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Sharq, Safat&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266958/</link>
-  <title>[AI Job] Marine Surveyor Vacancy in Kuwait</title>
+ <item rdf:about="https://maritime-union.com/job/267053/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Shanghai, China&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opening for an Executive, CS Documentation has been posted by Anchor Shipping &amp;amp; Trading (Private) Limited. This position is located in Shanghai, China.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Executive, CS Documentation&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Shanghai, China&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267053/</link>
+  <title>[AI Job] Customer Service Executive Vacancy in Shanghai</title>
   <company></company>
-  <location>Sharq, Safat</location>
-  <dc:date>2026-12-22 14:23:58</dc:date>
+  <location>Shanghai, China</location>
+  <dc:date>2026-12-23 14:15:32</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266953/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Ravenna (RA), Italy&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A position for a Port Terminal Operator is available within Spedra S.p.A. This role involves working in a port environment and is offered on a permanent basis.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Contract:&lt;/strong&gt; Tempo indeterminato&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; ••• € lordi annui&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Ravenna (RA), Italy&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Requirements for this role include:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 2-4 years in similar roles&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266953/</link>
-  <title>[AI Job] Port Terminal Operator Job</title>
+ <item rdf:about="https://maritime-union.com/job/267052/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Lysaker&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Training Operations Coordinator position has become available. This role supports maritime operations and training initiatives.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Lysaker&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267052/</link>
+  <title>[AI Job] Training Operations Coordinator Vacancy</title>
   <company></company>
-  <location>Ravenna (RA), Italy</location>
-  <dc:date>2026-12-22 11:50:59</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266917/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A geared handy or supramax vessel is required with availability in South China, Hong Kong, or the Philippines. Interested parties with suitable tonnage should provide the vessel&#x27;s name, open dates, and position details.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266917/</link>
-  <title>[AI Job] Geared Handy/Supramax Vessel Opening</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-22 10:19:22</dc:date>
+  <location>Lysaker</location>
+  <dc:date>2026-12-23 14:15:28</dc:date>
  </item>
 </rdf:RDF>

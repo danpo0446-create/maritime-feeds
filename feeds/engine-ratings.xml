@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266954/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267054/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267032/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266954/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Boilermaker Welder has become available within the SIVOM organization. This role is related to waste management services.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Boilermaker Welder&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following are the requirements for this role:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Skills:&lt;/strong&gt; Welding and boilermaking expertise&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266954/</link>
-  <title>[AI Job] Boilermaker Welder Vacancy</title>
+ <item rdf:about="https://maritime-union.com/job/267054/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Container terminals and Quay cranes/ RTGs&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A role for a Crane Mechanic (B level) is available within container terminal operations. This position is based in the GCC region.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 2 to 3 years&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Area:&lt;/strong&gt; Container terminals and Quay cranes/ RTGs&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267054/</link>
+  <title>[AI Job] Crane Mechanic (B level) Job - Container Terminal</title>
+  <company></company>
+  <location>Container terminals and Quay cranes/ RTGs</location>
+  <dc:date>2026-12-23 15:29:22</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267032/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Marine Mechanics, Electronics Technicians, and Electricians are urgently required for positions in Dammam and Jeddah Port. Immediate joining is available for transferable candidates. Key requirements include relevant technical skills and transferable Iqama.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267032/</link>
+  <title>[AI Job] Marine Mechanic Job - Dammam &amp; Jeddah Port</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-22 11:50:59</dc:date>
+  <dc:date>2026-12-23 09:25:53</dc:date>
  </item>
 </rdf:RDF>

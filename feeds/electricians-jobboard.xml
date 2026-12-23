@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266955/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266930/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266929/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267045/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267031/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266955/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Guyana&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Marine Agency ALPHA CREW&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Position: ETO&lt;/p&gt;&lt;p&gt;Vessel: AHTS&lt;/p&gt;&lt;p&gt;Salary: 260 USD p/d&lt;/p&gt;&lt;p&gt;Joining: Beginning of January &lt;/p&gt;&lt;p&gt;Duration: 3 months on/off&lt;/p&gt;&lt;p&gt;Area: Guyana&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266955/</link>
-  <title>[AI Job] URGENT – ETO – AHTS – 260 USD p/d - START IN OFFSHORE at Marine Agency ALPHA CREW</title>
-  <company>Marine Agency ALPHA CREW</company>
-  <location>Guyana</location>
-  <dc:date>2026-12-22 11:51:09</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266930/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Vessel operators are seeking qualified officers for multiple positions. Opportunities are available for 2nd Officers with Chief Mate&#x27;s ticket, 3rd Officers, Junior Engineers, and ETOs. Roles will be assigned to Oil, Bulk, Chemical, or Container vessels. Interested candidates should submit their CVs for consideration.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266930/</link>
-  <title>[AI Job] Deck Officer &amp; ETO Jobs on Tanker, Bulk, Container Vessels</title>
+ <item rdf:about="https://maritime-union.com/job/267045/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Offshore companies are seeking experienced electricians, ETOs, barge mechanics, and hydraulic technicians for upcoming projects starting in 2027. Candidates should have valid BOSIET/FOET, offshore medical, trade certificates, passport, and seaman&#x27;s book. Joining the roster is free, with priority given to fully certified personnel. Opportunities are worldwide.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267045/</link>
+  <title>[AI Job] Offshore Electricians and Mechanics Roster</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-22 10:21:55</dc:date>
+  <dc:date>2026-12-23 14:14:15</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/266929/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Vessel operators are seeking qualified officers for multiple positions. Opportunities are available for 2nd Officers with Chief Mate&#x27;s ticket, 3rd Officers, Junior Engineers, and ETOs. Roles will be assigned to Oil, Bulk, Chemical, or Container vessels. Interested candidates should submit their CVs for consideration.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266929/</link>
-  <title>[AI Job] Deck Officer &amp; ETO Jobs on Tanker, Bulk, Container Vessels</title>
+ <item rdf:about="https://maritime-union.com/job/267031/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Singapore&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced electricians are sought for marine, construction, engineering, and building maintenance roles in Singapore. Positions include Marine Electrician, Building Electrician, Construction Electrician, Electrical Maintenance Technician, and Diesel Engine/Generator Electrician. Candidates with 2-5 years of experience in electrical installation, maintenance, and troubleshooting are encouraged to apply. Salary ranges from SGD 1,000 to 6,500 per month.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267031/</link>
+  <title>[AI Job] Marine Electrician Job in Singapore</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-22 10:21:55</dc:date>
+  <location>Singapore</location>
+  <dc:date>2026-12-23 09:25:52</dc:date>
  </item>
 </rdf:RDF>
