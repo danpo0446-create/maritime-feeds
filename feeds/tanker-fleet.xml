@@ -6,25 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267047/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267044/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267144/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267134/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267047/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Urgent crew positions are available on gas carriers and tankers. Roles include 3rd Engineer, ETO, 2nd Engineer, 2nd Officer, Pumpman, and Deck Fitter. Specific salary ranges are provided for each position. Only Pakistani seafarers are considered for these international shipping opportunities. Further details and application instructions are available via WhatsApp.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267047/</link>
-  <title>[AI Job] Urgent Crew Vacancies on Gas Carriers and Tankers</title>
+ <item rdf:about="https://maritime-union.com/job/267144/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Marine Superintendent with experience on Tanker and Dry vessels is sought for a new role. This position requires relevant experience for a career advancement. Interested candidates should apply via the provided link or email their application with the job title to the recruitment coordinator.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267144/</link>
+  <title>[AI Job] Marine Superintendent Job - Tanker &amp; Dry Vessels</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-23 14:14:18</dc:date>
+  <dc:date>2026-12-24 12:18:54</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267044/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Officer position is available on an oil/chemical tanker. The joining date is January 5, 2027, with a contract duration of 4 months +/- 1 month. Salary is negotiable. Applicants require relevant experience in rank on chemical tankers, good English, and a strong safety culture. Experience in a multinational working environment is also preferred.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267044/</link>
-  <title>[AI Job] 2nd Officer Job - Oil/Chemical Tanker</title>
+ <item rdf:about="https://maritime-union.com/job/267134/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer is sought for a chemical tanker position. Applicants must possess prior experience in the same rank and vessel type, hold valid BST MSC 560, and have all documents and certificates valid for over 18 months. Fluency in English is required. Estimated joining is late December to early January. This is a free placement.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267134/</link>
+  <title>[AI Job] 2nd Engineer Job - Chemical Tanker</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-23 14:14:11</dc:date>
+  <dc:date>2026-12-24 12:18:53</dc:date>
  </item>
 </rdf:RDF>

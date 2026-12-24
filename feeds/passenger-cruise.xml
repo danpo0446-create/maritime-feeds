@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267051/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267148/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267116/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267051/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;MSC Cruises is seeking hospitality professionals for international careers at sea on cruise ships. Candidates passionate about delivering exceptional guest experiences are encouraged to apply. Recruitment interviews will be conducted across India. Further details on interview venues and application procedures will be announced soon.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267051/</link>
-  <title>[AI Job] Hospitality Professionals for Cruise Ships</title>
+ <item rdf:about="https://maritime-union.com/job/267148/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced and skilled candidates are sought for various hospitality roles on luxury cruise ships. Open positions include Food &amp;amp; Beverage, Kitchen &amp;amp; Culinary, Front Office &amp;amp; Guest Services, and Housekeeping departments. Relevant experience is preferred, with basic to fluent English required. Freshers may apply for selected roles. Opportunities are international.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267148/</link>
+  <title>[AI Job] Hospitality Jobs on Cruise Ships</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-23 14:14:24</dc:date>
+  <dc:date>2026-12-24 12:18:55</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267116/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;AMADEUS River Cruises is offering various career opportunities on European river cruise ships. Positions are available in hospitality, culinary, housekeeping, entertainment, and marine operations. Explore roles such as Executive Chef, Purser, Cabin Steward, River Captain, and Hotel Manager. Opportunities are based in Europe.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267116/</link>
+  <title>[AI Job] River Cruise Ship Jobs in Europe</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-24 09:28:36</dc:date>
  </item>
 </rdf:RDF>

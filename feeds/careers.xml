@@ -6,25 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267053/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267052/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267157/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267156/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267132/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267053/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Shanghai, China&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opening for an Executive, CS Documentation has been posted by Anchor Shipping &amp;amp; Trading (Private) Limited. This position is located in Shanghai, China.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Executive, CS Documentation&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Shanghai, China&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267053/</link>
-  <title>[AI Job] Customer Service Executive Vacancy in Shanghai</title>
+ <item rdf:about="https://maritime-union.com/job/267157/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Campinas&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This is a Senior Customer Service Analyst position focused on maritime export operations, collected from an external source. The role is with a logistics company that connects the world through efficient and sustainable solutions.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Senior Customer Service Analyst&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Maritime Export&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Campinas&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267157/</link>
+  <title>[AI Job] Senior Customer Service Analyst - Maritime Export</title>
   <company></company>
-  <location>Shanghai, China</location>
-  <dc:date>2026-12-23 14:15:32</dc:date>
+  <location>Campinas</location>
+  <dc:date>2026-12-24 12:37:07</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267052/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Lysaker&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Training Operations Coordinator position has become available. This role supports maritime operations and training initiatives.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Lysaker&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267052/</link>
-  <title>[AI Job] Training Operations Coordinator Vacancy</title>
+ <item rdf:about="https://maritime-union.com/job/267156/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; El Prat de Llobregat (La Selva)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This vacancy is for a Seafreight Operator - Import role within the sea freight sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Seafreight Operator - Import&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; El Prat de Llobregat (La Selva)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Company:&lt;/strong&gt; TIBA Spain, S.A.U.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267156/</link>
+  <title>[AI Job] Seafreight Operator - Import Job</title>
   <company></company>
-  <location>Lysaker</location>
-  <dc:date>2026-12-23 14:15:28</dc:date>
+  <location>El Prat de Llobregat (La Selva)</location>
+  <dc:date>2026-12-24 12:37:07</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267132/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Rotterdam&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This is a full-time vacancy for a Havenwerker, collected from an external source. The position is located in Rotterdam and requires 0-5 years of experience.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Havenwerker&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Rotterdam&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Fulltime&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 0 - 5 years&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267132/</link>
+  <title>[AI Job] Havenwerker Vacancy in Rotterdam</title>
+  <company></company>
+  <location>Rotterdam</location>
+  <dc:date>2026-12-24 10:12:42</dc:date>
  </item>
 </rdf:RDF>

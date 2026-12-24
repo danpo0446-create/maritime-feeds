@@ -6,52 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267040/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267029/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267025/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267024/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267006/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267147/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267040/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Marine Agency ALPHA CREW&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Position:&lt;strong&gt; SINGLE ENGINEER&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Vessel:&lt;strong&gt; TUG/WORKBOAT&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Salary:&lt;strong&gt; 280-300 USD p/d&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Joinin: &lt;strong&gt;end of Jan&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Duration: &lt;strong&gt;6-7 weeks&lt;/strong&gt; &lt;strong&gt;on/off&lt;/strong&gt;&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267040/</link>
-  <title>[AI Job] URGENT -  SINGLE ENGINEER - TUG/WORKBOAT - 280-300 USD p/d at Marine Agency ALPHA CREW</title>
-  <company>Marine Agency ALPHA CREW</company>
-  <location></location>
-  <dc:date>2026-12-23 12:47:46</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267029/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Oman&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple engineering positions are available in Oman, including Control System Engineer, Instrumentation Engineer, and RO Supervisor for Cargo Vessels. Requirements vary by role, with significant experience in Oil &amp;amp; Gas, LNG, and cargo operations generally preferred. The RO Supervisor role requires strong knowledge of cargo handling and various vessel types. Contracts are residential and renewable, typically for one year. Key skills include LNG commissioning, cargo documentation interpretation, and specific engineering codes.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267029/</link>
-  <title>[AI Job] Multiple Engineering Roles - Oman (Cargo Vessels)</title>
+ <item rdf:about="https://maritime-union.com/job/267147/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 3rd Engineer position is available in the United Arab Emirates. This role is open for qualified candidates seeking new career prospects. Further details regarding vessel type, contract duration, and joining date are not specified in the original posting.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267147/</link>
+  <title>[AI Job] 3rd Engineer Job - United Arab Emirates</title>
   <company></company>
-  <location>Oman</location>
-  <dc:date>2026-12-23 09:25:51</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267025/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer is sought for a heavy lift vessel. The joining date is early February, with a contract duration of 4 months +/- 1. Salary is negotiable, and family insurance is provided. Essential requirements include good English, experience with MAN B&amp;amp;W ME engines, crane operations, and a minimum of 2-3 contracts as Chief Engineer in rank. Experience in a multinational working environment is also required.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267025/</link>
-  <title>[AI Job] Chief Engineer Job - Heavy Lift Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-23 09:25:50</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267024/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer is sought for a heavy lift vessel with 18700 DWT and two 350 t cranes. The joining date is ASAP with a contract duration of 4 +/-1 months. Salary is negotiable. Candidates must have good English, experience with SULZER WARTSILA RTA engines, and relevant experience with at least 2-3 contracts as 2nd Engineer. Family insurance is provided as an extra benefit.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267024/</link>
-  <title>[AI Job] 2nd Engineer Job - Heavy Lift Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-23 09:25:49</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267006/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer with a valid CoC (Small Vessel &amp;lt; 9,000 kW / 3,000 GT considered) and STCW certification is sought for a permanent position on tugs operating in the UK. The role offers a salary of £68,440.88 per annum with a 2 weeks on / 2 weeks off rotation. Previous tug or commercial vessel experience and the right to work in the UK are required. ASD propulsion experience is desirable.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267006/</link>
-  <title>[AI Job] Chief Engineer Job - Tugs (UK)</title>
-  <company></company>
-  <location>United Kingdom</location>
-  <dc:date>2026-12-23 09:25:36</dc:date>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-24 12:18:55</dc:date>
  </item>
 </rdf:RDF>

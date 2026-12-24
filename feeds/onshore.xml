@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266951/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267158/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267151/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267150/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266951/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mumbai&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy has been collected for a Training Superintendent role within the maritime sector. This position is based in Mumbai.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Training Superintendent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Mumbai&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following requirements are necessary for this role:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Experience in nautical training&lt;/li&gt;&lt;li&gt;Supervisory skills&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/266951/</link>
-  <title>[AI Job] Training Superintendent Vacancy</title>
+ <item rdf:about="https://maritime-union.com/job/267158/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; overseas operations -India&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Sales Manager specializing in Sea Exports is available, with potential overseas operations in India. This role focuses on driving sales within the maritime logistics sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Manager Sales (Sea Export)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; overseas operations -India&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267158/</link>
+  <title>[AI Job] Sales Manager Job - Sea Exports</title>
   <company></company>
-  <location>Mumbai</location>
-  <dc:date>2026-12-22 11:50:59</dc:date>
+  <location>overseas operations -India</location>
+  <dc:date>2026-12-24 13:51:28</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267151/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A General Manager NVOCC position is available for an NVOCC business based in Kolkata, India. This role involves overseeing service performance, trade development, and profitability for Shai Marine Container Lines. Responsibilities include managing daily operations, container utilization, scheduling, and coordinating with operators and agents. The position requires strong expertise in NVOCC/Shipping Lines/MLO operations, international logistics, and team management. Candidates must have a minimum of 12-15 years of relevant experience.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267151/</link>
+  <title>[AI Job] General Manager NVOCC Job - Kolkata</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-24 12:18:55</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267150/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A General Manager for Terminal Operations is sought for a leading manufacturing industry in Karachi. The role involves leading end-to-end port terminal operations, overseeing vessel berthing, cargo handling, and yard management. Key responsibilities include optimizing productivity, ensuring ISPS compliance, and coordinating with port authorities and shipping lines. Proven leadership experience in port terminal operations, specifically at Port Qasim or Keamari/Karachi Port terminals, is mandatory. The position offers a salary of PKR 500,000 – 800,000 per month plus benefits.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267150/</link>
+  <title>[AI Job] General Manager - Terminal Operations Job in Karachi</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-24 12:18:55</dc:date>
  </item>
 </rdf:RDF>
