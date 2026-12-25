@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267157/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267156/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267132/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267215/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267183/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267157/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Campinas&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This is a Senior Customer Service Analyst position focused on maritime export operations, collected from an external source. The role is with a logistics company that connects the world through efficient and sustainable solutions.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Senior Customer Service Analyst&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Maritime Export&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Campinas&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267157/</link>
-  <title>[AI Job] Senior Customer Service Analyst - Maritime Export</title>
+ <item rdf:about="https://maritime-union.com/job/267215/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Fishing Technology and Operations Specialist consultant or PSA opportunity is available with the FAO Fisheries Division in Rome. Selected experts will support the PSMA, Fisheries Operations and Compliance Team on fishing vessels and gear, safety at sea, and fisheries finance. Contracts range from 1 to 11 months and can be based at headquarters, home-based, or involve field missions. The application deadline is January 22, 2027.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267215/</link>
+  <title>[AI Job] Fishing Technology Specialist Job in Rome</title>
   <company></company>
-  <location>Campinas</location>
-  <dc:date>2026-12-24 12:37:07</dc:date>
+  <location></location>
+  <dc:date>2026-12-25 04:17:25</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267156/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; El Prat de Llobregat (La Selva)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This vacancy is for a Seafreight Operator - Import role within the sea freight sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Seafreight Operator - Import&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; El Prat de Llobregat (La Selva)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Company:&lt;/strong&gt; TIBA Spain, S.A.U.&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267156/</link>
-  <title>[AI Job] Seafreight Operator - Import Job</title>
+ <item rdf:about="https://maritime-union.com/job/267183/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Vessel Foreman/Hatchman position is available at Jeddah Islamic Port. This role requires experience in port operations and handling vessel cargo. The specific joining date and contract duration are not mentioned. Interested candidates can apply via the provided link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267183/</link>
+  <title>[AI Job] Vessel Foreman / Hatchman Job in Jeddah Islamic Port</title>
   <company></company>
-  <location>El Prat de Llobregat (La Selva)</location>
-  <dc:date>2026-12-24 12:37:07</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267132/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Rotterdam&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This is a full-time vacancy for a Havenwerker, collected from an external source. The position is located in Rotterdam and requires 0-5 years of experience.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Havenwerker&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Rotterdam&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Fulltime&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 0 - 5 years&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267132/</link>
-  <title>[AI Job] Havenwerker Vacancy in Rotterdam</title>
-  <company></company>
-  <location>Rotterdam</location>
-  <dc:date>2026-12-24 10:12:42</dc:date>
+  <location></location>
+  <dc:date>2026-12-24 21:58:37</dc:date>
  </item>
 </rdf:RDF>

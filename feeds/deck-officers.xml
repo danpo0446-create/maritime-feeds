@@ -6,16 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267133/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267224/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267133/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Captain is sought for a 24-meter vessel operating in the United Arab Emirates. The position offers a 2-year employment contract under UAE MOHRE labor laws, with provided accommodation and one month of paid annual leave per year. Applicants should possess a valid AB (Able Seafarer Deck) with CoP II/5 (STCW) or an equivalent inland CoC. Previous command experience on similar-sized vessels is advantageous. Availability to join and commit to the contract in the UAE is required.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267133/</link>
-  <title>[AI Job] Captain Job on 24m Vessel in UAE</title>
+ <item rdf:about="https://maritime-union.com/job/267224/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;NS United Shipping Co., Ltd. is offering career opportunities for Maritime Officers with a technical background. This position is within the NS United Kaiun Kaisha, Ltd. group.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Hiring Company:&lt;/strong&gt; NS United Shipping Co., Ltd.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Maritime Officer (Technical)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Career Recruitment&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267224/</link>
+  <title>[AI Job] Maritime Officer Vacancy - NS United Shipping</title>
   <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-24 12:18:53</dc:date>
+  <location></location>
+  <dc:date>2026-12-25 16:29:29</dc:date>
  </item>
 </rdf:RDF>

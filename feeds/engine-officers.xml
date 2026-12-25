@@ -6,16 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267147/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267179/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267147/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 3rd Engineer position is available in the United Arab Emirates. This role is open for qualified candidates seeking new career prospects. Further details regarding vessel type, contract duration, and joining date are not specified in the original posting.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267147/</link>
-  <title>[AI Job] 3rd Engineer Job - United Arab Emirates</title>
+ <item rdf:about="https://maritime-union.com/job/267179/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A QA/QC Engineer with a minimum of 10 years of experience in pressure vessel or Oil &amp;amp; Gas fabrication and field activities is required for a major EPC company&#x27;s fabrication project in Saudi Arabia. Candidates must hold AWS/CSWIP welding inspection certification with at least 5 years of experience since the first certification and have prior experience on Saudi Aramco projects. The position offers a salary of 12500 SAR per month, all-inclusive, with one month&#x27;s accommodation provided upon arrival.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267179/</link>
+  <title>[AI Job] QA/QC Engineer Job - Saudi Aramco Fabrication Project</title>
   <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-24 12:18:55</dc:date>
+  <location>Saudi Arabia</location>
+  <dc:date>2026-12-24 21:58:36</dc:date>
  </item>
 </rdf:RDF>

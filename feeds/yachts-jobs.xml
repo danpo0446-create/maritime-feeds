@@ -6,25 +6,43 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267010/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267009/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267214/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267190/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267187/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267178/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267010/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced First Mate is sought for a 35m+ private and charter sailing yacht operating a dual-season program. The role involves full responsibility for the deck department, overseeing all operations, maintenance, and sailing activities. The position requires a strong, confident sailor with previous experience on sailing yachts of 30m or more, ideally with Yachtmaster Ocean certification. Racing and water sports experience are advantageous. The yacht will be based in the Caribbean and Mediterranean.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267010/</link>
-  <title>[AI Job] First Mate Job on 35m+ Sailing Yacht</title>
+ <item rdf:about="https://maritime-union.com/job/267214/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A rotational Sole Chef position is available on a 45m+ motor yacht. The role is based in the Balearic Islands. Key requirements and joining date to be confirmed with the hiring party.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267214/</link>
+  <title>[AI Job] Sole Chef Job - Motor Yacht (45m+)</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-23 09:25:38</dc:date>
+  <dc:date>2026-12-25 04:17:25</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267009/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Italy&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Bosun is sought for a 50m+ private/charter sailing yacht undertaking a single-season Mediterranean program. Joining in Italy in March, the role involves leading the deck team, managing deckhands, and overseeing tender and jet operations. Essential requirements include a minimum of two years&#x27; experience on yachts over 40m, ideally in a senior role, and strong sailing skills. Woodwork, varnishing, and carpentry abilities are advantageous. The position is seasonal with potential for permanency.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267009/</link>
-  <title>[AI Job] Bosun Job on 50m+ Sailing Yacht</title>
+ <item rdf:about="https://maritime-union.com/job/267190/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A high-performance Sailing Engineer is sought for a 32m Charter Yacht. This role requires strong engineering skills for sailing operations. The position is based in Granada.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267190/</link>
+  <title>[AI Job] Sailing Engineer Job on Charter Yacht</title>
   <company></company>
-  <location>Italy</location>
-  <dc:date>2026-12-23 09:25:38</dc:date>
+  <location></location>
+  <dc:date>2026-12-24 21:58:38</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267187/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available on board a motor yacht, including Chief Engineer, 2nd Engineer, 3rd Engineer, ETO, Bosun, Chef Stew, and Stewardess. Specific salary ranges are provided for some roles. Interested candidates are instructed to follow the provided link to submit their resumes.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267187/</link>
+  <title>[AI Job] Motor Yacht Crew Vacancies</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-24 21:58:37</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267178/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple crew positions are available on motor yachts operating worldwide. Roles include 2nd Officer, Sole Engineer, Bosun, Deckhand, Nurse/Medic Stewardess, Spa Stewardess, Housekeeping Stewardess, Service Stewardess, Deck/Videographer, and Temporary Deckhand. Salaries vary by position, with some details pending.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267178/</link>
+  <title>[AI Job] Yacht Crew Vacancies - Various Positions</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-24 21:58:36</dc:date>
  </item>
 </rdf:RDF>

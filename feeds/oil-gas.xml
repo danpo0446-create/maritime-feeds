@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267028/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267197/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267195/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267028/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Nigeria&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Marine Engineer position is available within the Oil &amp;amp; Gas industry in Nigeria. This role is part of a larger recruitment drive for 26 open positions. Interested candidates should possess relevant experience for this sector. Further details and application instructions are available via the provided link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267028/</link>
-  <title>[AI Job] Marine Engineer Job in Oil &amp; Gas - Nigeria</title>
+ <item rdf:about="https://maritime-union.com/job/267197/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced professionals are sought for commissioning roles within the Oil &amp;amp; Gas sector in Dubai, UAE. Opportunities include QC Inspectors (E&amp;amp;I, Mechanical), Commissioning Foremen (E&amp;amp;I, Mechanical), Commissioning Technicians (E&amp;amp;I, Mechanical), Mechanical Fitters, and Industrial Electricians. Immediate positions are available for candidates with backgrounds in Shipyard, Oil &amp;amp; Gas, Energy, Marine, EPC, and Industrial projects.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267197/</link>
+  <title>[AI Job] Commissioning Jobs in Dubai - Oil &amp; Gas Sector</title>
   <company></company>
-  <location>Nigeria</location>
-  <dc:date>2026-12-23 09:25:51</dc:date>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-24 21:58:39</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267195/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Surface Well Testing Supervisor and Data Acquisition Engineer positions are available in Saudi Arabia for experienced professionals in Oil &amp;amp; Gas operations. Key requirements include a valid and transferable Iqama in KSA, proven hands-on experience in supervising well testing equipment and data acquisition systems, and strong knowledge of HSE compliance. The roles involve leading field crews and preparing operational reports.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267195/</link>
+  <title>[AI Job] SWT Supervisor &amp; DAQ Engineer - Oil &amp; Gas KSA</title>
+  <company></company>
+  <location>Saudi Arabia</location>
+  <dc:date>2026-12-24 21:58:39</dc:date>
  </item>
 </rdf:RDF>

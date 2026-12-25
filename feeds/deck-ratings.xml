@@ -6,34 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266957/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266938/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/266937/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267188/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/266957/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mizushima, Kure, Tokuyama (Chugoku region) or Hakata, Moji (Kyushu region)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A maritime job opportunity exists for a Deckhand position on a tugboat, with operations based in either the Chugoku or Kyushu regions of Japan.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Mizushima, Kure, Tokuyama (Chugoku region) or Hakata, Moji (Kyushu region)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tugboat&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Department:&lt;/strong&gt; Deck&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Progression:&lt;/strong&gt; Potential to become a tugboat captain&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Requirements for this role are not specified in the provided text.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266957/</link>
-  <title>[AI Job] Deckhand Vacancy on Tugboat</title>
+ <item rdf:about="https://maritime-union.com/job/267188/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Able Seafarers (AB) are sought for ASD Tugboat operations. This role requires a minimum of 1 year of experience on ASD Tugboats and a valid Certificate of Proficiency. Fluent English communication is mandatory. All nationalities are welcome. The position is based in the UAE with a daily salary of USD 30.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267188/</link>
+  <title>[AI Job] Able Seafarer (AB) Job on ASD Tugboat</title>
   <company></company>
-  <location>Mizushima, Kure, Tokuyama (Chugoku region) or Hakata, Moji (Kyushu region)</location>
-  <dc:date>2026-12-22 13:04:29</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266938/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Bosun position is available on a fishery vessel. The role is based in St Helena Bay, Western Cape. This is a permanent position with a minimum of associate experience required. The primary industry of the company is Fishery, and the job functional area is Operations.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266938/</link>
-  <title>[AI Job] Bosun Job on Fishery Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-22 10:22:17</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/266937/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Bosun position is available on a fishery vessel. The role is based in St Helena Bay, Western Cape. This is a permanent position with a minimum of associate experience required. The primary industry of the company is Fishery, and the job functional area is Operations.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/266937/</link>
-  <title>[AI Job] Bosun Job on Fishery Vessel</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-22 10:22:17</dc:date>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-24 21:58:37</dc:date>
  </item>
 </rdf:RDF>
