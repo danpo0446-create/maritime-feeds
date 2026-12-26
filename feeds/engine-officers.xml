@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267179/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267285/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267284/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267271/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267179/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saudi Arabia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A QA/QC Engineer with a minimum of 10 years of experience in pressure vessel or Oil &amp;amp; Gas fabrication and field activities is required for a major EPC company&#x27;s fabrication project in Saudi Arabia. Candidates must hold AWS/CSWIP welding inspection certification with at least 5 years of experience since the first certification and have prior experience on Saudi Aramco projects. The position offers a salary of 12500 SAR per month, all-inclusive, with one month&#x27;s accommodation provided upon arrival.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267179/</link>
-  <title>[AI Job] QA/QC Engineer Job - Saudi Aramco Fabrication Project</title>
+ <item rdf:about="https://maritime-union.com/job/267285/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Bahia de San Nicolas&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer position is available on a tugboat operating in Bahia de San Nicolas. This role is crucial for ensuring the technical management and efficient operation of the vessel.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tugboat&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Bahia de San Nicolas&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Type:&lt;/strong&gt; Full time&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Requisition ID:&lt;/strong&gt; JR3812&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications are sought for this position:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;STCW III/2 certification&lt;/li&gt;&lt;li&gt;Experience on tugboats or similar vessels&lt;/li&gt;&lt;li&gt;Valid Seaman&#x27;s Book and STCW certifications&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267285/</link>
+  <title>[AI Job] Chief Engineer Vacancy on Tugboat</title>
   <company></company>
-  <location>Saudi Arabia</location>
-  <dc:date>2026-12-24 21:58:36</dc:date>
+  <location>Bahia de San Nicolas</location>
+  <dc:date>2026-12-26 11:02:54</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267284/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Bahia de San Nicolas&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Chief Engineer has been posted for service on tug vessels in Bahia de San Nicolas. This position is responsible for the overall maintenance and operation of the engine department.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Bahia de San Nicolas&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tug&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Full time&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267284/</link>
+  <title>[AI Job] Chief Engineer Vacancy on Tug Vessel</title>
+  <company></company>
+  <location>Bahia de San Nicolas</location>
+  <dc:date>2026-12-26 11:02:54</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267271/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A maritime company is seeking a Chief Engineer with at least 1 year of experience in the same position. Required qualifications include an ATT III Management / IV M diploma, an &quot;off-boarded&quot; Seaman&#x27;s book, a valid MCU BKKP certificate, and a valid BST MSC. The candidate must be ready to join quickly. All certificates must be valid for at least 6 months.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267271/</link>
+  <title>[AI Job] Chief Engineer Job - Maritime Vacancy</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-26 04:17:38</dc:date>
  </item>
 </rdf:RDF>

@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267050/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267030/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267007/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267280/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267278/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267050/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Geophysical Surveyor is sought for nearshore field operations on survey vessels. The role involves conducting nearshore route surveys, sub-sea and sub-soil asset inspections, coastal monitoring, and UXO detection using various equipment. Candidates must have over two years of relevant experience and possess strong accountability and teamwork skills. Operations are based out of The Hague, covering coastal, tidal, and shallow-water zones.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267050/</link>
-  <title>[AI Job] Geophysical Surveyor Job - Nearshore Survey Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/267280/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Abu Dhabi, United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Al Seer Marine is seeking to fill maritime positions within its operations. The company emphasizes growth, continuous professional development, and fostering a collaborative work environment.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Abu Dhabi, United Arab Emirates&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267280/</link>
+  <title>[AI Job] Maritime Job Vacancy at Al Seer Marine</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-23 14:14:23</dc:date>
+  <location>Abu Dhabi, United Arab Emirates</location>
+  <dc:date>2026-12-26 07:30:42</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267030/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Specialists are sought for a short-term seismic vessel inspection and maintenance job in Johor Port, Peninsular Malaysia, starting December 26, 2026, for an estimated 5-10 days. Positions include Gun Mechanic, Digital Engineer, and Field Junior, requiring hands-on experience with seismic equipment and systems. The role involves inspecting and servicing seismic gear to ensure readiness for an upcoming offshore survey campaign. Experience with onboard seismic setup is advantageous.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267030/</link>
-  <title>[AI Job] Seismic Vessel Inspection &amp; Maintenance Crew Hiring</title>
+ <item rdf:about="https://maritime-union.com/job/267278/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Abu Dhabi, United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Al Seer Marine is offering maritime job opportunities. This is a general call for sea-based positions within the company&#x27;s operations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Abu Dhabi, United Arab Emirates&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267278/</link>
+  <title>[AI Job] Maritime Job Opportunities at Al Seer Marine</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-23 09:25:52</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267007/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An Operations Executive position is available in Dubai, UAE, focusing on shipping, maritime operations, logistics, and crew management. Responsibilities include coordinating vessel crew deployment, travel, and repatriation, handling visa and immigration documentation, and managing operational requirements. Key requirements include knowledge of crew change procedures, immigration, and strong communication and planning skills. Competitive salary and benefits are offered.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267007/</link>
-  <title>[AI Job] Operations Executive Job in Dubai, UAE</title>
-  <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-23 09:25:36</dc:date>
+  <location>Abu Dhabi, United Arab Emirates</location>
+  <dc:date>2026-12-26 07:30:42</dc:date>
  </item>
 </rdf:RDF>

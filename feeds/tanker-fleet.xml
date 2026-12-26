@@ -6,25 +6,43 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267144/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267134/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267282/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267269/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267268/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267262/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267144/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Marine Superintendent with experience on Tanker and Dry vessels is sought for a new role. This position requires relevant experience for a career advancement. Interested candidates should apply via the provided link or email their application with the job title to the recruitment coordinator.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267144/</link>
-  <title>[AI Job] Marine Superintendent Job - Tanker &amp; Dry Vessels</title>
+ <item rdf:about="https://maritime-union.com/job/267282/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Chief Officer position has been collected from an external source. This role is intended for an LNG Tanker vessel.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Chief Officer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel type:&lt;/strong&gt; LNG Tanker&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267282/</link>
+  <title>[AI Job] Chief Officer Vacancy on LNG Tanker</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-24 12:18:54</dc:date>
+  <dc:date>2026-12-26 09:52:20</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267134/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer is sought for a chemical tanker position. Applicants must possess prior experience in the same rank and vessel type, hold valid BST MSC 560, and have all documents and certificates valid for over 18 months. Fluency in English is required. Estimated joining is late December to early January. This is a free placement.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267134/</link>
-  <title>[AI Job] 2nd Engineer Job - Chemical Tanker</title>
+ <item rdf:about="https://maritime-union.com/job/267269/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple seafarer positions are available on a small chemical tanker. Seeking experienced Indonesian seafarers with valid certificates for at least one year and BST MSC 560. Minimum 2-3 years of experience on similar vessel types is required, with previous Black Sea experience being essential. Local vessel experience is also considered. Salaries range from $1,000 to $4,000 USD per month depending on the role.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267269/</link>
+  <title>[AI Job] Multiple Maritime Positions on Chemical Tanker</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-24 12:18:53</dc:date>
+  <dc:date>2026-12-26 04:17:38</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267268/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Superintendent Engineer with COC Class 1 (Motor) and 1 year of experience on foreign-going tankers is required for a 2-year extendable contract. The position offers a market-based salary package and is based in Karachi. Candidates must be under 57 years of age. Applications are accepted online until January 3, 2027.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267268/</link>
+  <title>[AI Job] Superintendent Engineer Job - Tanker Vessel</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-26 04:17:38</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267262/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime positions are urgently required for an Oil-Chemical Tanker. Openings include Master, Chief Officer, Second Officer, Third Officer, Chief Engineer, Second Engineer, Third Engineer, ETO, Fitter, Pumpman, Bosun, AB, Oiler, and Cook. Previous tanker experience is mandatory, and Honduras COC holders are eligible. Salaries range from USD 600 to USD 6,500 depending on the rank.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267262/</link>
+  <title>[AI Job] Urgent Crew Vacancies on Oil/Chem Tanker</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-26 04:17:37</dc:date>
  </item>
 </rdf:RDF>

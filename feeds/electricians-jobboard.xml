@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267045/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267031/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267246/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267045/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Offshore companies are seeking experienced electricians, ETOs, barge mechanics, and hydraulic technicians for upcoming projects starting in 2027. Candidates should have valid BOSIET/FOET, offshore medical, trade certificates, passport, and seaman&#x27;s book. Joining the roster is free, with priority given to fully certified personnel. Opportunities are worldwide.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267045/</link>
-  <title>[AI Job] Offshore Electricians and Mechanics Roster</title>
+ <item rdf:about="https://maritime-union.com/job/267246/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Offshore roles for electricians, mechanics, and hydraulic technicians are available for roster placement starting in 2027. Candidates with valid BOSIET/FOET, medical, trade certificates, passport, and seaman&#x27;s book are encouraged to apply. Ensure all documentation is current to be considered for upcoming projects. This is an opportunity to join a growing offshore crew roster.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267246/</link>
+  <title>[AI Job] Offshore Electrician, Mechanic, Hydraulic Tech Jobs</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-23 14:14:15</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267031/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Singapore&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced electricians are sought for marine, construction, engineering, and building maintenance roles in Singapore. Positions include Marine Electrician, Building Electrician, Construction Electrician, Electrical Maintenance Technician, and Diesel Engine/Generator Electrician. Candidates with 2-5 years of experience in electrical installation, maintenance, and troubleshooting are encouraged to apply. Salary ranges from SGD 1,000 to 6,500 per month.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267031/</link>
-  <title>[AI Job] Marine Electrician Job in Singapore</title>
-  <company></company>
-  <location>Singapore</location>
-  <dc:date>2026-12-23 09:25:52</dc:date>
+  <dc:date>2026-12-25 21:05:59</dc:date>
  </item>
 </rdf:RDF>
