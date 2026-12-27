@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267223/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267221/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267180/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267350/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267344/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267223/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Anchorage&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A position is currently available for an Operations Vessel Manager based in Anchorage, assisting foreign flag vessels with their port calls in Alaska.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Vessel Manager - Operations&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Anchorage&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Foreign flag vessels&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Maritime Agency Services&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ideal candidates will support vessel masters in navigating regulatory requirements and coordinating essential port services.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Duties include:&lt;/strong&gt; Assisting with State, Customs, and Coast Guard regulations; arranging services like tugboats, pilots, and line handlers; managing ship schedules; attending vessels in port; and serving as a primary communicator with various stakeholders.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Training:&lt;/strong&gt; All necessary training will be provided; no prior maritime background is required.&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267223/</link>
-  <title>[AI Job] Operations Vessel Manager Job in Anchorage</title>
+ <item rdf:about="https://maritime-union.com/job/267350/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Saki Naka - Mumbai&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A technical superintendent position is available for dry bulk geared vessels. This role is based onshore in Mumbai and is a full-time opportunity.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Technical Superintendent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Dry Bulk (Geared Vessels)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Full Time&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Saki Naka - Mumbai&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267350/</link>
+  <title>[AI Job] Technical Superintendent Job - Dry Bulk Vessels</title>
   <company></company>
-  <location>Anchorage</location>
-  <dc:date>2026-12-25 15:19:17</dc:date>
+  <location>Saki Naka - Mumbai</location>
+  <dc:date>2026-12-27 16:47:44</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267221/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Malaysia - Shah Alam, Selangor Darul Ehsan&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A commercial sales manager position is available in Malaysia, with the role based in Shah Alam, Selangor Darul Ehsan. This role is part of a company committed to innovation in its sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Malaysia - Shah Alam, Selangor Darul Ehsan&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Department:&lt;/strong&gt; Commercial&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267221/</link>
-  <title>[AI Job] Sales Manager Vacancy in Malaysia</title>
+ <item rdf:about="https://maritime-union.com/job/267344/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Bangkok&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Sale &amp;amp; Maritime Logistics Manager position has been identified in Bangkok. This role is part of a global maritime group providing essential products and services.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Bangkok&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267344/</link>
+  <title>[AI Job] Sale &amp; Maritime Logistics Manager Job</title>
   <company></company>
-  <location>Malaysia - Shah Alam, Selangor Darul Ehsan</location>
-  <dc:date>2026-12-25 11:38:49</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267180/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Procurement Manager position is available in Abu Dhabi, requiring maritime experience. The role involves managing procurement activities within the maritime sector. Interested candidates should submit their CV to the provided email address, using &#x27;Procurement Manager&#x27; as the subject line.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267180/</link>
-  <title>[AI Job] Procurement Manager Job - Abu Dhabi</title>
-  <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-24 21:58:36</dc:date>
+  <location>Bangkok</location>
+  <dc:date>2026-12-27 15:35:03</dc:date>
  </item>
 </rdf:RDF>

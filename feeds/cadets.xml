@@ -6,34 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267290/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267286/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267251/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267324/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267290/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Hamburg, Germany&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An apprenticeship position for a Ship Mechanic (M/F/D) is available within the maritime sector, based in Hamburg, Germany.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Schiffsmechaniker (M/W/D)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Type:&lt;/strong&gt; Apprenticeship&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Hamburg, Germany&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following is required for this role:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Dual vocational training&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267290/</link>
-  <title>[AI Job] Schiffsmechaniker (M/W/D) Apprenticeship in Hamburg</title>
+ <item rdf:about="https://maritime-union.com/job/267324/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Indonesia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Urgent requirement for three Trainee Deck Cadets to join a vessel departing from Indonesia. The position offers a salary of USD 400 per month, with immediate joining. Candidates interested in this opportunity should apply promptly.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267324/</link>
+  <title>[AI Job] Trainee Deck Cadet Job - Urgent Joining</title>
   <company></company>
-  <location>Hamburg, Germany</location>
-  <dc:date>2026-12-26 15:50:04</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267286/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Jakarta&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;PT Adicipta Bangun Mandiri is seeking Indonesian seafarers for various roles on merchant vessels. They recruit officers, ratings, and cadets, ensuring all applicants possess the necessary qualifications and experience.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Merchant vessels&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Jakarta&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contact:&lt;/strong&gt; •••&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Requirements for applicants include valid certificates for the applied rank, a seaman book, and a passport.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Valid certificates, seaman book, passport&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267286/</link>
-  <title>[AI Job] Seafarers Wanted for Merchant Vessels</title>
-  <company></company>
-  <location>Jakarta</location>
-  <dc:date>2026-12-26 12:13:33</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267251/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime job opportunities are available for seafarers seeking their next contract. Positions include Deck Cadet on car carriers, Engine Cadet for marine engineering students, Fourth Engineer with a route for newly qualified candidates, and Able Seaman on a passenger vessel. Specific qualifications and STCW certifications are required for each role. Interested candidates should apply directly via the provided employer links.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267251/</link>
-  <title>[AI Job] Maritime Job Vacancies: Deck Cadet, Engine Cadet, 4th Engineer, AB</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-25 21:06:00</dc:date>
+  <location>Indonesia</location>
+  <dc:date>2026-12-26 21:48:41</dc:date>
  </item>
 </rdf:RDF>

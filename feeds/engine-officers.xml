@@ -6,34 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267285/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267284/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267271/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267349/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267285/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Bahia de San Nicolas&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer position is available on a tugboat operating in Bahia de San Nicolas. This role is crucial for ensuring the technical management and efficient operation of the vessel.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tugboat&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Bahia de San Nicolas&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Type:&lt;/strong&gt; Full time&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Requisition ID:&lt;/strong&gt; JR3812&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications are sought for this position:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;STCW III/2 certification&lt;/li&gt;&lt;li&gt;Experience on tugboats or similar vessels&lt;/li&gt;&lt;li&gt;Valid Seaman&#x27;s Book and STCW certifications&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267285/</link>
-  <title>[AI Job] Chief Engineer Vacancy on Tugboat</title>
-  <company></company>
-  <location>Bahia de San Nicolas</location>
-  <dc:date>2026-12-26 11:02:54</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267284/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Bahia de San Nicolas&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Chief Engineer has been posted for service on tug vessels in Bahia de San Nicolas. This position is responsible for the overall maintenance and operation of the engine department.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Bahia de San Nicolas&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tug&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Full time&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267284/</link>
-  <title>[AI Job] Chief Engineer Vacancy on Tug Vessel</title>
-  <company></company>
-  <location>Bahia de San Nicolas</location>
-  <dc:date>2026-12-26 11:02:54</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267271/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A maritime company is seeking a Chief Engineer with at least 1 year of experience in the same position. Required qualifications include an ATT III Management / IV M diploma, an &quot;off-boarded&quot; Seaman&#x27;s book, a valid MCU BKKP certificate, and a valid BST MSC. The candidate must be ready to join quickly. All certificates must be valid for at least 6 months.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267271/</link>
-  <title>[AI Job] Chief Engineer Job - Maritime Vacancy</title>
+ <item rdf:about="https://maritime-union.com/job/267349/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Master or Chief Engineer is sought for a Container Ship. This position requires significant experience and good English proficiency.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Master / Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Container Ship&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DWT:&lt;/strong&gt; 34300&lt;/li&gt;&lt;li&gt;&lt;strong&gt;TEU:&lt;/strong&gt; 2564&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Year Built:&lt;/strong&gt; 2008&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Main Engine:&lt;/strong&gt; Sulzer 7RTA 72U-B&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Power:&lt;/strong&gt; 21560 kW&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Flag:&lt;/strong&gt; Liberia&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining Date:&lt;/strong&gt; ASAP&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 5+1 months&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 7300-8000 USD&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Candidates should possess at least two contracts in the same rank on similar vessels.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 2 contracts and more on same type of vessels in the rank&lt;/li&gt;&lt;li&gt;&lt;strong&gt;English Level:&lt;/strong&gt; Good and higher&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267349/</link>
+  <title>[AI Job] Master / Chief Engineer Vacancy on Container Ship</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-26 04:17:38</dc:date>
+  <dc:date>2026-12-27 16:47:44</dc:date>
  </item>
 </rdf:RDF>

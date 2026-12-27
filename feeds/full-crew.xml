@@ -6,25 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267280/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267278/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267352/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267343/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267280/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Abu Dhabi, United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Al Seer Marine is seeking to fill maritime positions within its operations. The company emphasizes growth, continuous professional development, and fostering a collaborative work environment.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Abu Dhabi, United Arab Emirates&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267280/</link>
-  <title>[AI Job] Maritime Job Vacancy at Al Seer Marine</title>
+ <item rdf:about="https://maritime-union.com/job/267352/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A range of maritime opportunities are available with Ind-Aust Group for ambitious and committed individuals. These roles span both off-shore and on-shore positions.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Contact Email:&lt;/strong&gt; •••&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267352/</link>
+  <title>[AI Job] Maritime Job Opportunities</title>
   <company></company>
-  <location>Abu Dhabi, United Arab Emirates</location>
-  <dc:date>2026-12-26 07:30:42</dc:date>
+  <location></location>
+  <dc:date>2026-12-27 16:47:44</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267278/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Abu Dhabi, United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Al Seer Marine is offering maritime job opportunities. This is a general call for sea-based positions within the company&#x27;s operations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Abu Dhabi, United Arab Emirates&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267278/</link>
-  <title>[AI Job] Maritime Job Opportunities at Al Seer Marine</title>
+ <item rdf:about="https://maritime-union.com/job/267343/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This is a general announcement regarding crewing and manning services for various types of vessels, including those involved in oil and gas exploration. The company aims to supply qualified and experienced personnel to its clients.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Services:&lt;/strong&gt; Crewing &amp;amp; Manning, arrangement of specific courses, appraisals, and certifications.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sectors:&lt;/strong&gt; Sea-going vessels, Offshore Marine Crafts, Oil and Gas Exploration, Drilling and Production support vessels.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Coverage:&lt;/strong&gt; Across the Indian coast.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267343/</link>
+  <title>[AI Job] Maritime Crewing Services - Various Vessels</title>
   <company></company>
-  <location>Abu Dhabi, United Arab Emirates</location>
-  <dc:date>2026-12-26 07:30:42</dc:date>
+  <location></location>
+  <dc:date>2026-12-27 10:14:22</dc:date>
  </item>
 </rdf:RDF>

@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267288/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267281/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267337/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267288/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Piraeus, Greece&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Alpha Marine Consulting is seeking experienced Master Mariners to join their team. This role involves contributing to challenging international projects within the maritime industry.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Master Mariner&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Piraeus, Greece&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The company is looking for professionals passionate about shaping the future of shipping.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267288/</link>
-  <title>[AI Job] Master Mariner Vacancy - Maritime Consulting</title>
+ <item rdf:about="https://maritime-union.com/job/267337/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Magsaysay Careers is opening opportunities for a 2nd Officer position within the Marine Group. This role is integral to transporting essential raw materials and goods globally.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; 2nd Officer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Department:&lt;/strong&gt; Deck&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Marine Group&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267337/</link>
+  <title>[AI Job] 2nd Officer Vacancy - Seabased Roles</title>
   <company></company>
-  <location>Piraeus, Greece</location>
-  <dc:date>2026-12-26 13:23:31</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267281/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Worldwide&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Several Master positions are available on newly built VLCC vessels, operating worldwide. These roles offer long-term employment with regular rotations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel type:&lt;/strong&gt; VLCC&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract:&lt;/strong&gt; 4 +/- 1 months&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; Ongoing&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Worldwide&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; Details available at office&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267281/</link>
-  <title>[AI Job] Master Vacancy on New Build VLCC</title>
-  <company></company>
-  <location>Worldwide</location>
-  <dc:date>2026-12-26 08:40:45</dc:date>
+  <location></location>
+  <dc:date>2026-12-27 07:45:03</dc:date>
  </item>
 </rdf:RDF>

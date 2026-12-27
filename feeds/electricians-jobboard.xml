@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267246/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267353/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267348/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267306/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267246/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Offshore roles for electricians, mechanics, and hydraulic technicians are available for roster placement starting in 2027. Candidates with valid BOSIET/FOET, medical, trade certificates, passport, and seaman&#x27;s book are encouraged to apply. Ensure all documentation is current to be considered for upcoming projects. This is an opportunity to join a growing offshore crew roster.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267246/</link>
-  <title>[AI Job] Offshore Electrician, Mechanic, Hydraulic Tech Jobs</title>
+ <item rdf:about="https://maritime-union.com/job/267353/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This vacancy is for an Electrical Engineer position on a Bulk Carrier. The contract duration is 6 months.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel:&lt;/strong&gt; Bulk Carrier&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract:&lt;/strong&gt; 6 Months&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; 26 December, 2026&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Electrical Engineer&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267353/</link>
+  <title>[AI Job] Electrical Engineer Vacancy on Bulk Carrier</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-25 21:05:59</dc:date>
+  <dc:date>2026-12-27 16:47:45</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267348/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An Electrical Engineer position is available on a Crude Oil Tanker. This role offers an opportunity to join a fleet managed by a leading crewing agency.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; 26 December, 2026&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267348/</link>
+  <title>[AI Job] Electrical Engineer Job - Crude Oil Tanker</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-27 16:47:44</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267306/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Australia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced marine tradespeople are sought for project-based repair work during port calls in Melbourne and Geelong, Australia. Roles include marine diesel mechanics, fitters, shaft alignment technicians, pipefitters, welders, hydraulic technicians, marine electricians, ETOs, and motormen. Candidates must have existing work rights in Australia. Availability and preferred locations are required.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267306/</link>
+  <title>[AI Job] Marine Repair Specialists - Project Work in Melbourne/Geelong</title>
+  <company></company>
+  <location>Australia</location>
+  <dc:date>2026-12-26 21:48:39</dc:date>
  </item>
 </rdf:RDF>
