@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267250/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267436/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267426/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267250/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Bosun is seeking employment opportunities on General Cargo and Bulk Carrier vessels. Available for immediate placement and eager to contribute to deck operations.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267250/</link>
-  <title>[AI Job] Bosun Job on General Cargo / Bulk Carrier</title>
+ <item rdf:about="https://maritime-union.com/job/267436/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for an Able Seaman (AB) has been posted by Bridgeview Maritime Pvt Ltd. This position is available for candidates seeking to work at sea.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; AB&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267436/</link>
+  <title>[AI Job] AB Vacancy</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-25 21:05:59</dc:date>
+  <dc:date>2026-12-28 13:43:36</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267426/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Northern Shipping Company is looking for Ordinary Seamen for vessels operating under the Russian Federation flag. Interested candidates are invited to submit their resumes, even outside of active recruitment periods.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Ordinary Seaman&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel:&lt;/strong&gt; Onezhskiy Zaliv&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel:&lt;/strong&gt; Lapominka (d/sh)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel:&lt;/strong&gt; Teriberka (d/sh)&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267426/</link>
+  <title>[AI Job] Ordinary Seaman Vacancy</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-28 08:48:23</dc:date>
  </item>
 </rdf:RDF>

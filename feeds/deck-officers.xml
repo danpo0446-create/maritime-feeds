@@ -6,16 +6,43 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267337/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267449/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267447/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267432/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267427/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267337/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Magsaysay Careers is opening opportunities for a 2nd Officer position within the Marine Group. This role is integral to transporting essential raw materials and goods globally.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; 2nd Officer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Department:&lt;/strong&gt; Deck&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Marine Group&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267337/</link>
-  <title>[AI Job] 2nd Officer Vacancy - Seabased Roles</title>
+ <item rdf:about="https://maritime-union.com/job/267449/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Mumbai (potential for remote work)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A consulting opportunity for a Captain has been identified within the maritime training sector. This role is project-based and requires expertise in maritime operations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Captain&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Maritime Training / Consulting&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Mumbai (potential for remote work)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications are sought for this position:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Proven experience as a Captain&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Skills:&lt;/strong&gt; Expertise in maritime operations and project consultation&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267449/</link>
+  <title>[AI Job] Captain Consultant Vacancy</title>
+  <company></company>
+  <location>Mumbai (potential for remote work)</location>
+  <dc:date>2026-12-28 18:16:53</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267447/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This vacancy was collected from an external source for a Captain position on a tug vessel.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Captain&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tug&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267447/</link>
+  <title>[AI Job] Captain Vacancy on Tug Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-27 07:45:03</dc:date>
+  <dc:date>2026-12-28 15:00:39</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267432/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Master position has been collected from an external source. The role is within the maritime sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Master&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Container, Car Carrier, Bulk Carrier&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267432/</link>
+  <title>[AI Job] Master Vacancy</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-28 11:13:04</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267427/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for Master has become available on a Bulk Carrier. This position is part of the dry fleet.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; BULK CARRIER&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 4 +/-1 MONTHS&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining Date:&lt;/strong&gt; ASAP&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; NEGOTIABLE&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267427/</link>
+  <title>[AI Job] Master Vacancy on Bulk Carrier</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-28 08:48:24</dc:date>
  </item>
 </rdf:RDF>

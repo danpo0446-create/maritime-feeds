@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267349/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267443/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267442/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267439/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267349/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Master or Chief Engineer is sought for a Container Ship. This position requires significant experience and good English proficiency.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Master / Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Container Ship&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DWT:&lt;/strong&gt; 34300&lt;/li&gt;&lt;li&gt;&lt;strong&gt;TEU:&lt;/strong&gt; 2564&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Year Built:&lt;/strong&gt; 2008&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Main Engine:&lt;/strong&gt; Sulzer 7RTA 72U-B&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Power:&lt;/strong&gt; 21560 kW&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Flag:&lt;/strong&gt; Liberia&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining Date:&lt;/strong&gt; ASAP&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 5+1 months&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 7300-8000 USD&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Candidates should possess at least two contracts in the same rank on similar vessels.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 2 contracts and more on same type of vessels in the rank&lt;/li&gt;&lt;li&gt;&lt;strong&gt;English Level:&lt;/strong&gt; Good and higher&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267349/</link>
-  <title>[AI Job] Master / Chief Engineer Vacancy on Container Ship</title>
+ <item rdf:about="https://maritime-union.com/job/267443/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Florida&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Flagship Management is offering a position for a Field Service Ship Survey Engineer, focusing on Safety, Health, and Environment. This role is based in Florida.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Field Service Ship Survey Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Safety, Health, Environment&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Florida&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267443/</link>
+  <title>[AI Job] Field Service Ship Survey Engineer Job</title>
+  <company></company>
+  <location>Florida</location>
+  <dc:date>2026-12-28 13:43:38</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267442/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Remote - Florida Preferred&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Flagship Management has an opening for a Sales Engineer with a focus on shipowners, with a preferred remote location in Florida.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Sales Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Shipowners&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Remote - Florida Preferred&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267442/</link>
+  <title>[AI Job] Sales Engineer - Shipowners Vacancy</title>
+  <company></company>
+  <location>Remote - Florida Preferred</location>
+  <dc:date>2026-12-28 13:43:38</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267439/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Sales Engineer position is open within Internaftiki AEBE&#x27;s sales department, focusing on marine products and spares. This role requires a Naval Architect or Marine Engineer with strong English and communication skills.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Sales Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Required experience:&lt;/strong&gt; Minimum 3 years in a similar position&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Key responsibilities:&lt;/strong&gt; Promotion, sales, and technical support of marine products and spares&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications are necessary for applicants.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Education:&lt;/strong&gt; Naval Architect / Marine Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Skills:&lt;/strong&gt; Excellent English, good communication&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Minimum 3 years in a similar role&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267439/</link>
+  <title>[AI Job] Sales Engineer Vacancy - Marine Products</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-27 16:47:44</dc:date>
+  <dc:date>2026-12-28 13:43:37</dc:date>
  </item>
 </rdf:RDF>
