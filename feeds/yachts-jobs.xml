@@ -6,34 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267331/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267315/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267313/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267511/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267331/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are open for various roles on yachts operating worldwide. Opportunities include roles in deck, engine, catering, and technical departments, as well as entertainment and hospitality. Interested candidates should follow the provided link to submit their resume. Further details regarding specific joining dates and contract durations are not specified.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267331/</link>
-  <title>[AI Job] Multiple Yacht Crew Positions Available Worldwide</title>
+ <item rdf:about="https://maritime-union.com/job/267511/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A temporary Second Stewardess is sought for a 40m private motor yacht, joining in West Palm Beach, Florida, ideally by December 30th. The contract is for approximately one to two months, with potential for extension. The yacht will cruise the Caribbean. Responsibilities include assisting the Chief Stewardess with interior operations, guest service, housekeeping, and laundry. A minimum of one year&#x27;s experience as a Second Stewardess on a similar-sized motor yacht is required, along with valid B1/B2 visa, Green Card, or US citizenship.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267511/</link>
+  <title>[AI Job] Temporary Second Stewardess Job on Private Motor Yacht</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-27 04:17:13</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267315/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United States&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Explore international career opportunities within the cruise ship industry. Positions are available with a yacht club, offering a chance to join a global team. Opportunities are based in the USA and UK.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267315/</link>
-  <title>[AI Job] Yacht Crew Opportunities - International Cruise Industry</title>
-  <company></company>
-  <location>United States</location>
-  <dc:date>2026-12-26 21:48:40</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267313/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are open for various motor yachts operating worldwide. Roles include Deckhand, Engine Fitter, Engine Oiler, Executive Chef, Server, and more. Interested candidates are invited to apply via the provided link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267313/</link>
-  <title>[AI Job] Multiple Yacht Crew Positions Available Worldwide</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-26 21:48:40</dc:date>
+  <dc:date>2026-12-29 10:20:46</dc:date>
  </item>
 </rdf:RDF>

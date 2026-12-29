@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267443/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267442/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267439/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267506/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267495/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267443/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Florida&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Flagship Management is offering a position for a Field Service Ship Survey Engineer, focusing on Safety, Health, and Environment. This role is based in Florida.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Field Service Ship Survey Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Safety, Health, Environment&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Florida&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267443/</link>
-  <title>[AI Job] Field Service Ship Survey Engineer Job</title>
-  <company></company>
-  <location>Florida</location>
-  <dc:date>2026-12-28 13:43:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267442/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Remote - Florida Preferred&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Flagship Management has an opening for a Sales Engineer with a focus on shipowners, with a preferred remote location in Florida.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Sales Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Shipowners&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Remote - Florida Preferred&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267442/</link>
-  <title>[AI Job] Sales Engineer - Shipowners Vacancy</title>
-  <company></company>
-  <location>Remote - Florida Preferred</location>
-  <dc:date>2026-12-28 13:43:38</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267439/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Sales Engineer position is open within Internaftiki AEBE&#x27;s sales department, focusing on marine products and spares. This role requires a Naval Architect or Marine Engineer with strong English and communication skills.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Sales Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Required experience:&lt;/strong&gt; Minimum 3 years in a similar position&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Key responsibilities:&lt;/strong&gt; Promotion, sales, and technical support of marine products and spares&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications are necessary for applicants.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Education:&lt;/strong&gt; Naval Architect / Marine Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Skills:&lt;/strong&gt; Excellent English, good communication&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Minimum 3 years in a similar role&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267439/</link>
-  <title>[AI Job] Sales Engineer Vacancy - Marine Products</title>
+ <item rdf:about="https://maritime-union.com/job/267506/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy exists for a 1st Engineer on a General Cargo vessel. Candidates must have at least one previous experience in the same rank and vessel type, with experience on foreign-going vessels. All STCW 2010 documents and certificates must be valid, and fluent English is required. Estimated joining date is around January 2027.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267506/</link>
+  <title>[AI Job] 1st Engineer Job - General Cargo Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-28 13:43:37</dc:date>
+  <dc:date>2026-12-29 10:20:46</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267495/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer is sought for a W2W vessel. Joining is scheduled for January 19, 2027, with a contract duration of 2 weeks. The net daily rate is 330 EUR, with potential for rotation and company-paid taxes. Requirements include valid STCW certificates, a medical certificate, previous experience in rank, and good working English proficiency.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267495/</link>
+  <title>[AI Job] 2nd Engineer Job - W2W Vessel</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-29 10:20:44</dc:date>
  </item>
 </rdf:RDF>

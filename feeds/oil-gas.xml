@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267330/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267322/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267320/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267505/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267492/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267330/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for a Workover Land Rig in the United Arab Emirates, operating within the Oil &amp;amp; Gas sector. Roles include OIM, Toolpushers, Drillers, Mechanics, Electricians, Crane Operators, and various other crew members. The work schedule is on a 28/28 or 56/28 rotation. Salaries vary by position, with some roles offering between 10000 AED and 18000 AED.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267330/</link>
-  <title>[AI Job] Workover Land Rig Jobs in UAE - Oil &amp; Gas Sector</title>
-  <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-26 21:48:41</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267322/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Night Shift Supervisor position is available on an oil rig. The role offers a salary of $4,615 per week, with 26 weeks spent at home annually. This opportunity involves working offshore for half the year, balancing professional duties with significant time off.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267322/</link>
-  <title>[AI Job] Night Shift Supervisor Job - Oil Rig</title>
+ <item rdf:about="https://maritime-union.com/job/267505/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opportunity is available for Roustabout positions within rig operations for fresh graduates up to 2 years of experience. The role supports daily rig operations by performing manual tasks, cargo handling, and general maintenance. Key responsibilities include rig support, material handling, and compliance with safety requirements. This position is ideal for individuals with a high school qualification who are physically fit and safety conscious, seeking to build a career in the oil and gas industry.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267505/</link>
+  <title>[AI Job] Roustabout Job Opportunity on Oil &amp; Gas Rigs</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-26 21:48:41</dc:date>
+  <dc:date>2026-12-29 10:20:45</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267320/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Urgent vacancies are available for skilled workers on an oil and gas project in Dubai, UAE. Positions include Painting &amp;amp; Coating Supervisor, Pipe Fitter, Pipeline Supervisor, Pipeline Welder, Piping Supervisor, Piping Welder, PTW Coordinator, Rigger, RUM Coordinator, Scaffolding Inspector, Scaffolding Supervisor, and Structure Welder. Salaries range from AED 1,800 to 10,000, with free food and accommodation provided. Candidates aged 23-45 with ITI/Diploma/Degree and relevant oil &amp;amp; gas construction experience are encouraged to apply. Gulf experience is preferred.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267320/</link>
-  <title>[AI Job] Oil &amp; Gas Project Vacancies in Dubai</title>
+ <item rdf:about="https://maritime-union.com/job/267492/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced professionals are sought for Wireline Services roles within an oilfield services company in Port Harcourt, Rivers State, with deployment to land and swamp locations. Opportunities include Senior Wireline Field Engineer, Wireline Field Engineer, Crew Chief – Wireline Operations, and Wireline Operator. Candidates should possess relevant wireline and well services experience, strong technical capabilities, and a commitment to safety and operational excellence.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267492/</link>
+  <title>[AI Job] Wireline Services Jobs in Oil &amp; Gas</title>
   <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-26 21:48:41</dc:date>
+  <location></location>
+  <dc:date>2026-12-29 10:20:44</dc:date>
  </item>
 </rdf:RDF>

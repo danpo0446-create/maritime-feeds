@@ -6,16 +6,43 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267424/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267527/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267513/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267501/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267497/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267424/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Ukraina Maritime Agency is offering opportunities for seafarers to join the merchant fleet. They maintain a database of over 150,000 experienced seamen with valid diplomas and certificates.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Fleet:&lt;/strong&gt; Merchant&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Database Size:&lt;/strong&gt; Over 150,000 seamen&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Seafarer Qualifications:&lt;/strong&gt; Experienced, STCW 78/95 certified, English proficiency (Marlins test available)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Screening Process:&lt;/strong&gt; Verification of experience, competence, fitness, and document authenticity&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Services:&lt;/strong&gt; Providing single seafarers to complete crews for merchant and offshore vessels&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267424/</link>
-  <title>[AI Job] Merchant Fleet Crew Vacancies - Ukraina Maritime Agency</title>
+ <item rdf:about="https://maritime-union.com/job/267527/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A number of maritime positions are available on a Bulk Carrier vessel. This opportunity is open to experienced seafarers.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel type:&lt;/strong&gt; Bulk Carrier&lt;/li&gt;&lt;li&gt;&lt;strong&gt;GRT:&lt;/strong&gt; 24,000&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salaries:&lt;/strong&gt; Chief Officer USD 7,500, Fourth Engineer USD 3,200, ETO USD 4,500, AB USD 1,400, Cook USD 1,900&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Please note the following requirements for applicants.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Bulk Carrier experience is mandatory.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267527/</link>
+  <title>[AI Job] Multiple Ranks Vacancy on Bulk Carrier</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-28 08:48:23</dc:date>
+  <dc:date>2026-12-29 16:09:42</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267513/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime positions are available for bulk carrier vessels operating worldwide. Openings include Master, Chief Officer, 2nd Officer, 3rd Officer, Chief Engineer, 2nd Engineer, 3rd Engineer, Electrician/ETO, Bosun, AB, OS, Oiler, Fitter, Motorman, Medic, Chief Cook, Cook, Chief Steward, and Steward. Interested candidates are invited to submit their resumes via the provided link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267513/</link>
+  <title>[AI Job] Bulk Carrier Crew Vacancies Worldwide</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-29 10:20:47</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267501/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple qualified and experienced personnel are sought for various roles including Operation Engineer, HSE Engineer, Marine/Maintenance Engineer, FSO Master, Crane Operator, Medic-Radio Operator, and Bosun. Applications are to be submitted with CV and related documents. The closing date for applications is January 15, 2027.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267501/</link>
+  <title>[AI Job] Multiple Maritime &amp; Technical Roles - MTC Group</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-29 10:20:45</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267497/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Vacancies are available for Indonesian seafarers on a Bulk Carrier vessel with immediate joining. Minimum 24 months of experience in a similar rank and on a Bulk Carrier, valid STCW 2010 certification, and proficiency in English are required. Only suitable candidates will be processed.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267497/</link>
+  <title>[AI Job] Bulk Carrier Crew Vacancy - Immediate Joining</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-29 10:20:44</dc:date>
  </item>
 </rdf:RDF>
