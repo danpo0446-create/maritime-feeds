@@ -6,34 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267523/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267515/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267491/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267611/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267592/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267523/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A search is underway for a Technical Superintendent position on a Bulk Carrier. This role is being sourced by an external recruitment agency on behalf of their client.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Technical Superintendent&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Bulk Carrier&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Candidates with relevant experience are encouraged to apply.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Application:&lt;/strong&gt; Apply via the provided link or email the job title to •••&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267523/</link>
-  <title>[AI Job] Technical Superintendent Vacancy on Bulk Carrier</title>
+ <item rdf:about="https://maritime-union.com/job/267611/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Philippines&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Subic Drydock Corporation is seeking experienced professionals for numerous roles within its shipyard operations. These positions are for upcoming ship repair, construction, and maintenance projects, with deployment expected from January 2027 onwards.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Deployment:&lt;/strong&gt; January 2027 Onwards&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Philippines&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Candidates with relevant experience in shipyard, marine, engineering, or technical fields are encouraged to apply.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Experience in shipyard, marine, engineering, or technical roles.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267611/</link>
+  <title>[AI Job] Shipyard &amp; Technical Career Opportunities - Subic Drydock Corporation</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-29 16:09:42</dc:date>
+  <location>Philippines</location>
+  <dc:date>2026-12-30 17:46:07</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267515/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An international shipping group is seeking an experienced Port Captain for its Navi Mumbai office. The role requires a minimum of 1 year of shore-based experience as a Port Captain, with prior sailing and shore experience on Dry Cargo Vessels. Expertise in project cargo handling, cargo stowage, and planning is essential.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267515/</link>
-  <title>[AI Job] Port Captain Job - Dry Cargo Vessels</title>
+ <item rdf:about="https://maritime-union.com/job/267592/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple shore-based maritime roles are available with reputable organizations across India, focusing on tanker and bulk carrier sectors.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Marine Superintendent (MSI), Training Superintendent, Technical Superintendent (TSI)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Locations:&lt;/strong&gt; Chennai, Pune, Noida, Mumbai&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Types:&lt;/strong&gt; Oil &amp;amp; Chemical Tankers, Parcel Chemical Tankers, Bulk Carriers&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Master Mariner (FG) or Chief Engineer (Class I CoC) with relevant tanker or bulk carrier sailing experience. Some roles require 0-3 years of shore-based superintendent experience.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Specific qualifications and experience are needed for each role.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Qualifications:&lt;/strong&gt; Master Mariner (FG) or Chief Engineer – Class I CoC&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Relevant sailing experience on specified vessel types, and varying levels of shore-based superintendent experience.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267592/</link>
+  <title>[AI Job] Maritime Shore-Based Opportunities: Marine &amp; Technical Superintendents</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-29 10:20:47</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267491/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Maritime Fleet Operations company is seeking an experienced HSE Superintendent. The role requires a Bachelor&#x27;s degree in Marine Engineering, Nautical Science, or a related field, along with a Class 1 Master Mariner or Chief Engineer CoC. Candidates must have over 5 years of seagoing experience, including at least 2 years as a senior officer on Gas, Tanker, Container, or Bulk vessels. Familiarity with SOLAS, MARPOL, STCW, ISM/ISPS, MLC, SIRE, TMSA, PSC, and Flag State frameworks is mandatory.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267491/</link>
-  <title>[AI Job] HSE Superintendent Job - Maritime Fleet</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-29 10:20:43</dc:date>
+  <dc:date>2026-12-30 17:46:05</dc:date>
  </item>
 </rdf:RDF>

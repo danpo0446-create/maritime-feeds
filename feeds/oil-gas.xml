@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267505/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267492/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267596/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267505/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opportunity is available for Roustabout positions within rig operations for fresh graduates up to 2 years of experience. The role supports daily rig operations by performing manual tasks, cargo handling, and general maintenance. Key responsibilities include rig support, material handling, and compliance with safety requirements. This position is ideal for individuals with a high school qualification who are physically fit and safety conscious, seeking to build a career in the oil and gas industry.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267505/</link>
-  <title>[AI Job] Roustabout Job Opportunity on Oil &amp; Gas Rigs</title>
+ <item rdf:about="https://maritime-union.com/job/267596/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Hamriyah Free Zone, Sharjah, UAE&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Terminal Operator has been collected from an external source. This role is within the Oil &amp;amp; Gas sector, focusing on petroleum terminal operations and tanker loading/unloading.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Terminal Operator&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Hamriyah Free Zone, Sharjah, UAE&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tanker (implied by operations)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Freshers to 3 years preferred&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Key requirements for this position include:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Diploma / B.E. in Chemical or Petrochemical Engineering.&lt;/li&gt;&lt;li&gt;Knowledge of petroleum terminal operations, tanker loading/unloading, and associated equipment.&lt;/li&gt;&lt;li&gt;Strong safety awareness and teamwork skills.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267596/</link>
+  <title>[AI Job] Terminal Operator Job - Oil &amp; Gas Sector</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-29 10:20:45</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267492/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced professionals are sought for Wireline Services roles within an oilfield services company in Port Harcourt, Rivers State, with deployment to land and swamp locations. Opportunities include Senior Wireline Field Engineer, Wireline Field Engineer, Crew Chief – Wireline Operations, and Wireline Operator. Candidates should possess relevant wireline and well services experience, strong technical capabilities, and a commitment to safety and operational excellence.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267492/</link>
-  <title>[AI Job] Wireline Services Jobs in Oil &amp; Gas</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-29 10:20:44</dc:date>
+  <location>Hamriyah Free Zone, Sharjah, UAE</location>
+  <dc:date>2026-12-30 17:46:05</dc:date>
  </item>
 </rdf:RDF>

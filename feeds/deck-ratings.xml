@@ -6,16 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267498/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267588/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267498/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Able Seaman positions are now available. Interested candidates are encouraged to scan the QR code provided to verify their email and complete their profile or upload their CV. Log in and apply through the Job Vacancies tab to be considered for these roles.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267498/</link>
-  <title>[AI Job] Able Seaman Job Opportunity</title>
+ <item rdf:about="https://maritime-union.com/job/267588/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for two Able Seamen has been posted for a Reefer vessel. The vessel is 469 GT, built in 1989, and sails under the PAN flag. The owner is Spanish.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel:&lt;/strong&gt; Reefer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; AB&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract:&lt;/strong&gt; 10 days&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 100 EUR/day&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; 10 January 2027&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Flag:&lt;/strong&gt; PAN&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Owner:&lt;/strong&gt; Spanish&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following are the requirements for this position.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Visa:&lt;/strong&gt; Schengen visa or Biometrical Passport required&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Skills:&lt;/strong&gt; Cooking skills are preferable&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267588/</link>
+  <title>[AI Job] AB Vacancy on Reefer Vessel</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-29 10:20:45</dc:date>
+  <dc:date>2026-12-30 17:46:04</dc:date>
  </item>
 </rdf:RDF>

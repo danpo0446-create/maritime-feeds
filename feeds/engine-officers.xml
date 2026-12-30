@@ -6,25 +6,61 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267506/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267495/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267621/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267618/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267599/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267598/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267577/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267576/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267506/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy exists for a 1st Engineer on a General Cargo vessel. Candidates must have at least one previous experience in the same rank and vessel type, with experience on foreign-going vessels. All STCW 2010 documents and certificates must be valid, and fluent English is required. Estimated joining date is around January 2027.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267506/</link>
-  <title>[AI Job] 1st Engineer Job - General Cargo Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/267621/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Fourth Engineer position is available on a VLCC vessel. This opportunity is with a crewing agency.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Fourth Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; VLCC&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267621/</link>
+  <title>[AI Job] Fourth Engineer Vacancy on VLCC</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-29 10:20:46</dc:date>
+  <dc:date>2026-12-30 21:13:46</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267495/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Engineer is sought for a W2W vessel. Joining is scheduled for January 19, 2027, with a contract duration of 2 weeks. The net daily rate is 330 EUR, with potential for rotation and company-paid taxes. Requirements include valid STCW certificates, a medical certificate, previous experience in rank, and good working English proficiency.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267495/</link>
-  <title>[AI Job] 2nd Engineer Job - W2W Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/267618/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A position for a Fourth Engineer on an offshore support vessel has become available. This role offers a daily rate and a specified contract duration.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Fourth Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel:&lt;/strong&gt; OSV, offshore support vessel&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 155 EUR p.d.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract:&lt;/strong&gt; 4 w&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; in 6 weeks&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267618/</link>
+  <title>[AI Job] Fourth Engineer Job on OSV</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-29 10:20:44</dc:date>
+  <dc:date>2026-12-30 19:54:35</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267599/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Chief Engineer has been collected from an external source for service on a tug vessel, where reliable propulsion and machinery are vital during demanding towing operations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tug&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Responsibilities:&lt;/strong&gt; Supervise engine-room operations and maintenance, ensure propulsion and auxiliary systems remain operational, manage machinery inspections, repairs, and technical records, coordinate with the Master during operational planning.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications are required for this role.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Qualification:&lt;/strong&gt; Valid Chief Engineer qualification suitable for the vessel&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Tug, towing, or workboat experience preferred&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Skills:&lt;/strong&gt; Strong mechanical troubleshooting and leadership skills&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Certificates:&lt;/strong&gt; Valid medical fitness and required certificates&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267599/</link>
+  <title>[AI Job] Chief Engineer Job on Tug Boat</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-30 17:46:05</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267598/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Dubai, UAE&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An urgent vacancy exists for an experienced Tug Engineer, with immediate joining required in Dubai, UAE. This position is for work on a Tug vessel.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tug / Towing&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Dubai, UAE&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; Immediate&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Minimum 7-10 years, previous Tug/Towing experience mandatory&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Certificates:&lt;/strong&gt; Valid COC and STCW&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications are required for this role.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Previous Tug / Towing experience is mandatory.&lt;/li&gt;&lt;li&gt;Relevant Chief Engineer experience.&lt;/li&gt;&lt;li&gt;Valid COC and STCW certificates.&lt;/li&gt;&lt;li&gt;Minimum 7–10 years of experience.&lt;/li&gt;&lt;li&gt;Only immediate joiners are considered, with no notice period accepted.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267598/</link>
+  <title>[AI Job] Tug Engineer Job - Dubai, UAE</title>
+  <company></company>
+  <location>Dubai, UAE</location>
+  <dc:date>2026-12-30 17:46:05</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267577/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy has been collected for a 2nd Engineer position on a General Cargo Ship.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel:&lt;/strong&gt; General Cargo Ship 7750&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Engine:&lt;/strong&gt; MAK 8M32C 5166 BHP&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract:&lt;/strong&gt; 5 Month&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 6800 USD Month&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Status:&lt;/strong&gt; Urgent&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Requirements for this role include:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Age:&lt;/strong&gt; 50 y.o.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Residence:&lt;/strong&gt; Ukraine&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 12 Months&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267577/</link>
+  <title>[AI Job] 2nd Engineer Vacancy on General Cargo Ship</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-30 07:35:01</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267576/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Spain&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;&lt;strong&gt;Promarinha&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;A vacancy for a Chief Engineer (III/3) has been announced for a reputable merchant vessel. This role involves joining a national fleet.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Chief Engineer (III/3)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 6 weeks&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; Competitive conditions&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; Soon&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Spain&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267576/</link>
+  <title>[AI Job] Chief Engineer Vacancy - Merchant Vessel at Promarinha</title>
+  <company>Promarinha</company>
+  <location>Spain</location>
+  <dc:date>2026-12-30 07:09:20</dc:date>
  </item>
 </rdf:RDF>

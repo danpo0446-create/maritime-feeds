@@ -6,16 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267514/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267622/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267514/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An offshore installation requires a Security Guard / Receptionist for a project operating off the Belgian coast. Responsibilities include access control, reception duties, maintaining records, conducting security checks, and supporting the PFSO function. Requirements include valid ISPS and PFSO certification, previous security/reception experience, and offshore experience is preferred. The contract duration is 2 weeks with a 2:2 weeks rotation. Joining date is January 4, 2027.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267514/</link>
-  <title>[AI Job] Security Guard / Receptionist Job on Offshore Installation</title>
+ <item rdf:about="https://maritime-union.com/job/267622/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Worldwide&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for an Officer of the Watch (OOW) has been advertised for a Guard Vessel. The position offers a global deployment.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; OOW&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Guard Vessel&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining Date:&lt;/strong&gt; December 30, 2026&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 4 weeks&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; €negotiable&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Worldwide&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267622/</link>
+  <title>[AI Job] OOW Vacancy on Guard Vessel</title>
   <company></company>
-  <location></location>
-  <dc:date>2026-12-29 10:20:47</dc:date>
+  <location>Worldwide</location>
+  <dc:date>2026-12-30 22:25:46</dc:date>
  </item>
 </rdf:RDF>

@@ -6,25 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267512/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267509/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267600/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267512/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced Fitter/Motorman or Engine Rating is sought for a Passenger RoRo vessel operating in the UK. The role involves engine room watchkeeping, maintenance, and general duties. Requirements include fluent English, STCW certification, ENG1 medical, and the right to work in the UK. A joining date of 7th January 2027 is planned, with a 6/6 rotation. Competitive pay and travel arrangements are provided.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267512/</link>
-  <title>[AI Job] Fitter/Motorman Job on Passenger RoRo Vessel - UK</title>
-  <company></company>
-  <location>United Kingdom</location>
-  <dc:date>2026-12-29 10:20:47</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267509/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chef De Partie with over 12 years of international culinary experience on cruise ships and in high-volume kitchens is seeking opportunities in Europe. The candidate possesses strong skills in kitchen section management, food preparation, menu execution, food safety, HACCP standards, and maintaining excellent food presentation. Open to international relocation and eager to contribute to a professional hospitality team.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267509/</link>
-  <title>[AI Job] Chef De Partie Job on Cruise Ship</title>
+ <item rdf:about="https://maritime-union.com/job/267600/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A position for a Shipboard Mechanical &amp;amp; Hydraulic Technician has been added to our listings for cruise ship employment. This role is based onboard and is part of the engine department.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Shipboard Mechanical &amp;amp; Hydraulic Technician&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Cruise Ship&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employer:&lt;/strong&gt; Epsilon Systems Solutions, Inc.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application Link:&lt;/strong&gt; •••&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267600/</link>
+  <title>[AI Job] Shipboard Mechanical &amp; Hydraulic Technician Job - Cruise Ship</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-29 10:20:46</dc:date>
+  <dc:date>2026-12-30 17:46:05</dc:date>
  </item>
 </rdf:RDF>
