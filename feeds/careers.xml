@@ -6,11 +6,19 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267651/"/>
     <rdf:li rdf:resource="https://maritime-union.com/job/267623/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267574/"/>
    </rdf:Seq>
   </items>
  </channel>
+ <item rdf:about="https://maritime-union.com/job/267651/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An international shipping and logistics group is seeking an experienced Thailand Representative for their Bangkok office. This full-time role involves overseeing sales and commercial activities, developing new business opportunities, and managing customer relationships within the Thai market, with a focus on Southeast Asian container trade. The position offers a salary up to USD 2,500 plus incentives and opportunities for business travel and career development.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267651/</link>
+  <title>[AI Job] Shipping &amp; Logistics Representative Job in Bangkok</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-31 12:21:20</dc:date>
+ </item>
  <item rdf:about="https://maritime-union.com/job/267623/">
   <description>&lt;strong&gt;Location:&lt;/strong&gt; Hamriyah Free Zone&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A jointer position is available with E-marine, a company specializing in marine cable services.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Hamriyah Free Zone&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Closing Date:&lt;/strong&gt; 15-01-2027&lt;/li&gt;&lt;/ul&gt;</description>
   <link>https://maritime-union.com/job/267623/</link>
@@ -18,13 +26,5 @@
   <company></company>
   <location>Hamriyah Free Zone</location>
   <dc:date>2026-12-30 22:25:46</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267574/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; UK&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An urgent opening is available for a DC Coxswain aboard an ERRV operating in the UK. This role is part of an ongoing contract with a 4 weeks on/4 weeks off rotation.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; DC Coxswain&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; ERRV&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; UK&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining Date:&lt;/strong&gt; 01/01/27, joining 02/01/2027&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 4 weeks&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Rotation:&lt;/strong&gt; 4 weeks on/4 weeks off&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following are mandatory for this position:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; ERRV experience&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Certification:&lt;/strong&gt; STCWs for position, OPITO DC Coxswain, OPITO ERRV ITSO, ENG1, Seamans Book, Passport&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267574/</link>
-  <title>[AI Job] DC Coxswain Vacancy - ERRV, UK</title>
-  <company></company>
-  <location>UK</location>
-  <dc:date>2026-12-30 06:45:29</dc:date>
  </item>
 </rdf:RDF>

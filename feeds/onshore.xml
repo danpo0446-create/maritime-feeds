@@ -6,25 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267611/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267592/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267639/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267631/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267628/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267611/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Philippines&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Subic Drydock Corporation is seeking experienced professionals for numerous roles within its shipyard operations. These positions are for upcoming ship repair, construction, and maintenance projects, with deployment expected from January 2027 onwards.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Deployment:&lt;/strong&gt; January 2027 Onwards&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Philippines&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Candidates with relevant experience in shipyard, marine, engineering, or technical fields are encouraged to apply.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Experience in shipyard, marine, engineering, or technical roles.&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267611/</link>
-  <title>[AI Job] Shipyard &amp; Technical Career Opportunities - Subic Drydock Corporation</title>
-  <company></company>
-  <location>Philippines</location>
-  <dc:date>2026-12-30 17:46:07</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267592/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple shore-based maritime roles are available with reputable organizations across India, focusing on tanker and bulk carrier sectors.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Marine Superintendent (MSI), Training Superintendent, Technical Superintendent (TSI)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Locations:&lt;/strong&gt; Chennai, Pune, Noida, Mumbai&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Types:&lt;/strong&gt; Oil &amp;amp; Chemical Tankers, Parcel Chemical Tankers, Bulk Carriers&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Master Mariner (FG) or Chief Engineer (Class I CoC) with relevant tanker or bulk carrier sailing experience. Some roles require 0-3 years of shore-based superintendent experience.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Specific qualifications and experience are needed for each role.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Qualifications:&lt;/strong&gt; Master Mariner (FG) or Chief Engineer – Class I CoC&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Relevant sailing experience on specified vessel types, and varying levels of shore-based superintendent experience.&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267592/</link>
-  <title>[AI Job] Maritime Shore-Based Opportunities: Marine &amp; Technical Superintendents</title>
+ <item rdf:about="https://maritime-union.com/job/267639/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A shore-based HSQE &amp;amp; Vetting Superintendent position is available for a candidate committed to safety and continuous improvement. This role offers professional growth and emphasizes collaboration. The opportunity is open for applications through the provided link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267639/</link>
+  <title>[AI Job] HSQE &amp; Vetting Superintendent Job</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-30 17:46:05</dc:date>
+  <dc:date>2026-12-31 12:21:19</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267631/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Technical Superintendent is sought for various vessel types including Gas Carriers (LNG/LPG), Oil and Product Tankers, Container Vessels, and Bulk Carriers. This office-based role is located in Abu Dhabi, United Arab Emirates. Key responsibilities involve overseeing the technical operations and maintenance of the fleet.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267631/</link>
+  <title>[AI Job] Technical Superintendent Job - Various Vessel Types</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-31 05:35:27</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267628/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple technical and superintendent roles are available for experienced professionals. Positions include Technical Manager for bulk carriers in Mumbai, Technical Superintendent for offshore operations, and Technical Superintendent for tankers, all based in Mohali. Chief Engineer or 2nd Engineer experience is required for some offshore roles. These positions require a deep understanding of technical operations, vessel standards, and offshore requirements. Apply via LinkedIn or contact the recruitment team for more details.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267628/</link>
+  <title>[AI Job] Technical Manager &amp; Superintendent Jobs - Various Vessels</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-31 05:35:27</dc:date>
  </item>
 </rdf:RDF>

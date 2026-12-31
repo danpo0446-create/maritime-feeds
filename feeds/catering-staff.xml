@@ -6,34 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267615/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267586/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267580/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267667/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267615/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; UK&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An experienced 2nd Cook is sought for a Construction Support vessel operating in the UK. This role offers a rotation of 4 weeks on and 4 weeks off.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; 2nd Cook&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel:&lt;/strong&gt; Construction Support vessel&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; UK&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; 05 January 2027&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract:&lt;/strong&gt; 4 weeks&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Rotation:&lt;/strong&gt; 4/4 weeks&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications are required for this position:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Experience on offshore vessels&lt;/li&gt;&lt;li&gt;UK FWP&lt;/li&gt;&lt;li&gt;UK national insurance number&lt;/li&gt;&lt;li&gt;STCW Basic Safety training&lt;/li&gt;&lt;li&gt;Security Awareness&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267615/</link>
-  <title>[AI Job] 2nd Cook Vacancy on Offshore Construction Support Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/267667/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Cook is sought for a construction support vessel operating in the UK. The contract duration is 4 weeks with a 4/4 rotation. Requirements include experience on offshore vessels, UK FWP, UK national insurance number, STCW Basic Safety training, and Security Awareness.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267667/</link>
+  <title>[AI Job] 2nd Cook Job on Construction Support Vessel</title>
   <company></company>
-  <location>UK</location>
-  <dc:date>2026-12-30 17:46:08</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267586/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; UK&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy has arisen for an experienced 2nd Cook aboard a Construction Support vessel, with a rotation of 4 weeks on and 4 weeks off.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; 2nd Cook&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Construction Support vessel&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; UK&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining Date:&lt;/strong&gt; 05 January 2027&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 4 weeks&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Rotation:&lt;/strong&gt; 4/4 weeks&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications are required for this role:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; On offshore vessels&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Certificates:&lt;/strong&gt; STCW Basic Safety training, Security Awareness&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Documentation:&lt;/strong&gt; UK FWP, UK national insurance number&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267586/</link>
-  <title>[AI Job] 2nd Cook Vacancy on Construction Support Vessel</title>
-  <company></company>
-  <location>UK</location>
-  <dc:date>2026-12-30 17:46:04</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267580/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Zeyport&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy is open for a Cook on a 10,000 DWT General Cargo vessel. The vessel primarily operates in the African region, with no voyages to Russia or Ukraine planned.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; 31.12.2026&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Zeyport&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Trade:&lt;/strong&gt; Primarily Africa region&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Crew:&lt;/strong&gt; Stewardess onboard&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267580/</link>
-  <title>[AI Job] Cook Vacancy on General Cargo Vessel</title>
-  <company></company>
-  <location>Zeyport</location>
-  <dc:date>2026-12-30 13:18:19</dc:date>
+  <location>United Kingdom</location>
+  <dc:date>2026-12-31 12:21:22</dc:date>
  </item>
 </rdf:RDF>

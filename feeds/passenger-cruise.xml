@@ -6,16 +6,25 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267600/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267653/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267652/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267600/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A position for a Shipboard Mechanical &amp;amp; Hydraulic Technician has been added to our listings for cruise ship employment. This role is based onboard and is part of the engine department.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Shipboard Mechanical &amp;amp; Hydraulic Technician&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Cruise Ship&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Employer:&lt;/strong&gt; Epsilon Systems Solutions, Inc.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application Link:&lt;/strong&gt; •••&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267600/</link>
-  <title>[AI Job] Shipboard Mechanical &amp; Hydraulic Technician Job - Cruise Ship</title>
+ <item rdf:about="https://maritime-union.com/job/267653/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Opportunities are available for seafarers to join cruise ship operations with P&amp;amp;O Cruises. This listing provides a direct application link for interested candidates. Further details regarding specific roles, contract terms, and joining dates are accessible via the provided link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267653/</link>
+  <title>[AI Job] Cruise Ship Jobs - P&amp;O Cruises</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-30 17:46:05</dc:date>
+  <dc:date>2026-12-31 12:21:21</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267652/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Opportunities are available for seafarers to join cruise ship operations. This role is with Oceania Cruises, offering a chance to work within the passenger and cruise sector. Further details regarding specific positions and application procedures can be found via the provided link.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267652/</link>
+  <title>[AI Job] Cruise Ship Jobs - Oceania Cruises Careers</title>
+  <company></company>
+  <location></location>
+  <dc:date>2026-12-31 12:21:20</dc:date>
  </item>
 </rdf:RDF>

@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267596/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267668/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267662/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267661/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267596/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Hamriyah Free Zone, Sharjah, UAE&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Terminal Operator has been collected from an external source. This role is within the Oil &amp;amp; Gas sector, focusing on petroleum terminal operations and tanker loading/unloading.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Terminal Operator&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Hamriyah Free Zone, Sharjah, UAE&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Tanker (implied by operations)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Freshers to 3 years preferred&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Key requirements for this position include:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Diploma / B.E. in Chemical or Petrochemical Engineering.&lt;/li&gt;&lt;li&gt;Knowledge of petroleum terminal operations, tanker loading/unloading, and associated equipment.&lt;/li&gt;&lt;li&gt;Strong safety awareness and teamwork skills.&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267596/</link>
-  <title>[AI Job] Terminal Operator Job - Oil &amp; Gas Sector</title>
+ <item rdf:about="https://maritime-union.com/job/267668/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available for Workover Land Rig operations in the United Arab Emirates. Roles include OIM, Toolpushers, Drillers, Mechanics, Electricians, Crane Operators, Medic, and Roustabouts, among others. The work schedule is on a 28/28 or 56/28 rotation. Salaries range from 2000 AED to 36700 AED.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267668/</link>
+  <title>[AI Job] Oil &amp; Gas Onshore Drilling Jobs in UAE</title>
   <company></company>
-  <location>Hamriyah Free Zone, Sharjah, UAE</location>
-  <dc:date>2026-12-30 17:46:05</dc:date>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-31 12:21:23</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267662/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Nigeria&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple vacancies are available for an oil and gas project in Nigeria. Positions include Geoscientist, Reservoir Engineer, Production Technologist, Senior I&amp;amp;C Engineer, Project Manager, Project HSE Lead, Drilling Engineer, Well Operations Superintendent, Materials Man, and QA/QC Inspector. Relevant expertise in subsurface engineering, production operations, project management, HSE, drilling, well operations, materials management, and QA/QC is required.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267662/</link>
+  <title>[AI Job] Oil &amp; Gas Project Vacancies in Nigeria</title>
+  <company></company>
+  <location>Nigeria</location>
+  <dc:date>2026-12-31 12:21:22</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267661/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple positions are available on a Workover Land Rig in the United Arab Emirates. Roles include OIM, Toolpushers, Drillers, Mechanics, Electricians, Crane Operators, and Roustabouts. The work schedule is 28/28 and 56/28 rotation. Salaries range from 2000 AED to 36700 AED depending on the position.&lt;/p&gt;</description>
+  <link>https://maritime-union.com/job/267661/</link>
+  <title>[AI Job] Workover Rig Jobs in UAE - Multiple Positions</title>
+  <company></company>
+  <location>United Arab Emirates</location>
+  <dc:date>2026-12-31 12:21:22</dc:date>
  </item>
 </rdf:RDF>
