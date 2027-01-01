@@ -6,34 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267644/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267630/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267620/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267711/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267644/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Oman&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Ship Agency Operations Officers are sought for maritime and vessel operations in Oman. Responsibilities include coordinating vessel calls, managing clearance documents, arranging husbandry and crew services, client communication, and assisting with disbursement accounts. A valid driving licence is required. The role offers a salary up to OMR 385 plus accommodation, transportation, and food.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267644/</link>
-  <title>[AI Job] Ship Agency Operations Officer Job in Oman</title>
-  <company></company>
-  <location>Oman</location>
-  <dc:date>2026-12-31 12:21:19</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267630/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Multiple maritime vacancies are available for Indonesian crew on various vessel types including Bulk Carriers, General Cargo, Container Ships, Tankers, and VLCCs. Positions include Chief Officer, 2nd Officer, 3rd Officer, 2nd Engineer, 3rd Engineer, 4th Engineer, Able Seaman, Bosun, Oiler, Fitter, and Electrician. Candidates require good English, valid STCW certificates, and a minimum of 2 years of experience on the same rank and vessel type. Contracts are for a minimum of 16 months. Competitive salary offered for worldwide routes.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267630/</link>
-  <title>[AI Job] Multiple Maritime Officer and Rating Vacancies</title>
+ <item rdf:about="https://maritime-union.com/job/267711/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 3rd Officer position is available on a Bulk Carrier.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Bulk Carrier&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining Date:&lt;/strong&gt; 05 January, 2027&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267711/</link>
+  <title>[AI Job] 3rd Officer Vacancy on Bulk Carrier</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-31 05:35:27</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267620/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Samara&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Captain on a river/sea vessel has been collected from an external source.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Captain&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; River/Sea&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Samara&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Documentation requirements apply for this position.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Marine and river diplomas&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267620/</link>
-  <title>[AI Job] Captain Vacancy on River/Sea Vessel</title>
-  <company></company>
-  <location>Samara</location>
-  <dc:date>2026-12-30 21:13:46</dc:date>
+  <dc:date>2027-01-01 16:02:26</dc:date>
  </item>
 </rdf:RDF>

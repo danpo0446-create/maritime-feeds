@@ -6,16 +6,34 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267667/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267717/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267713/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267698/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267667/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Kingdom&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 2nd Cook is sought for a construction support vessel operating in the UK. The contract duration is 4 weeks with a 4/4 rotation. Requirements include experience on offshore vessels, UK FWP, UK national insurance number, STCW Basic Safety training, and Security Awareness.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267667/</link>
-  <title>[AI Job] 2nd Cook Job on Construction Support Vessel</title>
+ <item rdf:about="https://maritime-union.com/job/267717/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This is a collection of exciting career opportunities for experienced seafarers within the oil and gas sector. Multiple positions are available across deck, marine, technical, and support departments.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; 3rd Officer DPO&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; 4th Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Able Seaman (AB)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Ordinary Seaman (OS)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Electrician&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Safety Officer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Cook&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Steward&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Benefits:&lt;/strong&gt; Competitive Remuneration, Comprehensive Benefits, Professional Development, Supportive &amp;amp; Collaborative Culture&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267717/</link>
+  <title>[AI Job] Offshore Job Vacancies: 3rd Officer DPO, 4th Engineer, AB, OS, Electrician, Cook, Steward</title>
   <company></company>
-  <location>United Kingdom</location>
-  <dc:date>2026-12-31 12:21:22</dc:date>
+  <location></location>
+  <dc:date>2027-01-01 16:20:22</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267713/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opportunity for a Cook on an offshore support vessel is now open. The position includes a daily wage and a four-week contract.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 180 EUR p.d.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract:&lt;/strong&gt; 4 w&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; in 12 days&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267713/</link>
+  <title>[AI Job] Cook Vacancy on OSV</title>
+  <company></company>
+  <location></location>
+  <dc:date>2027-01-01 16:02:26</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267698/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Dubai&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;An opportunity has arisen for multiple catering positions, including Chefs, Cooks, and Waiters, to attend a walk-in interview in Dubai. This event is scheduled for Thursday, 7 January 2027.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Jobs Available:&lt;/strong&gt; 35&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining Date:&lt;/strong&gt; Thursday 7 January 2027&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Dubai&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following requirements are essential for applicants.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; Male only, basic English essential, Gulf experience preferred.&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267698/</link>
+  <title>[AI Job] Catering Staff Jobs - Walk in Interview Dubai</title>
+  <company></company>
+  <location>Dubai</location>
+  <dc:date>2027-01-01 10:16:39</dc:date>
  </item>
 </rdf:RDF>

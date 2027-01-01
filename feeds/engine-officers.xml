@@ -6,16 +6,43 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267621/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267710/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267709/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267696/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267694/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267621/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Fourth Engineer position is available on a VLCC vessel. This opportunity is with a crewing agency.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Fourth Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; VLCC&lt;/li&gt;&lt;/ul&gt;</description>
-  <link>https://maritime-union.com/job/267621/</link>
-  <title>[AI Job] Fourth Engineer Vacancy on VLCC</title>
+ <item rdf:about="https://maritime-union.com/job/267710/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Chennai&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Senior PMS Engineer has been posted by a global maritime group. This role is based in Chennai and involves technical management within the merchant fleet.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Chennai&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Posted:&lt;/strong&gt; 2 Days Ago&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267710/</link>
+  <title>[AI Job] Senior PMS Engineer Job - Maritime Industry</title>
+  <company></company>
+  <location>Chennai</location>
+  <dc:date>2027-01-01 13:38:08</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267709/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A position for a Fourth Engineer is open on an offshore support vessel. This opportunity is for a seafarer experienced in the offshore sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; 155 EUR p.d.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract:&lt;/strong&gt; 4 w&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; in 6 weeks&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267709/</link>
+  <title>[AI Job] Fourth Engineer Job on OSV</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-30 21:13:46</dc:date>
+  <dc:date>2027-01-01 11:13:49</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267696/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Abingdon&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A position for a 3rd Line Engineer has become available. This role is based in Abingdon.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Salary:&lt;/strong&gt; £38000 - £44000 per annum&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Abingdon&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267696/</link>
+  <title>[AI Job] 3rd Line Engineer Job</title>
+  <company></company>
+  <location>Abingdon</location>
+  <dc:date>2027-01-01 10:16:39</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267694/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer vacancy is available for Saudi Aramco projects, operating on Crewboats, Utility Workboats, and FSIV vessels.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Rank:&lt;/strong&gt; Chief Engineer&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Crewboat, Utility Workboat, FSIV&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Requirements:&lt;/strong&gt; COC III/2 (unlimited), 24 months as Chief Engineer on the same vessel type, DP not required for Crewboat/Utility Workboat&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 120 days&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Additional Notes:&lt;/strong&gt; Time on OSV, PSV, DSV, and AHTS counts for utility workboat; DP2 time as Chief Engineer needed for FSIV DP2; Aramco approved officers get priority.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The following qualifications are necessary for this role.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Certification:&lt;/strong&gt; COC III/2 (unlimited)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 24 months as Chief Engineer on the same vessel type&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DP Requirement:&lt;/strong&gt; Not required for Crewboat/Utility Workboat; DP2 required for FSIV DP2&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267694/</link>
+  <title>[AI Job] Chief Engineer Job - Saudi Aramco Projects</title>
+  <company></company>
+  <location></location>
+  <dc:date>2027-01-01 10:16:39</dc:date>
  </item>
 </rdf:RDF>

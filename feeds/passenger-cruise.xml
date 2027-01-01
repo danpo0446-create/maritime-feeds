@@ -6,25 +6,43 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267653/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267652/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267730/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267712/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267708/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267700/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267653/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Opportunities are available for seafarers to join cruise ship operations with P&amp;amp;O Cruises. This listing provides a direct application link for interested candidates. Further details regarding specific roles, contract terms, and joining dates are accessible via the provided link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267653/</link>
-  <title>[AI Job] Cruise Ship Jobs - P&amp;O Cruises</title>
+ <item rdf:about="https://maritime-union.com/job/267730/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;••• has announced a significant number of openings across various departments on their cruise fleet, with the latest advertisements posted on December 31st.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vacancies:&lt;/strong&gt; 67 cruise roles&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Joining:&lt;/strong&gt; January starts&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fleet:&lt;/strong&gt; Across the fleet&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Requirements for these positions may vary.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Examples:&lt;/strong&gt; Marella Assistant Hotel Service Engineer, Saga Motorman, Azamara Wiper&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267730/</link>
+  <title>[AI Job] Cruise Ship Jobs - Multiple Positions Available</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-31 12:21:21</dc:date>
+  <dc:date>2027-01-01 16:20:24</dc:date>
  </item>
- <item rdf:about="https://maritime-union.com/job/267652/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Opportunities are available for seafarers to join cruise ship operations. This role is with Oceania Cruises, offering a chance to work within the passenger and cruise sector. Further details regarding specific positions and application procedures can be found via the provided link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267652/</link>
-  <title>[AI Job] Cruise Ship Jobs - Oceania Cruises Careers</title>
+ <item rdf:about="https://maritime-union.com/job/267712/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;This vacancy is for positions within the deck department on passenger ships managed by •••, with crewing services provided by •••.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Department:&lt;/strong&gt; Deck&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Passenger Ship&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hiring Agent:&lt;/strong&gt; •••&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267712/</link>
+  <title>[AI Job] Deck Department Vacancy on Passenger Ship</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-31 12:21:20</dc:date>
+  <dc:date>2027-01-01 16:02:26</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267708/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy exists for a Sailor/Matros on a luxury river passenger ship, part of a boutique river cruise brand.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Position:&lt;/strong&gt; Sailor / Matros&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Luxury River Passenger Ship&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Brand:&lt;/strong&gt; Luxury Boutique River Cruise Brand&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Application Deadline:&lt;/strong&gt; 05.02.2027&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267708/</link>
+  <title>[AI Job] Sailor/Matros Job on Luxury River Passenger Ship</title>
+  <company></company>
+  <location></location>
+  <dc:date>2027-01-01 11:13:49</dc:date>
+ </item>
+ <item rdf:about="https://maritime-union.com/job/267700/">
+  <description>&lt;strong&gt;Location:&lt;/strong&gt; Gulf (Trading Area)&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A vacancy for a Cook position on a cruise ship has been collected from an external source. This role is within the catering department, serving guests in the luxury ocean travel sector.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Company:&lt;/strong&gt; •••&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vessel Type:&lt;/strong&gt; Cruise Ship&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sector:&lt;/strong&gt; Luxury Ocean Travel&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Gulf (Trading Area)&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267700/</link>
+  <title>[AI Job] Cook Vacancy on Cruise Ship</title>
+  <company></company>
+  <location>Gulf (Trading Area)</location>
+  <dc:date>2027-01-01 10:16:40</dc:date>
  </item>
 </rdf:RDF>

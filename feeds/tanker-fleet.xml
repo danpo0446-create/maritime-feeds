@@ -6,61 +6,16 @@
   <title>Maritime Union - Job for Mariners</title>
   <items>
    <rdf:Seq>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267645/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267643/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267638/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267633/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267632/"/>
-    <rdf:li rdf:resource="https://maritime-union.com/job/267624/"/>
+    <rdf:li rdf:resource="https://maritime-union.com/job/267714/"/>
    </rdf:Seq>
   </items>
  </channel>
- <item rdf:about="https://maritime-union.com/job/267645/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; Malaysia&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced 2nd Officer is sought for a tanker vessel. Previous tanker experience and fluent English are required. The contract duration is 6 + 2 months, with an urgent joining in Malaysia. This is an excellent opportunity for a qualified officer to advance their career at sea.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267645/</link>
-  <title>[AI Job] 2nd Officer Job - Tanker Vessel</title>
-  <company></company>
-  <location>Malaysia</location>
-  <dc:date>2026-12-31 12:21:19</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267643/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced Sourcing Executive required for a ship owner, handling top 4 ranks for tankers and bulk carriers. Minimum 3 years of sourcing experience is necessary. This position is based in Andheri East, Mumbai, with an immediate requirement.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267643/</link>
-  <title>[AI Job] Sourcing Executive Job - Tankers &amp; Bulk Carriers</title>
+ <item rdf:about="https://maritime-union.com/job/267714/">
+  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Chief Engineer position is available on a Crude Oil Tanker. The contract duration is 4 months, with a joining date of January 4, 2027.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Joining Date:&lt;/strong&gt; 04 January, 2027&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Contract Duration:&lt;/strong&gt; 4 Months&lt;/li&gt;&lt;/ul&gt;</description>
+  <link>https://maritime-union.com/job/267714/</link>
+  <title>[AI Job] Chief Engineer Vacancy on Crude Oil Tanker</title>
   <company></company>
   <location></location>
-  <dc:date>2026-12-31 12:21:19</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267638/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A 3rd Officer is sought for an IMO Type II Oil/Chemical Tanker joining the fleet in February. The vessel operates in the ARA-MED region. Candidates must have at least 12 months of active sea service as a Watchkeeping Officer on chemical or oil tankers. The position requires experience on tankers.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267638/</link>
-  <title>[AI Job] 3rd Officer Job - IMO Type II Oil/Chemical Tanker</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-31 12:21:18</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267633/">
-  <description>&lt;strong&gt;Location:&lt;/strong&gt; United Arab Emirates&lt;br /&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Marine Superintendent is sought for a shore-based role in Abu Dhabi, UAE. The position involves overseeing Gas Carriers (LNG/LPG), Oil and Product Tankers, Container Vessels, and Bulk Carriers. Key responsibilities include ensuring operational efficiency and compliance across various vessel types. This role requires extensive maritime experience and strong leadership skills.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267633/</link>
-  <title>[AI Job] Marine Superintendent Job - Gas Carriers, Tankers, Bulk</title>
-  <company></company>
-  <location>United Arab Emirates</location>
-  <dc:date>2026-12-31 05:35:27</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267632/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;A Marine Superintendent position is available for a tanker fleet. Candidates with relevant experience are encouraged to apply. This role offers a new career move for experienced professionals in the maritime industry. Further details and application instructions can be found via the provided link.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267632/</link>
-  <title>[AI Job] Marine Superintendent Job - Tanker Fleet</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-31 05:35:27</dc:date>
- </item>
- <item rdf:about="https://maritime-union.com/job/267624/">
-  <description>&lt;strong&gt;Description:&lt;/strong&gt;&lt;br /&gt;	&lt;p&gt;Experienced officers are sought for LNG fleet vessels. Open ranks include Master, Chief Officer, Chief Engineer, Second Engineer, and Gas Engineer. Immediate joining is available from January 5th. Competitive compensation includes salary, bonus, and extra allowance.&lt;/p&gt;</description>
-  <link>https://maritime-union.com/job/267624/</link>
-  <title>[AI Job] LNG Fleet Officers: Master, Chief Officer, Engineers</title>
-  <company></company>
-  <location></location>
-  <dc:date>2026-12-31 05:35:26</dc:date>
+  <dc:date>2027-01-01 16:02:26</dc:date>
  </item>
 </rdf:RDF>
